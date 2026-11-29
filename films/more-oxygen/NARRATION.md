@@ -83,12 +83,12 @@ similarity: 0.75
 
 [leave] The whole street is told to leave. Now.
 
-[water] Today, there's only one place where nothing can burn. The water.
+[water] Today, the safest place is the water. Water can't burn.
 
 # ---- hour 9: 30 %
 [h9] Hour nine. Thirty percent.
 
-[green] Now even green grass and damp leaves catch fire.
+[green] Now even damp leaves can catch fire. Some scientists think green grass could too.
 
 # ---- hour 10: 31 %
 [h10] Hour ten.
@@ -113,7 +113,7 @@ similarity: 0.75
 # ---- hour 14: 35 %
 [h14] Hour fourteen. Thirty-five percent.
 
-[carbon] The last time Earth's air had this much oxygen was three hundred million years ago.
+[carbon] The last time Earth's air came close to this was about three hundred million years ago.
 
 [insects] Dragonflies had wings seventy centimetres wide. Millipedes were longer than a person.
 
@@ -126,7 +126,7 @@ similarity: 0.75
 
 [lightning] Lightning hits the ground about ten times a second. More and more of those strikes are starting fires.
 
-[names] The Amazon. Siberia. Canada.
+[names] The Amazon. Africa. India.
 
 # ---- hour 20: 41 % (sunrise)
 [h20] Hour twenty. Forty-one percent.
@@ -140,7 +140,7 @@ similarity: 0.75
 # ---- hour 24: 45 %
 [h24] Hour twenty-four. Forty-five percent.
 
-[pvc] Now even plastic pipes and window frames burn.
+[pvc] Now even PVC burns. The plastic in pipes and window frames.
 
 [city] Behind you, the city is burning.
 
@@ -151,7 +151,7 @@ similarity: 0.75
 
 [hospital] Hospitals give patients this much. But only for a while.
 
-[lungs] Breathe it for more than a day, and it starts to hurt your lungs.
+[lungs] Breathe more than this for a day or two, and it starts to hurt your lungs.
 
 # ---- hour 39: 60 %
 [h39] Hour thirty-nine. Sixty percent.
@@ -170,7 +170,7 @@ similarity: 0.75
 # ---- hour 48: 69 %
 [h48] Hour forty-eight. Two days.
 
-[cough] You've been breathing more than half oxygen for almost a day. It hurts to breathe in.
+[cough] You've been breathing more than half oxygen for almost a day. Your chest is starting to feel tight.
 
 # ---- hour 55: 76 %
 [h55] Hour fifty-five.
@@ -190,11 +190,11 @@ similarity: 0.75
 # ---- hour 79: 100 %
 [h79] Hour seventy-nine. One hundred percent.
 
-[pure] The air is pure oxygen. The same air that was inside Apollo 1.
+[pure] The air is pure oxygen. Almost the same air that was inside Apollo 1.
 
-[torch] A gas flame now burns at almost two thousand eight hundred degrees. Hot enough to cut steel.
+[torch] A gas flame now burns at almost two thousand eight hundred degrees. In this air, hot steel itself can burn.
 
-[normal] Almost the only normal air left on Earth is sealed inside submarines. And the space station.
+[normal] Almost the only normal air left is sealed inside submarines. And up on the space station.
 
 [lighter] And someone on deck just found a lighter.
 

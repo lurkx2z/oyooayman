@@ -174,7 +174,7 @@ function oxYardFire(t, h, heat, o) {
   { // the whoomp: the gas under the closed hood goes up at once, a ball of fire rolling out at your friend
     const u = t - lit;
     if (u > 0 && u < 2.2) { const ex = 1 - Math.exp(-u / 0.18), p = [gx - 0.45 - 0.75 * ex, 1.08 + 0.35 * u, gz];
-      oxFireball(FB, adds, t, { p, t0: lit, r: 0.85, heat: 0.6, life: 1.7, n: 36, sparks: 50, seed: 11 });
+      oxFireball(FB, adds, t, { p, t0: lit, r: 0.85, heat: 0.4, life: 1.7, n: 36, sparks: 50, seed: 11 });
       LS.push([p[0], p[1], p[2], 260 * Math.exp(-u / 0.35)]); }
     if (u > 0.3 && u < 9) for (let i = 0; i < 6; i++) { const a = ((u * 0.35 + i / 6) % 1); soft.add(gx - 0.8 + a * 1.2 + wind[0] * a * 3, 1.3 + a * 3.5, gz + wind[1] * a * 3, 0.35 + a * 1.4, 0.38 * (1 - a) * (1 - MathX.smooth(u, 6, 9)), 0.28, 0.26, 0.25); }
     // your friend's cap smoking for a while after
@@ -297,7 +297,7 @@ const OX_YARD_CAM = {
   aerialSyd: (u) => ({ p: oxPush([-170, 120, -175], [-128, 92, -132], u, 4.5), at: oxPush([10, 0, 0], [6, 0, -4], u, 4.5), fov: 50, shadowR: 140 }),
   yardWide: (u, t, X) => ({ p: oxPush([-5.8, 2.7, 0.4], [-5.4, 2.6, -0.2], u, 2.2), at: [3.0, 1.0, -13.5], fov: 54, shadowR: 24 }),
   youArrive: (u, t, X) => ({ p: oxPush([7.4, 1.55, -11.2], [7.1, 1.5, -10.6], u, 2.8), at: [X.you[0] - 0.4, 1.15 + X.you[1] * 0.8, X.you[2] - 0.5], fov: 40, shadowR: 14 }),
-  airFace: (u, t, X) => { const c = oxFace(X.youHead, X.yaw, 0.95 - 0.08 * MathX.smooth(u, 0, 4), -0.12, 0.03, 0.34, 33); return c; },
+  airFace: (u, t, X) => { const c = oxFace(X.youHead, X.yaw, 0.95 - 0.08 * MathX.smooth(u, 0, 4), -0.12, 0.03, 0.22, 33); return c; },
   airTable: (u) => ({ p: oxPush([1.8, 1.35, -6.8], [1.5, 1.3, -7.2], u, 4), at: [-0.4, 0.85, -11.6], fov: 42, shadowR: 10 }),
   candleCalm: (u, t) => { const c = [-1.4, 0.905, -10]; return { p: oxPush([c[0] + 0.42, c[1] + 0.12, c[2] + 0.3], [c[0] + 0.33, c[1] + 0.1, c[2] + 0.24], u, 2.4), at: [c[0], c[1] + 0.03, c[2]], fov: 30, shadowR: 4 }; },
   rule: (u) => ({ p: oxPush([-1.5, 1.4, -4.6], [-1.2, 5.6, -3.0], u, 4.8), at: oxPush([3, 3.0, -20], [4, 10, -30], u, 4.8), fov: 52, shadowR: 30 }),
@@ -305,12 +305,12 @@ const OX_YARD_CAM = {
   // hour one
   tick1: (u) => ({ p: oxPush([-4.8, 1.55, -7.0], [-4.5, 1.5, -7.4], u, 3.6), at: [-1.2, 0.85, -10.5], fov: 44, shadowR: 10 }),
   feel: (u, t, X) => { const h = X.youHead, p = oxAhead(h, X.yaw, 2.1, 0.6, -0.15); return { p, at: [h[0], h[1] - 0.35, h[2]], fov: 38, shadowR: 8 }; },
-  feelFace: (u, t, X) => oxFace(X.youHead, X.yaw, 0.95, -0.15, 0.02, 0.34, 33),
+  feelFace: (u, t, X) => oxFace(X.youHead, X.yaw, 0.95, -0.15, 0.02, 0.22, 33),
   candle: (u) => { const c = [-1.4, 0.905, -10]; return { p: oxPush([c[0] + 0.32, c[1] + 0.09, c[2] + 0.24], [c[0] + 0.2, c[1] + 0.07, c[2] + 0.15], u, 3.5), at: [c[0], c[1] + 0.05, c[2]], fov: 28, shadowR: 3 }; },
   // hour two: the match
   tick2: (u, t, X) => ({ p: [2.9, 1.5, -13.2], at: [X.frHead[0] * 0.7 + 0.1, X.frHead[1] - 0.25, X.frHead[2] * 0.7 - 3.1], fov: 42, shadowR: 12 }),
   match: (u, t, X) => { const m = X.matchTip; return { p: [m[0] - 0.42, m[1] + 0.1, m[2] + 0.32], at: [m[0] + 0.02, m[1] - 0.02, m[2]], fov: 34, shadowR: 3 }; },
-  matchFlare: (u, t, X) => { const m = X.matchTip, h = X.frHead, c = oxFace(h, X.frYaw, 1.3 - 0.1 * MathX.smooth(u, 0, 2.5), 0.18, -0.04, 0, 40); c.at = [m[0] * 0.6 + h[0] * 0.4, m[1] * 0.6 + h[1] * 0.4, m[2] * 0.6 + h[2] * 0.4]; c.shadowR = 4; return c; },
+  matchFlare: (u, t, X) => { const m = X.matchTip, h = X.frHead, c = oxFace(h, X.frYaw, 1.45 - 0.1 * MathX.smooth(u, 0, 2.5), 0.18, -0.04, 0, 44); c.at = [m[0] * 0.4 + h[0] * 0.6, m[1] * 0.4 + h[1] * 0.6, m[2] * 0.4 + h[2] * 0.6]; c.shadowR = 4; return c; },
   matchReact: (u, t, X) => oxFace(X.frHead, X.frYaw, 0.85, 0.12, 0.0, 0, 32),
   // hour three: the bush over the fence; the experiment
   tick3: (u) => ({ p: oxPush([-2.6, 1.95, -19.4], [-2.8, 1.98, -19.7], u, 2.3), at: [-3.5, 2.05, -22.0], fov: 30, shadowR: 4 }),

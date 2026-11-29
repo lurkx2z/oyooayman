@@ -151,8 +151,9 @@ function oxFireball(F, E, t, b) {
     const th = hh(1) * Math.PI * 2, ph = Math.acos(2 * hh(2) - 1) * 0.75, rr = R * (0.25 + 0.75 * hh(3)) * ex;
     const x = b.p[0] + Math.sin(ph) * Math.cos(th) * rr, z = b.p[2] + Math.sin(ph) * Math.sin(th) * rr, y = b.p[1] + Math.cos(ph) * rr * 0.7 + u * u * R * 0.35;
     const sz = R * (0.55 + 0.6 * hh(4)) * (0.6 + 0.6 * ex);
-    const heat = MathX.lerp(1.0, b.heat ?? 0.5, MathX.smooth(u, 0.05, 0.9));
-    F.add(x, y, z, sz, sz, 1.25 * fade * (0.6 + 0.4 * hh(5)), heat, seed + i * 2.3, 1.6);
+    const heat = MathX.lerp(0.62, b.heat ?? 0.5, MathX.smooth(u, 0.0, 0.5));
+    // (many cards add up to white: a big ball's cards are each fainter, so it stays orange with a hot core)
+    F.add(x, y, z, sz, sz, 1.25 * fade * (0.6 + 0.4 * hh(5)) * Math.min(1, Math.pow(10 / n, 0.75)), heat, seed + i * 2.3, 1.6);
   }
   if (E) for (let i = 0; i < (b.sparks ?? 60); i++) {
     const hh = (j) => hash1(seed * 2713 + i * 37 + j * 5);

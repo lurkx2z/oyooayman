@@ -193,7 +193,7 @@ function oxFerryFrame(set, t, shot) {
     const lt = new THREE.Mesh(new THREE.BoxGeometry(0.03, 0.085, 0.016), oxStd('#c8201a', 0.35)); f.G.add(lt); set.lighter = lt;   // (placed at his hand every frame, kept upright)
     const hood = new THREE.Mesh(new THREE.BoxGeometry(0.032, 0.02, 0.018), oxStd('#c9ccd0', 0.25, 0.9)); hood.position.set(0, 0.052, 0); lt.add(hood);
     // a moth at the deck lamp (hour fifteen: insects stay the size they are)
-    { const m = new THREE.Group(); m.scale.setScalar(1.5); const wm = new THREE.MeshStandardMaterial({ color: '#8a7a64', roughness: 0.9, side: THREE.DoubleSide }), sh = new THREE.Shape();
+    { const m = new THREE.Group(); m.scale.setScalar(2.0); const wm = new THREE.MeshStandardMaterial({ color: '#8a7a64', roughness: 0.9, side: THREE.DoubleSide }), sh = new THREE.Shape();
       sh.moveTo(0, 0); sh.lineTo(0.036, 0.014); sh.lineTo(0.03, -0.012); sh.lineTo(0, -0.02); const wg = new THREE.ShapeGeometry(sh); wg.rotateX(-Math.PI / 2);
       const L = new THREE.Mesh(wg, wm), R = new THREE.Mesh(wg, wm); R.scale.x = -1; const body = new THREE.Mesh(new THREE.CylinderGeometry(0.004, 0.003, 0.03, 6), oxStd('#5a4c3c', 0.9)); body.rotation.x = Math.PI / 2;
       m.add(L, R, body); f.G.add(m); set.moth = { m, L, R }; }
@@ -210,7 +210,7 @@ function oxFerryFrame(set, t, shot) {
   G.position.set(F.x, F.y, F.z); G.rotation.set(0, 0, 0); G.rotation.order = 'YXZ'; G.rotation.set(F.pitch, F.yaw, F.roll); G.updateMatrixWorld(true);
   set.ferry.gang.visible = F.h0 < 11.32;
   const L = set.light(t, sh);
-  set.ferry.winM.emissiveIntensity = 0.8 * L.night + 0.1; set.ferry.lampM.emissiveIntensity = (mode === 'moth' ? 0.6 : 3) * L.night; set.ferry.deckLight.intensity = 9 * L.night;
+  set.ferry.winM.emissiveIntensity = 0.8 * L.night + 0.1; set.ferry.lampM.emissiveIntensity = (mode === 'moth' ? 0.35 : 3) * L.night; set.ferry.deckLight.intensity = 9 * L.night;
   // ---- the people
   set.people.forEach(({ P, s, i }) => { const y = s[2] ? OX_UPPER : OX_DECK; P.root.position.set(s[1], y, s[3]); P.root.rotation.set(0, s[4], 0); P.apply(oxFerryPose(s, i, t, sh, mode)); P.root.visible = !(sh < 11.3 && (s[6] === 'rail' || s[6] === 'bench') && i % 2) && !((i === 4 || i === 0) && /lighter|open|question/i.test(mode)); });
   set.bucket.visible = mode === 'lighters';
@@ -244,14 +244,14 @@ function oxFerryFrame(set, t, shot) {
   { const FN = set.FN, FBN = set.FBN, AN = set.AN, W = G.matrixWorld, v = new THREE.Vector3(); let li = 0;
     FN.begin(t); FBN.begin(t); AN.begin();
     if (mode === 'openLighter') { const s0 = 1.3; if (u > s0) { const k = u - s0, j = MathX.smooth(k, 0, 0.7);
-      AN.add(ltW.x, ltW.y + 0.02, ltW.z, 0.03 + 0.12 * j, 0.55, 1, 0.8, 0.5);
-      for (let i = 0; i < 7; i++) FN.add(ltW.x + (oxR(i, 21) - 0.5) * 0.02 * (1 + 6 * j), ltW.y, ltW.z + (oxR(i, 22) - 0.5) * 0.02 * (1 + 6 * j), 0.025 + 0.16 * j * (0.6 + 0.5 * oxR(i, 23)), 0.07 + 0.7 * j * (0.6 + 0.6 * oxR(i, 24)), 0.8, 0.75, 3 + i * 2.1, 2.4);
-      if (k > 0.5) oxFireball(FBN, AN, t, { p: [ltW.x, ltW.y + 0.18, ltW.z], t0: t - (k - 0.5), r: 0.26, heat: 0.6, seed: 4, life: 2.0, n: 16, sparks: 40 });
+      AN.add(ltW.x, ltW.y + 0.02, ltW.z, 0.03 + 0.12 * j, 0.4, 1, 0.55, 0.2);
+      for (let i = 0; i < 7; i++) FN.add(ltW.x + (oxR(i, 21) - 0.5) * 0.02 * (1 + 6 * j), ltW.y, ltW.z + (oxR(i, 22) - 0.5) * 0.02 * (1 + 6 * j), 0.025 + 0.16 * j * (0.6 + 0.5 * oxR(i, 23)), 0.07 + 0.7 * j * (0.6 + 0.6 * oxR(i, 24)), 0.7, 0.55, 3 + i * 2.1, 2.4);
+      if (k > 0.5) oxFireball(FBN, AN, t, { p: [ltW.x, ltW.y + 0.18, ltW.z], t0: t - (k - 0.5), r: 0.26, heat: 0.45, seed: 4, life: 2.0, n: 16, sparks: 40 });
       li = 0.04 + 2.5 * j * j; } }
     if (mode === 'openFlash') { const R = 1.0 + 13 * MathX.smooth(u, 0, 1.3);
       for (let i = 0; i < 200; i++) { const a = oxR(i, 1) * 6.283, r = R * Math.sqrt(oxR(i, 2)), lx = 21.8 + Math.cos(a) * r, lz = -1.4 + Math.sin(a) * r; if (Math.abs(lz) > OX_FHALF(lx) - 0.1 || lx > 25 || (lx < 16.2 && lx > -16.2) || Math.hypot(lx - 16.8, lz - 0.7) < 2.6) continue;
         v.set(lx, OX_DECK, lz).applyMatrix4(W); FN.add(v.x, v.y, v.z, 0.7 + 0.6 * oxR(i, 4), 1.4 + 2.0 * oxR(i, 3), 0.9, 0.7, i, 2.4); }
-      v.set(21.8, OX_DECK + 1.4, -1.4).applyMatrix4(W); oxFireball(FBN, AN, t, { p: [v.x, v.y, v.z], t0: shot.t0 - 0.1, r: 2.0, heat: 0.65, seed: 9, life: 2.6, n: 34, sparks: 90 });
+      v.set(21.8, OX_DECK + 1.4, -1.4).applyMatrix4(W); oxFireball(FBN, AN, t, { p: [v.x, v.y, v.z], t0: shot.t0 - 0.1, r: 2.0, heat: 0.45, seed: 9, life: 2.6, n: 34, sparks: 90 });
       li = 40 * (0.4 + 0.6 * MathX.smooth(u, 0, 0.6)); set.nearL.position.copy(v); }
     if (lit && mode === 'lighterHand' && u > 1.3) { const sp = Math.sin(u * 40) > 0.6 ? 1 : 0; AN.add(ltW.x, ltW.y, ltW.z, 0.02, 0.8 * sp, 1, 0.8, 0.4); li = 0.05 * sp; }
     FN.end(); FBN.end(); AN.end();
@@ -313,7 +313,7 @@ const OX_SYD_CAM = (() => {
     seaBehind: () => local([-23.6, OX_DECK + 2.0, 1.6], [-120, 10, -10], 50, { shadowR: 20 }),
     // at sea, night: hours fourteen to twenty
     tick14: () => local([24.3, OX_DECK + 1.9, 2.0], [17.0, OX_DECK + 0.9, -2.2], 52, { shadowR: 14 }),
-    moth: (u, t, set) => { const m = set.moth.m.position; return local([16.75, OX_DECK + 2.16, -0.95], [m.x * 0.8 + 16.2 * 0.2, m.y * 0.8 + (OX_DECK + 2.25) * 0.2, m.z * 0.8 - 1.4 * 0.2], 40, { shadowR: 3, near: 0.02, drift: 0.002 }); },
+    moth: (u, t, set) => { const m = set.moth.m.position; return local([17.45, OX_DECK + 1.95, -0.55], [m.x * 0.6 + 16.2 * 0.4, m.y * 0.6 + (OX_DECK + 2.25) * 0.4, m.z * 0.6 - 1.4 * 0.4], 30, { shadowR: 3, near: 0.02, drift: 0.002 }); },
     nightCoast: (u, t, set, F) => ({ p: push(ferryW(F, -60, 30, 140), ferryW(F, -40, 28, 150), u, 6), at: [F.x - 6000, 30, F.z + 800], fov: 44, shadowR: 200 }),
     deckNight: () => local([22.6, OX_DECK + 2.6, 2.6], [17.5, OX_DECK + 0.4, -1.4], 50, { shadowR: 14 }),
     // dawn, Sunday: the red sun, the lighters, Bondi
@@ -340,7 +340,7 @@ const OX_SYD_CAM = (() => {
     droneNight: (u, t, set, F) => { const a = 0.4 + u * 0.06; return { p: [F.x + Math.cos(a) * 120, 48, F.z + Math.sin(a) * 120], at: [F.x, 4, F.z], fov: 46, shadowR: 120 }; },
     coastNight2: (u, t, set, F) => ({ p: ferryW(F, -10, 14, -12), at: [F.x - 6000, 60, F.z - 2000], fov: 30, shadowR: 100 }),
     deckSleep: () => local([19.4, OX_DECK + 1.05, -3.2], [18.0, OX_DECK + 0.65, -2.5], 44, { shadowR: 6, near: 0.03 }),
-    stars: () => local([17.0, OX_DECK + 1.2, -2.6], [17.5, 40, -14], 56, { shadowR: 8 }),
+    stars: () => local([23.6, OX_DECK + 1.1, -1.2], [34, 30, -9], 56, { shadowR: 8 }),
     // Monday: Apollo's sixty percent; Everest; morning
     night39: () => local([23.8, OX_DECK + 1.7, -1.0], [19.4, OX_DECK + 1.4, -3.2], 40, { shadowR: 10 }),
     nightDeck2: () => local([16.5, OX_DECK + 2.2, 3.3], [21.0, OX_DECK + 0.6, -2.0], 50, { shadowR: 14 }),

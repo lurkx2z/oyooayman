@@ -51,8 +51,8 @@ OX_SETS.globe = (app) => {
       float on = smoothstep(0.0, 0.6, u) * (1.0 - 0.75 * smoothstep(8.0, 30.0, u));
       vec3 v = normalize(cameraPosition - (modelMatrix * vec4(position, 1.0)).xyz); float face = smoothstep(0.0, 0.2, dot(n, v));
       vN = smoothstep(0.1, -0.15, dot(n, uSun));
-      vA = on * face * uK * (${smoke ? '1.0 - vN' : '0.35 + 0.65 * vN'}) * (0.75 + 0.25 * sin(uT * 7.0 + aB * 31.0));
-      gl_PointSize = uPx * aS * ${smoke ? '9.0' : '(2.2 + 3.0 * vN)'} * (3.0 / max(0.3, -mv.z)); gl_Position = projectionMatrix * mv; }`;
+      vA = on * face * uK * (${smoke ? '1.0 - vN' : '0.6 + 0.4 * vN'}) * (0.75 + 0.25 * sin(uT * 7.0 + aB * 31.0));
+      gl_PointSize = uPx * aS * ${smoke ? '9.0' : '(4.0 + 3.6 * vN)'} * (3.0 / max(0.3, -mv.z)); gl_Position = projectionMatrix * mv; }`;
   const fire = new THREE.Points(g, new THREE.ShaderMaterial({ uniforms: U, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, vertexShader: vs(false),
     fragmentShader: `varying float vA; varying float vN; void main(){ vec2 c = gl_PointCoord - 0.5; float r = dot(c, c) * 4.0; if (r > 1.0) discard; float a = vA * pow(1.0 - r, 1.6); gl_FragColor = vec4(vec3(1.0, 0.45 + 0.25 * (1.0 - r), 0.1) * a * 1.4, 1.0); }` }));
   const smoke = new THREE.Points(g, new THREE.ShaderMaterial({ uniforms: U, transparent: true, depthWrite: false, vertexShader: vs(true),
