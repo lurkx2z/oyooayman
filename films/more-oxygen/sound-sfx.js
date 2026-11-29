@@ -123,7 +123,7 @@ oxSound('sfx', 'events', function (ctx, bus, K) {
     put(horn(1.6, 98), b.t0 + 2.2, { vol: 0.35, room: far, wet: 0.6 }); put(horn(2.2, 98), S('ferryLeave').t0 + 1.0, { vol: 0.3, room: far, wet: 0.7 });
     screams(S('ferryLeave').t0 + 0.3, 3, { vol: 0.06, room: far, spread: 1.2 }); }
   // the crew takes everyone's lighters: dropped into a steel bucket, one by one
-  { const l = S('lighters'); [0.7, 1.3, 1.75, 2.4, 2.9, 3.35, 4.1].forEach((d) => { put(metal(r.range(1800, 2600), 0.25), l.t0 + d, { vol: 0.25, pan: r.range(-0.3, 0.3), room: deckRoom }); put(click(3800, 0.003), l.t0 + d + 0.01, { vol: 0.2 }); }); }
+  { const l = S('lighters'); [0.7, 1.3, 1.75, 2.4, 2.9, 3.35, 4.1].forEach((d) => { put(metal(r.range(1800, 2600), 0.25), l.t0 + d, { vol: 0.55, pan: r.range(-0.3, 0.3), room: deckRoom }); put(click(3800, 0.003), l.t0 + d + 0.01, { vol: 0.4 }); }); }
   // plastic window frames catch: the windows pop and burst, one floor after another
   { const p = S('pvc'), ts = []; for (let f = 0; f < 4; f++) for (let k = 0; k < 5; k++) ts.push(0.3 + 0.35 * ((f * 5 + k * 3) % 7));
     [...new Set(ts)].forEach((d) => { const sm = fx.smash({ v: 2.0, pan: r.range(-0.5, 0.5), len: 1.2 }); putLR([sm.L, sm.R], p.t0 + d, { vol: 0.12, room: far, wet: 0.5 }); put(oxThump(fx, 80, 40, 0.15, { click: 0.4 }), p.t0 + d, { vol: 0.25 }); });
@@ -133,10 +133,10 @@ oxSound('sfx', 'events', function (ctx, bus, K) {
 
   // ============================================================ at sea
   // coughs: you (close), then the others along the deck, then far off (short accents only)
-  { const cf = S('coughFace'); put(cough({ n: 3, f0: 120 }), cf.t0 + 0.6, { vol: 0.35 }); put(cough({ n: 2, f0: 130 }), cf.t0 + 2.6, { vol: 0.28 });
-    const cd = S('coughDeck'); [0.3, 1.4, 2.6, 3.7].forEach((d, i) => put(cough({ f0: r.range(110, 220) }), cd.t0 + d, { vol: 0.18, pan: [-0.5, 0.4, -0.2, 0.6][i], room: deckRoom }));
-    const cw = S('coughWide'); [0.8, 2.4, 4.1].forEach((d) => put(cough({ f0: r.range(120, 200) }), cw.t0 + d, { vol: 0.07, pan: r.range(-0.5, 0.5), room: far, wet: 0.7 }));
-    put(cough({ n: 2, f0: 125 }), S('night66').t0 + 1.2, { vol: 0.15, room: deckRoom }); put(cough({ n: 2, f0: 160 }), S('ashYou').t0 + 0.8, { vol: 0.2 }); }
+  { const cf = S('coughFace'); put(cough({ n: 3, f0: 120 }), cf.t0 + 0.6, { vol: 0.9 }); put(cough({ n: 2, f0: 130 }), cf.t0 + 2.6, { vol: 0.75 });
+    const cd = S('coughDeck'); [0.3, 1.4, 2.6, 3.7].forEach((d, i) => put(cough({ f0: r.range(110, 220) }), cd.t0 + d, { vol: 0.5, pan: [-0.5, 0.4, -0.2, 0.6][i], room: deckRoom }));
+    const cw = S('coughWide'); [0.8, 2.4, 4.1].forEach((d) => put(cough({ f0: r.range(120, 200) }), cw.t0 + d, { vol: 0.2, pan: r.range(-0.5, 0.5), room: far, wet: 0.7 }));
+    put(cough({ n: 2, f0: 125 }), S('night66').t0 + 1.2, { vol: 0.4, room: deckRoom }); put(cough({ n: 2, f0: 160 }), S('ashYou').t0 + 0.8, { vol: 0.55 }); }
   // the burning ship: its roar close up, steel groaning, a container bursting
   { const s = S('shipClose'); roar(s.t0, s.t1 + 0.1, (t) => oxWn(t, s.t0, s.t1, 0.05, 0.05), { low: 2.0, mid: 0.45 });
     put(fx.creak(2.2, fx.metalModes(70, 1.2), { rate: [8, 20] }), s.t0 + 0.8, { vol: 0.3, room: far });

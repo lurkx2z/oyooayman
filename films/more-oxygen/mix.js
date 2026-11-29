@@ -12,15 +12,17 @@ window.OX_MIX = {
   stems: {
     voice: { gain: -2.0, duck: 0, hp: 80 },
     music: { gain: 9.0, duck: -7.0, hp: 30 },
-    amb: { gain: -9.0, duck: -4.0, hp: 30 },
+    amb: { gain: -12.5, duck: -4.0, hp: 30 },
     sfx: { gain: -6.0, duck: -3.0, hp: 24 },
   },
   attack: 0.25, lead: 0.12, hold: 0.15, release: 0.9, merge: 1.1,
   fast: [],
   voiceTrim: {},
   voiceComp: { threshold: -24, knee: 8, ratio: 3, attack: 0.005, release: 0.14 },
-  dyn: { music: [[0, 0, 0]], amb: [], sfx: [[0, 0, 0]] },
-  master: -2.5,
+  dyn: { music: [[0, 0, 0]], sfx: [[0, 0, 0]],
+    // the beds dip where the score goes quiet (the lighters, half the air, the good news and the coughs, the question)
+    amb: [[0, 0, 0], [265, 0, 0], [268, 0, -2.5], [276, 0, -2.5], [279, 0, 0], [318, 0, 0], [321, 0, -3.5], [337, 0, -3.5], [340, 0, 0], [398, 0, 0], [401, 0, -3], [424, 0, -4.5], [437, 0, -4.5], [440, 0, 0], [548, 0, 0], [551, 0, -5]] },
+  master: -1.5,
   eq: [['lowshelf', 110, -1.0], ['highshelf', 3500, 1.0]],
   ceiling: -1.5,
 };
