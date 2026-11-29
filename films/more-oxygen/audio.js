@@ -1,11 +1,11 @@
 /* =====================================================================
-   AUDIO — "What If Earthquakes Got 1 Magnitude Stronger Every Minute?" js/audio/audioEngine.js is unchanged (this is a subclass);
-   the sample-level DSP and generators come from audiokit.js (via the ocean-rising film). Four stems:
-     voice  the 79 ElevenLabs clips (Michael; never regenerated, never cut or sped up), levelled per clip, faded just
+   AUDIO — "What If You Breathed 1% More Oxygen Every Hour?" js/audio/audioEngine.js is unchanged (this is a subclass);
+   the sample-level DSP and generators come from audiokit.js (via the earthquake film). Four stems:
+     voice  the ElevenLabs clips (Michael; never regenerated, never cut or sped up), levelled per clip, faded just
             after the last word
      music  an original score (sound-music.js); it leads
-     amb    the places: the street, the café, Manhattan, the wind of the climb, the hum of space (sound-amb.js)
-     sfx    the steps, the landings, the boom, the glass, the crowds, the sirens… each at its story moment (sound-sfx.js)
+     amb    the places: the backyard and the bush, the wharf, the ferry's deck and the sea, the hum of space (sound-amb.js)
+     sfx    the match, the whoomp, the fires, the trucks and sirens, the crowds, the coughs… each at its moment (sound-sfx.js)
    Ducking under the voice + a dynamics map per stem (mix.js), then a true-peak limiter. Everything is synthesised
    from seeded noise and maths (the Tesla film's voice stem + the ocean-rising film's fingerprint fix).
    ===================================================================== */
@@ -38,12 +38,12 @@ function oxDuckDb(t, depth, M, wins, hits) {
   }
   return d;
 }
-// a beat in the dynamics map: film seconds, 'M<k>' minute k's tick, '<id' a clip's first word, '>id' its speech end,
+// a beat in the dynamics map: film seconds, 'H<k>' hour k's tick, '<id' a clip's first word, '>id' its speech end,
 // 'id:word[:i]' a word of a clip, 'end'
 function oxBeat(b) {
   if (typeof b === 'number') return b;
   let m;
-  if ((m = /^M(\d+)$/.exec(b))) return oxTick(+m[1]);
+  if ((m = /^H(\d+)$/.exec(b))) return oxTick(+m[1]);
   if (b[0] === '<') return oxW(b.slice(1), 0);
   if (b[0] === '>') return oxE_(b.slice(1));
   if ((m = /^(\w+):([\w']+)(?::(\d+))?$/.exec(b))) return oxWord(m[1], m[2], +(m[3] || 0)).start;
@@ -94,13 +94,13 @@ function oxLimit(buf, ceilDb) {
 }
 
 class OxAudio extends AudioEngine {
-  constructor(tl, app) { super(tl); this.app = app; this.wavName = 'earthquakes-stronger-soundtrack.wav'; this.solo = null; this.noDuck = false; }
+  constructor(tl, app) { super(tl); this.app = app; this.wavName = 'more-oxygen-soundtrack.wav'; this.solo = null; this.noDuck = false; }
   fingerprintData() {
     const fns = (a) => a.map(String).join('');
     return [OX, OXN.clips.map((c) => [c.id, c.hash, c.start, c.seconds, c.gainDb]), window.OX_MIX, Object.values(OXX).map(String).join(''),
       OxFx.toString(), Object.getOwnPropertyNames(OxFx.prototype).map((k) => String(OxFx.prototype[k])).join(''),
-      Object.values(OX_SOUND).flat().map((b) => b.name + b.fn).join(''), fns([oxSpeechWindows, oxDuckDb, oxBeat, oxDynDb, oxDynKeys, oxLimit, OxAudio, oxLevel, oxGround, oxQMag, oxRupture]),
-      OX_SHOTS.map((s) => [s.id, s.set, s.mode, s.t0, s.t1]), OX_QUAKES, OX_AMP, OX_HZ, (window.OX_SOUND_FNS || []).map(String).join(''), window.OX_THEME || null];
+      Object.values(OX_SOUND).flat().map((b) => b.name + b.fn).join(''), fns([oxSpeechWindows, oxDuckDb, oxBeat, oxDynDb, oxDynKeys, oxLimit, OxAudio, oxH, oxO2, oxClockParts]),
+      OX_SHOTS.map((s) => [s.id, s.set, s.mode, s.t0, s.t1, s.h]), (window.OX_SOUND_FNS || []).map(String).join(''), window.OX_THEME || null];
   }
   // AudioEngine's fingerprint, with every number rounded to 7 significant digits: browsers' Math.exp/sin/acosh… can
   // differ in the last bit (Safari, Firefox), and then the baked copy was refused and the whole soundtrack rendered

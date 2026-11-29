@@ -196,7 +196,7 @@ function oxBush(scene, trees) {
     frame(t) {
       let ci2 = 0, bi2 = 0;
       trees.forEach((tr, i) => {
-        const u = t - tr.burnT, k = MathX.smooth(u, 0.5, 6), hot = Math.exp(-((u - 2.5) / 2.5) ** 2) * (u > 0 ? 1 : 0);
+        const u = t - tr.burnT, k = MathX.smooth(u, 0.5, 6), hot = Math.exp(-(((u - 2.5) / 2.5) ** 2)) * (u > 0 ? 1 : 0);
         col.set('#ffffff').lerp(black, k * 0.92); T.setColorAt(i, col);
         for (let j = 0; j < tr.branches.length; j++) { B.setColorAt(bi2++, col); }
         for (const c of tr.clumps) { col.set(c.col).lerp(glow, hot * 0.6).lerp(black, MathX.smooth(u, 2, 7)); C.setColorAt(ci2, col);
@@ -419,8 +419,8 @@ OX_SETS.yard = (app) => {
   // ---- per frame
   set.frame = (t, shot, app2) => {
     const h = oxStoryOf(t, shot), mode = shot.mode, u = t - shot.t0, smoke = oxYardSmoke(t), o2 = oxO2(h), heat = oxHeat(o2);
-    // the sun and the sky (the smoke browns everything)
-    const sd = oxSunDir(h); sun.position.set(sd[0] * 300, sd[1] * 300, sd[2] * 300); sun.target.position.set(0, 0, 0); sun.target.updateMatrixWorld();
+    // the sun and the sky (the smoke browns everything); the sun is pinned per shot (oxSceneH: no racing shadows)
+    const sd = oxSunDir(oxSceneH(t, shot)); sun.position.set(sd[0] * 300, sd[1] * 300, sd[2] * 300); sun.target.position.set(0, 0, 0); sun.target.updateMatrixWorld();
     sun.intensity = 3.0 * (1 - 0.6 * smoke); sun.color.set('#fff4e2').lerp(new THREE.Color('#ff9a50'), smoke);
     S.hemi.intensity = 1.0 * (1 - 0.45 * smoke); S.hemi.color.set('#dbe9f8').lerp(new THREE.Color('#b88a60'), smoke);
     sky.material.uniforms.a.value.set('#3a7fd6').lerp(new THREE.Color('#6a4a32'), smoke); sky.material.uniforms.b.value.set('#cfe3f2').lerp(new THREE.Color('#d0884a'), smoke);

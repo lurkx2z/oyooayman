@@ -107,7 +107,7 @@ function oxOperaHouse(scene) {
       for (let j = 0; j <= nu; j++) { const u = j / nu, s = (u - 0.5) * 2 * (1 - v);
         const x = cx + s * w / 2, y = 14 + h * v, z = cz + face * (lean * h * v * v + 18 * Math.sin(Math.PI * (1 - v)) * (1 - s * s) * 0.6 * (1 - v) + w * 0.18 * (1 - s * s) * Math.sin(Math.PI * v * 0.9));
         pos.push(x, y, z); uv.push(u * w / 20, v * h / 20); } }
-    for (let i = 0; i < nv; i++) for (let j = 0; j < nu; j++) { const a = i * (nu + 1) + j, b = a + 1, c = a + nu + 1, d = c + 1; idx.push(a, c, b, b, c, d); }
+    for (let i = 0; i < nv; i++) for (let j = 0; j < nu; j++) { const a = i * (nu + 1) + j, b = a + 1, c = a + nu + 1, d = c + 1; idx.push(a, b, c, b, d, c); }   // (wound to face up: the other way round, the sea was culled from above)
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals();
     const m = new THREE.Mesh(g, tileM); m.castShadow = m.receiveShadow = true; G.add(m); return m;
   };
@@ -220,7 +220,7 @@ function oxSea(scene) {
   const N = 192, R = [0]; for (let r = 0.5; r < 26000; r *= 1.055) R.push(r);
   const pos = [], idx = [];
   R.forEach((r) => { for (let k = 0; k < N; k++) { const a = k / N * Math.PI * 2; pos.push(Math.cos(a) * r, 0, Math.sin(a) * r); } });
-  for (let i = 0; i < R.length - 1; i++) for (let k = 0; k < N; k++) { const a = i * N + k, b = i * N + (k + 1) % N, c = a + N, d = b + N; idx.push(a, c, b, b, c, d); }
+  for (let i = 0; i < R.length - 1; i++) for (let k = 0; k < N; k++) { const a = i * N + k, b = i * N + (k + 1) % N, c = a + N, d = b + N; idx.push(a, b, c, b, d, c); }   // (wound to face up: the other way round, the sea was culled from above)
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setIndex(idx); g.boundingSphere = new THREE.Sphere(new THREE.Vector3(), 1e7);
   const swellGL = OX_SWELL.map(([L, A, dx, dz, ph]) => { const k = 2 * Math.PI / L, l = Math.hypot(dx, dz), w = Math.sqrt(9.81 * k); return `y += ${A.toFixed(3)} * sin(${(k * dx / l).toFixed(6)} * p.x + ${(k * dz / l).toFixed(6)} * p.y - ${w.toFixed(5)} * uT + ${ph.toFixed(3)});`; }).join('\n');
   const gradGL = OX_SWELL.map(([L, A, dx, dz, ph]) => { const k = 2 * Math.PI / L, l = Math.hypot(dx, dz), w = Math.sqrt(9.81 * k), kx = k * dx / l, kz = k * dz / l; return `{ float c = ${A.toFixed(3)} * cos(${kx.toFixed(6)} * p.x + ${kz.toFixed(6)} * p.y - ${w.toFixed(5)} * uT + ${ph.toFixed(3)}); gr += vec2(${kx.toFixed(6)}, ${kz.toFixed(6)}) * c; }`; }).join('\n');
@@ -362,7 +362,7 @@ OX_SETS.sydney = (app) => {
       glow += 3 * k / (1 + d * d / 4e6); }
     if (o.extra) o.extra(F, soft, adds, heat);
     F.end(); soft.end(); adds.end();
-    glowL.position.set(cp.x - 600, 400, cp.z - 300); glowL.intensity = Math.min(6e5, 2.2e5 * glow) * (1 - 0.8 * day);
+    glowL.position.set(cp.x - 600, 400, cp.z - 300); glowL.intensity = 2600 * (1 - Math.exp(-glow / 150)) * (1 - 0.8 * day);   // (~1 lux-ish of orange fill on the ferry at night)
     set.glow = glow;
   };
   set.frame = (t, shot, app2) => oxFerryFrame(set, t, shot, app2);
