@@ -1,0 +1,444 @@
+{
+ "id": "74-h74",
+ "text": "Hour seventy-four. Ninety-five percent.",
+ "seconds": 3.66,
+ "source": "forced-alignment",
+ "words": [
+  {
+   "text": "Hour",
+   "start": 0.1,
+   "end": 0.3
+  },
+  {
+   "text": "seventy-four.",
+   "start": 0.46,
+   "end": 1.2
+  },
+  {
+   "text": "Ninety-five",
+   "start": 1.86,
+   "end": 2.5
+  },
+  {
+   "text": "percent.",
+   "start": 2.58,
+   "end": 3.12
+  }
+ ],
+ "characters": [
+  {
+   "text": "H",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "text": "o",
+   "start": 0.08,
+   "end": 0.16
+  },
+  {
+   "text": "u",
+   "start": 0.16,
+   "end": 0.24
+  },
+  {
+   "text": "r",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "text": " ",
+   "start": 0.32,
+   "end": 0.4
+  },
+  {
+   "text": "s",
+   "start": 0.4,
+   "end": 0.48
+  },
+  {
+   "text": "e",
+   "start": 0.48,
+   "end": 0.56
+  },
+  {
+   "text": "v",
+   "start": 0.56,
+   "end": 0.6
+  },
+  {
+   "text": "e",
+   "start": 0.6,
+   "end": 0.64
+  },
+  {
+   "text": "n",
+   "start": 0.64,
+   "end": 0.68
+  },
+  {
+   "text": "t",
+   "start": 0.68,
+   "end": 0.72
+  },
+  {
+   "text": "y",
+   "start": 0.72,
+   "end": 1.2
+  },
+  {
+   "text": "-",
+   "start": 1.2,
+   "end": 1.296
+  },
+  {
+   "text": "f",
+   "start": 1.296,
+   "end": 1.392
+  },
+  {
+   "text": "o",
+   "start": 1.392,
+   "end": 1.488
+  },
+  {
+   "text": "u",
+   "start": 1.488,
+   "end": 1.584
+  },
+  {
+   "text": "r",
+   "start": 1.584,
+   "end": 1.68
+  },
+  {
+   "text": ".",
+   "start": 1.68,
+   "end": 1.76
+  },
+  {
+   "text": " ",
+   "start": 1.76,
+   "end": 1.84
+  },
+  {
+   "text": "N",
+   "start": 1.84,
+   "end": 1.92
+  },
+  {
+   "text": "i",
+   "start": 1.92,
+   "end": 2
+  },
+  {
+   "text": "n",
+   "start": 2,
+   "end": 2.08
+  },
+  {
+   "text": "e",
+   "start": 2.08,
+   "end": 2.133
+  },
+  {
+   "text": "t",
+   "start": 2.133,
+   "end": 2.187
+  },
+  {
+   "text": "y",
+   "start": 2.187,
+   "end": 2.24
+  },
+  {
+   "text": "-",
+   "start": 2.24,
+   "end": 2.288
+  },
+  {
+   "text": "f",
+   "start": 2.288,
+   "end": 2.336
+  },
+  {
+   "text": "i",
+   "start": 2.336,
+   "end": 2.384
+  },
+  {
+   "text": "v",
+   "start": 2.384,
+   "end": 2.432
+  },
+  {
+   "text": "e",
+   "start": 2.432,
+   "end": 2.48
+  },
+  {
+   "text": " ",
+   "start": 2.48,
+   "end": 2.56
+  },
+  {
+   "text": "p",
+   "start": 2.56,
+   "end": 2.709
+  },
+  {
+   "text": "e",
+   "start": 2.709,
+   "end": 2.857
+  },
+  {
+   "text": "r",
+   "start": 2.857,
+   "end": 3.006
+  },
+  {
+   "text": "c",
+   "start": 3.006,
+   "end": 3.154
+  },
+  {
+   "text": "e",
+   "start": 3.154,
+   "end": 3.303
+  },
+  {
+   "text": "n",
+   "start": 3.303,
+   "end": 3.451
+  },
+  {
+   "text": "t",
+   "start": 3.451,
+   "end": 3.6
+  },
+  {
+   "text": ".",
+   "start": 3.6,
+   "end": 3.68
+  }
+ ],
+ "tts_words": [
+  {
+   "text": "Hour",
+   "start": 0,
+   "end": 0.32
+  },
+  {
+   "text": "seventy-four.",
+   "start": 0.4,
+   "end": 1.76
+  },
+  {
+   "text": "Ninety-five",
+   "start": 1.84,
+   "end": 2.48
+  },
+  {
+   "text": "percent.",
+   "start": 2.56,
+   "end": 3.68
+  }
+ ],
+ "characters_forced": [
+  {
+   "text": "H",
+   "start": 0.1,
+   "end": 0.12
+  },
+  {
+   "text": "o",
+   "start": 0.14,
+   "end": 0.16
+  },
+  {
+   "text": "u",
+   "start": 0.16,
+   "end": 0.26
+  },
+  {
+   "text": "r",
+   "start": 0.28,
+   "end": 0.3
+  },
+  {
+   "text": " ",
+   "start": 0.3,
+   "end": 0.46
+  },
+  {
+   "text": "s",
+   "start": 0.46,
+   "end": 0.5
+  },
+  {
+   "text": "e",
+   "start": 0.5,
+   "end": 0.56
+  },
+  {
+   "text": "v",
+   "start": 0.56,
+   "end": 0.58
+  },
+  {
+   "text": "e",
+   "start": 0.58,
+   "end": 0.6
+  },
+  {
+   "text": "n",
+   "start": 0.6,
+   "end": 0.66
+  },
+  {
+   "text": "t",
+   "start": 0.66,
+   "end": 0.72
+  },
+  {
+   "text": "y",
+   "start": 0.72,
+   "end": 0.76
+  },
+  {
+   "text": "-",
+   "start": 0.76,
+   "end": 0.76
+  },
+  {
+   "text": "f",
+   "start": 0.88,
+   "end": 0.94
+  },
+  {
+   "text": "o",
+   "start": 0.96,
+   "end": 0.98
+  },
+  {
+   "text": "u",
+   "start": 0.98,
+   "end": 1.06
+  },
+  {
+   "text": "r",
+   "start": 1.06,
+   "end": 1.2
+  },
+  {
+   "text": ".",
+   "start": 1.2,
+   "end": 1.2
+  },
+  {
+   "text": " ",
+   "start": 1.2,
+   "end": 1.2
+  },
+  {
+   "text": "N",
+   "start": 1.86,
+   "end": 1.92
+  },
+  {
+   "text": "i",
+   "start": 1.92,
+   "end": 1.96
+  },
+  {
+   "text": "n",
+   "start": 1.96,
+   "end": 2
+  },
+  {
+   "text": "e",
+   "start": 2,
+   "end": 2.06
+  },
+  {
+   "text": "t",
+   "start": 2.06,
+   "end": 2.14
+  },
+  {
+   "text": "y",
+   "start": 2.14,
+   "end": 2.16
+  },
+  {
+   "text": "-",
+   "start": 2.16,
+   "end": 2.16
+  },
+  {
+   "text": "f",
+   "start": 2.28,
+   "end": 2.34
+  },
+  {
+   "text": "i",
+   "start": 2.34,
+   "end": 2.38
+  },
+  {
+   "text": "v",
+   "start": 2.38,
+   "end": 2.44
+  },
+  {
+   "text": "e",
+   "start": 2.44,
+   "end": 2.5
+  },
+  {
+   "text": " ",
+   "start": 2.5,
+   "end": 2.58
+  },
+  {
+   "text": "p",
+   "start": 2.58,
+   "end": 2.62
+  },
+  {
+   "text": "e",
+   "start": 2.62,
+   "end": 2.64
+  },
+  {
+   "text": "r",
+   "start": 2.64,
+   "end": 2.8
+  },
+  {
+   "text": "c",
+   "start": 2.8,
+   "end": 2.88
+  },
+  {
+   "text": "e",
+   "start": 2.88,
+   "end": 2.9
+  },
+  {
+   "text": "n",
+   "start": 2.9,
+   "end": 2.98
+  },
+  {
+   "text": "t",
+   "start": 2.98,
+   "end": 3.12
+  },
+  {
+   "text": ".",
+   "start": 3.12,
+   "end": 3.12
+  }
+ ]
+}

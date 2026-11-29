@@ -1,0 +1,274 @@
+{
+ "id": "66-good",
+ "text": "Here's some good news.",
+ "seconds": 1.52,
+ "source": "forced-alignment",
+ "words": [
+  {
+   "text": "Here's",
+   "start": 0.06,
+   "end": 0.24
+  },
+  {
+   "text": "some",
+   "start": 0.28,
+   "end": 0.42
+  },
+  {
+   "text": "good",
+   "start": 0.48,
+   "end": 0.62
+  },
+  {
+   "text": "news.",
+   "start": 0.68,
+   "end": 1.06
+  }
+ ],
+ "characters": [
+  {
+   "text": "H",
+   "start": 0,
+   "end": 0.02
+  },
+  {
+   "text": "e",
+   "start": 0.02,
+   "end": 0.04
+  },
+  {
+   "text": "r",
+   "start": 0.04,
+   "end": 0.06
+  },
+  {
+   "text": "e",
+   "start": 0.06,
+   "end": 0.08
+  },
+  {
+   "text": "'",
+   "start": 0.08,
+   "end": 0.16
+  },
+  {
+   "text": "s",
+   "start": 0.16,
+   "end": 0.24
+  },
+  {
+   "text": " ",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "text": "s",
+   "start": 0.32,
+   "end": 0.34
+  },
+  {
+   "text": "o",
+   "start": 0.34,
+   "end": 0.36
+  },
+  {
+   "text": "m",
+   "start": 0.36,
+   "end": 0.38
+  },
+  {
+   "text": "e",
+   "start": 0.38,
+   "end": 0.4
+  },
+  {
+   "text": " ",
+   "start": 0.4,
+   "end": 0.48
+  },
+  {
+   "text": "g",
+   "start": 0.48,
+   "end": 0.52
+  },
+  {
+   "text": "o",
+   "start": 0.52,
+   "end": 0.56
+  },
+  {
+   "text": "o",
+   "start": 0.56,
+   "end": 0.6
+  },
+  {
+   "text": "d",
+   "start": 0.6,
+   "end": 0.64
+  },
+  {
+   "text": " ",
+   "start": 0.64,
+   "end": 0.84
+  },
+  {
+   "text": "n",
+   "start": 0.84,
+   "end": 0.89
+  },
+  {
+   "text": "e",
+   "start": 0.89,
+   "end": 0.94
+  },
+  {
+   "text": "w",
+   "start": 0.94,
+   "end": 0.99
+  },
+  {
+   "text": "s",
+   "start": 0.99,
+   "end": 1.04
+  },
+  {
+   "text": ".",
+   "start": 1.04,
+   "end": 1.44
+  }
+ ],
+ "tts_words": [
+  {
+   "text": "Here's",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "text": "some",
+   "start": 0.32,
+   "end": 0.4
+  },
+  {
+   "text": "good",
+   "start": 0.48,
+   "end": 0.64
+  },
+  {
+   "text": "news.",
+   "start": 0.84,
+   "end": 1.44
+  }
+ ],
+ "characters_forced": [
+  {
+   "text": "H",
+   "start": 0.06,
+   "end": 0.08
+  },
+  {
+   "text": "e",
+   "start": 0.1,
+   "end": 0.12
+  },
+  {
+   "text": "r",
+   "start": 0.12,
+   "end": 0.14
+  },
+  {
+   "text": "e",
+   "start": 0.14,
+   "end": 0.16
+  },
+  {
+   "text": "'",
+   "start": 0.16,
+   "end": 0.16
+  },
+  {
+   "text": "s",
+   "start": 0.2,
+   "end": 0.24
+  },
+  {
+   "text": " ",
+   "start": 0.24,
+   "end": 0.28
+  },
+  {
+   "text": "s",
+   "start": 0.28,
+   "end": 0.3
+  },
+  {
+   "text": "o",
+   "start": 0.3,
+   "end": 0.34
+  },
+  {
+   "text": "m",
+   "start": 0.34,
+   "end": 0.36
+  },
+  {
+   "text": "e",
+   "start": 0.36,
+   "end": 0.42
+  },
+  {
+   "text": " ",
+   "start": 0.42,
+   "end": 0.48
+  },
+  {
+   "text": "g",
+   "start": 0.48,
+   "end": 0.5
+  },
+  {
+   "text": "o",
+   "start": 0.5,
+   "end": 0.54
+  },
+  {
+   "text": "o",
+   "start": 0.54,
+   "end": 0.58
+  },
+  {
+   "text": "d",
+   "start": 0.58,
+   "end": 0.62
+  },
+  {
+   "text": " ",
+   "start": 0.62,
+   "end": 0.68
+  },
+  {
+   "text": "n",
+   "start": 0.68,
+   "end": 0.74
+  },
+  {
+   "text": "e",
+   "start": 0.74,
+   "end": 0.86
+  },
+  {
+   "text": "w",
+   "start": 0.86,
+   "end": 1
+  },
+  {
+   "text": "s",
+   "start": 1,
+   "end": 1.06
+  },
+  {
+   "text": ".",
+   "start": 1.06,
+   "end": 1.06
+  }
+ ]
+}

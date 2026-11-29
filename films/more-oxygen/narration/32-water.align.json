@@ -1,0 +1,764 @@
+{
+ "id": "32-water",
+ "text": "Today, there's only one place where nothing can burn. The water.",
+ "seconds": 5.02,
+ "source": "forced-alignment",
+ "words": [
+  {
+   "text": "Today,",
+   "start": 0.06,
+   "end": 0.46
+  },
+  {
+   "text": "there's",
+   "start": 0.78,
+   "end": 0.98
+  },
+  {
+   "text": "only",
+   "start": 1.06,
+   "end": 1.26
+  },
+  {
+   "text": "one",
+   "start": 1.48,
+   "end": 1.66
+  },
+  {
+   "text": "place",
+   "start": 1.74,
+   "end": 2.14
+  },
+  {
+   "text": "where",
+   "start": 2.18,
+   "end": 2.34
+  },
+  {
+   "text": "nothing",
+   "start": 2.44,
+   "end": 2.78
+  },
+  {
+   "text": "can",
+   "start": 2.82,
+   "end": 2.98
+  },
+  {
+   "text": "burn.",
+   "start": 3.04,
+   "end": 3.4
+  },
+  {
+   "text": "The",
+   "start": 3.92,
+   "end": 4.019
+  },
+  {
+   "text": "water.",
+   "start": 4.1,
+   "end": 4.46
+  }
+ ],
+ "characters": [
+  {
+   "text": "T",
+   "start": 0,
+   "end": 0.096
+  },
+  {
+   "text": "o",
+   "start": 0.096,
+   "end": 0.192
+  },
+  {
+   "text": "d",
+   "start": 0.192,
+   "end": 0.288
+  },
+  {
+   "text": "a",
+   "start": 0.288,
+   "end": 0.384
+  },
+  {
+   "text": "y",
+   "start": 0.384,
+   "end": 0.48
+  },
+  {
+   "text": ",",
+   "start": 0.48,
+   "end": 0.72
+  },
+  {
+   "text": " ",
+   "start": 0.72,
+   "end": 0.8
+  },
+  {
+   "text": "t",
+   "start": 0.8,
+   "end": 0.816
+  },
+  {
+   "text": "h",
+   "start": 0.816,
+   "end": 0.832
+  },
+  {
+   "text": "e",
+   "start": 0.832,
+   "end": 0.848
+  },
+  {
+   "text": "r",
+   "start": 0.848,
+   "end": 0.864
+  },
+  {
+   "text": "e",
+   "start": 0.864,
+   "end": 0.88
+  },
+  {
+   "text": "'",
+   "start": 0.88,
+   "end": 0.92
+  },
+  {
+   "text": "s",
+   "start": 0.92,
+   "end": 0.96
+  },
+  {
+   "text": " ",
+   "start": 0.96,
+   "end": 1.08
+  },
+  {
+   "text": "o",
+   "start": 1.08,
+   "end": 1.11
+  },
+  {
+   "text": "n",
+   "start": 1.11,
+   "end": 1.14
+  },
+  {
+   "text": "l",
+   "start": 1.14,
+   "end": 1.17
+  },
+  {
+   "text": "y",
+   "start": 1.17,
+   "end": 1.2
+  },
+  {
+   "text": " ",
+   "start": 1.2,
+   "end": 1.44
+  },
+  {
+   "text": "o",
+   "start": 1.44,
+   "end": 1.493
+  },
+  {
+   "text": "n",
+   "start": 1.493,
+   "end": 1.547
+  },
+  {
+   "text": "e",
+   "start": 1.547,
+   "end": 1.6
+  },
+  {
+   "text": " ",
+   "start": 1.6,
+   "end": 1.68
+  },
+  {
+   "text": "p",
+   "start": 1.68,
+   "end": 1.76
+  },
+  {
+   "text": "l",
+   "start": 1.76,
+   "end": 1.84
+  },
+  {
+   "text": "a",
+   "start": 1.84,
+   "end": 1.92
+  },
+  {
+   "text": "c",
+   "start": 1.92,
+   "end": 2
+  },
+  {
+   "text": "e",
+   "start": 2,
+   "end": 2.08
+  },
+  {
+   "text": " ",
+   "start": 2.08,
+   "end": 2.16
+  },
+  {
+   "text": "w",
+   "start": 2.16,
+   "end": 2.176
+  },
+  {
+   "text": "h",
+   "start": 2.176,
+   "end": 2.192
+  },
+  {
+   "text": "e",
+   "start": 2.192,
+   "end": 2.208
+  },
+  {
+   "text": "r",
+   "start": 2.208,
+   "end": 2.224
+  },
+  {
+   "text": "e",
+   "start": 2.224,
+   "end": 2.24
+  },
+  {
+   "text": " ",
+   "start": 2.24,
+   "end": 2.4
+  },
+  {
+   "text": "n",
+   "start": 2.4,
+   "end": 2.446
+  },
+  {
+   "text": "o",
+   "start": 2.446,
+   "end": 2.491
+  },
+  {
+   "text": "t",
+   "start": 2.491,
+   "end": 2.537
+  },
+  {
+   "text": "h",
+   "start": 2.537,
+   "end": 2.583
+  },
+  {
+   "text": "i",
+   "start": 2.583,
+   "end": 2.629
+  },
+  {
+   "text": "n",
+   "start": 2.629,
+   "end": 2.674
+  },
+  {
+   "text": "g",
+   "start": 2.674,
+   "end": 2.72
+  },
+  {
+   "text": " ",
+   "start": 2.72,
+   "end": 2.8
+  },
+  {
+   "text": "c",
+   "start": 2.8,
+   "end": 2.853
+  },
+  {
+   "text": "a",
+   "start": 2.853,
+   "end": 2.907
+  },
+  {
+   "text": "n",
+   "start": 2.907,
+   "end": 2.96
+  },
+  {
+   "text": " ",
+   "start": 2.96,
+   "end": 3.04
+  },
+  {
+   "text": "b",
+   "start": 3.04,
+   "end": 3.12
+  },
+  {
+   "text": "u",
+   "start": 3.12,
+   "end": 3.2
+  },
+  {
+   "text": "r",
+   "start": 3.2,
+   "end": 3.28
+  },
+  {
+   "text": "n",
+   "start": 3.28,
+   "end": 3.36
+  },
+  {
+   "text": ".",
+   "start": 3.36,
+   "end": 3.84
+  },
+  {
+   "text": " ",
+   "start": 3.84,
+   "end": 3.88
+  },
+  {
+   "text": "T",
+   "start": 3.88,
+   "end": 3.893
+  },
+  {
+   "text": "h",
+   "start": 3.893,
+   "end": 3.907
+  },
+  {
+   "text": "e",
+   "start": 3.907,
+   "end": 3.92
+  },
+  {
+   "text": " ",
+   "start": 3.92,
+   "end": 4.08
+  },
+  {
+   "text": "w",
+   "start": 4.08,
+   "end": 4.16
+  },
+  {
+   "text": "a",
+   "start": 4.16,
+   "end": 4.24
+  },
+  {
+   "text": "t",
+   "start": 4.24,
+   "end": 4.32
+  },
+  {
+   "text": "e",
+   "start": 4.32,
+   "end": 4.4
+  },
+  {
+   "text": "r",
+   "start": 4.4,
+   "end": 4.48
+  },
+  {
+   "text": ".",
+   "start": 4.48,
+   "end": 4.96
+  }
+ ],
+ "tts_words": [
+  {
+   "text": "Today,",
+   "start": 0,
+   "end": 0.72
+  },
+  {
+   "text": "there's",
+   "start": 0.8,
+   "end": 0.96
+  },
+  {
+   "text": "only",
+   "start": 1.08,
+   "end": 1.2
+  },
+  {
+   "text": "one",
+   "start": 1.44,
+   "end": 1.6
+  },
+  {
+   "text": "place",
+   "start": 1.68,
+   "end": 2.08
+  },
+  {
+   "text": "where",
+   "start": 2.16,
+   "end": 2.24
+  },
+  {
+   "text": "nothing",
+   "start": 2.4,
+   "end": 2.72
+  },
+  {
+   "text": "can",
+   "start": 2.8,
+   "end": 2.96
+  },
+  {
+   "text": "burn.",
+   "start": 3.04,
+   "end": 3.84
+  },
+  {
+   "text": "The",
+   "start": 3.88,
+   "end": 3.92
+  },
+  {
+   "text": "water.",
+   "start": 4.08,
+   "end": 4.96
+  }
+ ],
+ "characters_forced": [
+  {
+   "text": "T",
+   "start": 0.06,
+   "end": 0.12
+  },
+  {
+   "text": "o",
+   "start": 0.12,
+   "end": 0.16
+  },
+  {
+   "text": "d",
+   "start": 0.16,
+   "end": 0.2
+  },
+  {
+   "text": "a",
+   "start": 0.2,
+   "end": 0.42
+  },
+  {
+   "text": "y",
+   "start": 0.42,
+   "end": 0.46
+  },
+  {
+   "text": ",",
+   "start": 0.46,
+   "end": 0.46
+  },
+  {
+   "text": " ",
+   "start": 0.46,
+   "end": 0.78
+  },
+  {
+   "text": "t",
+   "start": 0.78,
+   "end": 0.78
+  },
+  {
+   "text": "h",
+   "start": 0.8,
+   "end": 0.8
+  },
+  {
+   "text": "e",
+   "start": 0.8,
+   "end": 0.84
+  },
+  {
+   "text": "r",
+   "start": 0.84,
+   "end": 0.84
+  },
+  {
+   "text": "e",
+   "start": 0.84,
+   "end": 0.88
+  },
+  {
+   "text": "'",
+   "start": 0.88,
+   "end": 0.88
+  },
+  {
+   "text": "s",
+   "start": 0.92,
+   "end": 0.98
+  },
+  {
+   "text": " ",
+   "start": 0.98,
+   "end": 1.04
+  },
+  {
+   "text": "o",
+   "start": 1.06,
+   "end": 1.08
+  },
+  {
+   "text": "n",
+   "start": 1.08,
+   "end": 1.16
+  },
+  {
+   "text": "l",
+   "start": 1.16,
+   "end": 1.24
+  },
+  {
+   "text": "y",
+   "start": 1.24,
+   "end": 1.26
+  },
+  {
+   "text": " ",
+   "start": 1.26,
+   "end": 1.48
+  },
+  {
+   "text": "o",
+   "start": 1.48,
+   "end": 1.52
+  },
+  {
+   "text": "n",
+   "start": 1.52,
+   "end": 1.58
+  },
+  {
+   "text": "e",
+   "start": 1.58,
+   "end": 1.66
+  },
+  {
+   "text": " ",
+   "start": 1.66,
+   "end": 1.74
+  },
+  {
+   "text": "p",
+   "start": 1.74,
+   "end": 1.8
+  },
+  {
+   "text": "l",
+   "start": 1.8,
+   "end": 1.88
+  },
+  {
+   "text": "a",
+   "start": 1.88,
+   "end": 1.94
+  },
+  {
+   "text": "c",
+   "start": 1.94,
+   "end": 2.06
+  },
+  {
+   "text": "e",
+   "start": 2.06,
+   "end": 2.14
+  },
+  {
+   "text": " ",
+   "start": 2.14,
+   "end": 2.18
+  },
+  {
+   "text": "w",
+   "start": 2.18,
+   "end": 2.2
+  },
+  {
+   "text": "h",
+   "start": 2.2,
+   "end": 2.22
+  },
+  {
+   "text": "e",
+   "start": 2.22,
+   "end": 2.24
+  },
+  {
+   "text": "r",
+   "start": 2.24,
+   "end": 2.26
+  },
+  {
+   "text": "e",
+   "start": 2.26,
+   "end": 2.34
+  },
+  {
+   "text": " ",
+   "start": 2.34,
+   "end": 2.44
+  },
+  {
+   "text": "n",
+   "start": 2.44,
+   "end": 2.5
+  },
+  {
+   "text": "o",
+   "start": 2.5,
+   "end": 2.54
+  },
+  {
+   "text": "t",
+   "start": 2.54,
+   "end": 2.6
+  },
+  {
+   "text": "h",
+   "start": 2.6,
+   "end": 2.66
+  },
+  {
+   "text": "i",
+   "start": 2.66,
+   "end": 2.68
+  },
+  {
+   "text": "n",
+   "start": 2.68,
+   "end": 2.72
+  },
+  {
+   "text": "g",
+   "start": 2.72,
+   "end": 2.78
+  },
+  {
+   "text": " ",
+   "start": 2.78,
+   "end": 2.82
+  },
+  {
+   "text": "c",
+   "start": 2.82,
+   "end": 2.84
+  },
+  {
+   "text": "a",
+   "start": 2.84,
+   "end": 2.92
+  },
+  {
+   "text": "n",
+   "start": 2.92,
+   "end": 2.98
+  },
+  {
+   "text": " ",
+   "start": 2.98,
+   "end": 3.04
+  },
+  {
+   "text": "b",
+   "start": 3.04,
+   "end": 3.1
+  },
+  {
+   "text": "u",
+   "start": 3.1,
+   "end": 3.14
+  },
+  {
+   "text": "r",
+   "start": 3.14,
+   "end": 3.24
+  },
+  {
+   "text": "n",
+   "start": 3.32,
+   "end": 3.4
+  },
+  {
+   "text": ".",
+   "start": 3.4,
+   "end": 3.4
+  },
+  {
+   "text": " ",
+   "start": 3.4,
+   "end": 3.4
+  },
+  {
+   "text": "T",
+   "start": 3.92,
+   "end": 3.94
+  },
+  {
+   "text": "h",
+   "start": 3.94,
+   "end": 3.96
+  },
+  {
+   "text": "e",
+   "start": 3.96,
+   "end": 4.019
+  },
+  {
+   "text": " ",
+   "start": 4.019,
+   "end": 4.1
+  },
+  {
+   "text": "w",
+   "start": 4.1,
+   "end": 4.18
+  },
+  {
+   "text": "a",
+   "start": 4.18,
+   "end": 4.24
+  },
+  {
+   "text": "t",
+   "start": 4.24,
+   "end": 4.3
+  },
+  {
+   "text": "e",
+   "start": 4.3,
+   "end": 4.42
+  },
+  {
+   "text": "r",
+   "start": 4.42,
+   "end": 4.46
+  },
+  {
+   "text": ".",
+   "start": 4.46,
+   "end": 4.46
+  }
+ ]
+}

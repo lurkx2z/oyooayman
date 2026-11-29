@@ -1,0 +1,414 @@
+{
+ "id": "36-wharf",
+ "text": "Everyone's heading for the harbour.",
+ "seconds": 1.99,
+ "source": "forced-alignment",
+ "words": [
+  {
+   "text": "Everyone's",
+   "start": 0.08,
+   "end": 0.48
+  },
+  {
+   "text": "heading",
+   "start": 0.52,
+   "end": 0.76
+  },
+  {
+   "text": "for",
+   "start": 0.8,
+   "end": 0.88
+  },
+  {
+   "text": "the",
+   "start": 0.92,
+   "end": 0.98
+  },
+  {
+   "text": "harbour.",
+   "start": 1.04,
+   "end": 1.44
+  }
+ ],
+ "characters": [
+  {
+   "text": "E",
+   "start": 0,
+   "end": 0.05
+  },
+  {
+   "text": "v",
+   "start": 0.05,
+   "end": 0.1
+  },
+  {
+   "text": "e",
+   "start": 0.1,
+   "end": 0.15
+  },
+  {
+   "text": "r",
+   "start": 0.15,
+   "end": 0.2
+  },
+  {
+   "text": "y",
+   "start": 0.2,
+   "end": 0.25
+  },
+  {
+   "text": "o",
+   "start": 0.25,
+   "end": 0.3
+  },
+  {
+   "text": "n",
+   "start": 0.3,
+   "end": 0.35
+  },
+  {
+   "text": "e",
+   "start": 0.35,
+   "end": 0.4
+  },
+  {
+   "text": "'",
+   "start": 0.4,
+   "end": 0.44
+  },
+  {
+   "text": "s",
+   "start": 0.44,
+   "end": 0.48
+  },
+  {
+   "text": " ",
+   "start": 0.48,
+   "end": 0.6
+  },
+  {
+   "text": "h",
+   "start": 0.6,
+   "end": 0.617
+  },
+  {
+   "text": "e",
+   "start": 0.617,
+   "end": 0.634
+  },
+  {
+   "text": "a",
+   "start": 0.634,
+   "end": 0.651
+  },
+  {
+   "text": "d",
+   "start": 0.651,
+   "end": 0.669
+  },
+  {
+   "text": "i",
+   "start": 0.669,
+   "end": 0.686
+  },
+  {
+   "text": "n",
+   "start": 0.686,
+   "end": 0.703
+  },
+  {
+   "text": "g",
+   "start": 0.703,
+   "end": 0.72
+  },
+  {
+   "text": " ",
+   "start": 0.72,
+   "end": 0.8
+  },
+  {
+   "text": "f",
+   "start": 0.8,
+   "end": 0.827
+  },
+  {
+   "text": "o",
+   "start": 0.827,
+   "end": 0.853
+  },
+  {
+   "text": "r",
+   "start": 0.853,
+   "end": 0.88
+  },
+  {
+   "text": " ",
+   "start": 0.88,
+   "end": 0.92
+  },
+  {
+   "text": "t",
+   "start": 0.92,
+   "end": 0.933
+  },
+  {
+   "text": "h",
+   "start": 0.933,
+   "end": 0.947
+  },
+  {
+   "text": "e",
+   "start": 0.947,
+   "end": 0.96
+  },
+  {
+   "text": " ",
+   "start": 0.96,
+   "end": 1.04
+  },
+  {
+   "text": "h",
+   "start": 1.04,
+   "end": 1.093
+  },
+  {
+   "text": "a",
+   "start": 1.093,
+   "end": 1.147
+  },
+  {
+   "text": "r",
+   "start": 1.147,
+   "end": 1.2
+  },
+  {
+   "text": "b",
+   "start": 1.2,
+   "end": 1.26
+  },
+  {
+   "text": "o",
+   "start": 1.26,
+   "end": 1.32
+  },
+  {
+   "text": "u",
+   "start": 1.32,
+   "end": 1.38
+  },
+  {
+   "text": "r",
+   "start": 1.38,
+   "end": 1.44
+  },
+  {
+   "text": ".",
+   "start": 1.44,
+   "end": 1.92
+  }
+ ],
+ "tts_words": [
+  {
+   "text": "Everyone's",
+   "start": 0,
+   "end": 0.48
+  },
+  {
+   "text": "heading",
+   "start": 0.6,
+   "end": 0.72
+  },
+  {
+   "text": "for",
+   "start": 0.8,
+   "end": 0.88
+  },
+  {
+   "text": "the",
+   "start": 0.92,
+   "end": 0.96
+  },
+  {
+   "text": "harbour.",
+   "start": 1.04,
+   "end": 1.92
+  }
+ ],
+ "characters_forced": [
+  {
+   "text": "E",
+   "start": 0.08,
+   "end": 0.14
+  },
+  {
+   "text": "v",
+   "start": 0.14,
+   "end": 0.16
+  },
+  {
+   "text": "e",
+   "start": 0.16,
+   "end": 0.18
+  },
+  {
+   "text": "r",
+   "start": 0.18,
+   "end": 0.24
+  },
+  {
+   "text": "y",
+   "start": 0.24,
+   "end": 0.3
+  },
+  {
+   "text": "o",
+   "start": 0.3,
+   "end": 0.34
+  },
+  {
+   "text": "n",
+   "start": 0.34,
+   "end": 0.38
+  },
+  {
+   "text": "e",
+   "start": 0.38,
+   "end": 0.4
+  },
+  {
+   "text": "'",
+   "start": 0.4,
+   "end": 0.4
+  },
+  {
+   "text": "s",
+   "start": 0.44,
+   "end": 0.48
+  },
+  {
+   "text": " ",
+   "start": 0.48,
+   "end": 0.52
+  },
+  {
+   "text": "h",
+   "start": 0.52,
+   "end": 0.56
+  },
+  {
+   "text": "e",
+   "start": 0.56,
+   "end": 0.58
+  },
+  {
+   "text": "a",
+   "start": 0.58,
+   "end": 0.62
+  },
+  {
+   "text": "d",
+   "start": 0.62,
+   "end": 0.64
+  },
+  {
+   "text": "i",
+   "start": 0.64,
+   "end": 0.68
+  },
+  {
+   "text": "n",
+   "start": 0.68,
+   "end": 0.7
+  },
+  {
+   "text": "g",
+   "start": 0.7,
+   "end": 0.76
+  },
+  {
+   "text": " ",
+   "start": 0.76,
+   "end": 0.8
+  },
+  {
+   "text": "f",
+   "start": 0.8,
+   "end": 0.82
+  },
+  {
+   "text": "o",
+   "start": 0.82,
+   "end": 0.84
+  },
+  {
+   "text": "r",
+   "start": 0.84,
+   "end": 0.88
+  },
+  {
+   "text": " ",
+   "start": 0.88,
+   "end": 0.92
+  },
+  {
+   "text": "t",
+   "start": 0.92,
+   "end": 0.94
+  },
+  {
+   "text": "h",
+   "start": 0.94,
+   "end": 0.94
+  },
+  {
+   "text": "e",
+   "start": 0.94,
+   "end": 0.98
+  },
+  {
+   "text": " ",
+   "start": 0.98,
+   "end": 1.04
+  },
+  {
+   "text": "h",
+   "start": 1.04,
+   "end": 1.12
+  },
+  {
+   "text": "a",
+   "start": 1.12,
+   "end": 1.16
+  },
+  {
+   "text": "r",
+   "start": 1.18,
+   "end": 1.26
+  },
+  {
+   "text": "b",
+   "start": 1.26,
+   "end": 1.28
+  },
+  {
+   "text": "o",
+   "start": 1.28,
+   "end": 1.32
+  },
+  {
+   "text": "u",
+   "start": 1.32,
+   "end": 1.4
+  },
+  {
+   "text": "r",
+   "start": 1.4,
+   "end": 1.44
+  },
+  {
+   "text": ".",
+   "start": 1.44,
+   "end": 1.44
+  }
+ ]
+}

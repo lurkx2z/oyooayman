@@ -1,0 +1,574 @@
+{
+ "id": "48-glow",
+ "text": "From space, the night side of Earth is glowing.",
+ "seconds": 3.58,
+ "source": "forced-alignment",
+ "words": [
+  {
+   "text": "From",
+   "start": 0.08,
+   "end": 0.22
+  },
+  {
+   "text": "space,",
+   "start": 0.4,
+   "end": 0.8
+  },
+  {
+   "text": "the",
+   "start": 1.1,
+   "end": 1.2
+  },
+  {
+   "text": "night",
+   "start": 1.26,
+   "end": 1.48
+  },
+  {
+   "text": "side",
+   "start": 1.54,
+   "end": 1.74
+  },
+  {
+   "text": "of",
+   "start": 1.78,
+   "end": 1.88
+  },
+  {
+   "text": "Earth",
+   "start": 1.96,
+   "end": 2.26
+  },
+  {
+   "text": "is",
+   "start": 2.34,
+   "end": 2.48
+  },
+  {
+   "text": "glowing.",
+   "start": 2.56,
+   "end": 3.1
+  }
+ ],
+ "characters": [
+  {
+   "text": "F",
+   "start": 0,
+   "end": 0.06
+  },
+  {
+   "text": "r",
+   "start": 0.06,
+   "end": 0.12
+  },
+  {
+   "text": "o",
+   "start": 0.12,
+   "end": 0.18
+  },
+  {
+   "text": "m",
+   "start": 0.18,
+   "end": 0.24
+  },
+  {
+   "text": " ",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "text": "s",
+   "start": 0.32,
+   "end": 0.416
+  },
+  {
+   "text": "p",
+   "start": 0.416,
+   "end": 0.512
+  },
+  {
+   "text": "a",
+   "start": 0.512,
+   "end": 0.608
+  },
+  {
+   "text": "c",
+   "start": 0.608,
+   "end": 0.704
+  },
+  {
+   "text": "e",
+   "start": 0.704,
+   "end": 0.8
+  },
+  {
+   "text": ",",
+   "start": 0.8,
+   "end": 1.04
+  },
+  {
+   "text": " ",
+   "start": 1.04,
+   "end": 1.12
+  },
+  {
+   "text": "t",
+   "start": 1.12,
+   "end": 1.147
+  },
+  {
+   "text": "h",
+   "start": 1.147,
+   "end": 1.173
+  },
+  {
+   "text": "e",
+   "start": 1.173,
+   "end": 1.2
+  },
+  {
+   "text": " ",
+   "start": 1.2,
+   "end": 1.32
+  },
+  {
+   "text": "n",
+   "start": 1.32,
+   "end": 1.344
+  },
+  {
+   "text": "i",
+   "start": 1.344,
+   "end": 1.368
+  },
+  {
+   "text": "g",
+   "start": 1.368,
+   "end": 1.392
+  },
+  {
+   "text": "h",
+   "start": 1.392,
+   "end": 1.416
+  },
+  {
+   "text": "t",
+   "start": 1.416,
+   "end": 1.44
+  },
+  {
+   "text": " ",
+   "start": 1.44,
+   "end": 1.52
+  },
+  {
+   "text": "s",
+   "start": 1.52,
+   "end": 1.56
+  },
+  {
+   "text": "i",
+   "start": 1.56,
+   "end": 1.6
+  },
+  {
+   "text": "d",
+   "start": 1.6,
+   "end": 1.64
+  },
+  {
+   "text": "e",
+   "start": 1.64,
+   "end": 1.68
+  },
+  {
+   "text": " ",
+   "start": 1.68,
+   "end": 1.76
+  },
+  {
+   "text": "o",
+   "start": 1.76,
+   "end": 1.8
+  },
+  {
+   "text": "f",
+   "start": 1.8,
+   "end": 1.84
+  },
+  {
+   "text": " ",
+   "start": 1.84,
+   "end": 1.92
+  },
+  {
+   "text": "E",
+   "start": 1.92,
+   "end": 1.984
+  },
+  {
+   "text": "a",
+   "start": 1.984,
+   "end": 2.048
+  },
+  {
+   "text": "r",
+   "start": 2.048,
+   "end": 2.112
+  },
+  {
+   "text": "t",
+   "start": 2.112,
+   "end": 2.176
+  },
+  {
+   "text": "h",
+   "start": 2.176,
+   "end": 2.24
+  },
+  {
+   "text": " ",
+   "start": 2.24,
+   "end": 2.32
+  },
+  {
+   "text": "i",
+   "start": 2.32,
+   "end": 2.4
+  },
+  {
+   "text": "s",
+   "start": 2.4,
+   "end": 2.48
+  },
+  {
+   "text": " ",
+   "start": 2.48,
+   "end": 2.6
+  },
+  {
+   "text": "g",
+   "start": 2.6,
+   "end": 2.66
+  },
+  {
+   "text": "l",
+   "start": 2.66,
+   "end": 2.72
+  },
+  {
+   "text": "o",
+   "start": 2.72,
+   "end": 2.88
+  },
+  {
+   "text": "w",
+   "start": 2.88,
+   "end": 3.04
+  },
+  {
+   "text": "i",
+   "start": 3.04,
+   "end": 3.2
+  },
+  {
+   "text": "n",
+   "start": 3.2,
+   "end": 3.36
+  },
+  {
+   "text": "g",
+   "start": 3.36,
+   "end": 3.52
+  },
+  {
+   "text": ".",
+   "start": 3.52,
+   "end": 3.6
+  }
+ ],
+ "tts_words": [
+  {
+   "text": "From",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "text": "space,",
+   "start": 0.32,
+   "end": 1.04
+  },
+  {
+   "text": "the",
+   "start": 1.12,
+   "end": 1.2
+  },
+  {
+   "text": "night",
+   "start": 1.32,
+   "end": 1.44
+  },
+  {
+   "text": "side",
+   "start": 1.52,
+   "end": 1.68
+  },
+  {
+   "text": "of",
+   "start": 1.76,
+   "end": 1.84
+  },
+  {
+   "text": "Earth",
+   "start": 1.92,
+   "end": 2.24
+  },
+  {
+   "text": "is",
+   "start": 2.32,
+   "end": 2.48
+  },
+  {
+   "text": "glowing.",
+   "start": 2.6,
+   "end": 3.6
+  }
+ ],
+ "characters_forced": [
+  {
+   "text": "F",
+   "start": 0.08,
+   "end": 0.12
+  },
+  {
+   "text": "r",
+   "start": 0.12,
+   "end": 0.14
+  },
+  {
+   "text": "o",
+   "start": 0.14,
+   "end": 0.18
+  },
+  {
+   "text": "m",
+   "start": 0.18,
+   "end": 0.22
+  },
+  {
+   "text": " ",
+   "start": 0.22,
+   "end": 0.38
+  },
+  {
+   "text": "s",
+   "start": 0.4,
+   "end": 0.42
+  },
+  {
+   "text": "p",
+   "start": 0.42,
+   "end": 0.5
+  },
+  {
+   "text": "a",
+   "start": 0.5,
+   "end": 0.6
+  },
+  {
+   "text": "c",
+   "start": 0.6,
+   "end": 0.76
+  },
+  {
+   "text": "e",
+   "start": 0.76,
+   "end": 0.8
+  },
+  {
+   "text": ",",
+   "start": 0.8,
+   "end": 0.8
+  },
+  {
+   "text": " ",
+   "start": 0.8,
+   "end": 1.1
+  },
+  {
+   "text": "t",
+   "start": 1.1,
+   "end": 1.12
+  },
+  {
+   "text": "h",
+   "start": 1.12,
+   "end": 1.14
+  },
+  {
+   "text": "e",
+   "start": 1.14,
+   "end": 1.2
+  },
+  {
+   "text": " ",
+   "start": 1.2,
+   "end": 1.26
+  },
+  {
+   "text": "n",
+   "start": 1.26,
+   "end": 1.32
+  },
+  {
+   "text": "i",
+   "start": 1.32,
+   "end": 1.36
+  },
+  {
+   "text": "g",
+   "start": 1.36,
+   "end": 1.38
+  },
+  {
+   "text": "h",
+   "start": 1.38,
+   "end": 1.4
+  },
+  {
+   "text": "t",
+   "start": 1.4,
+   "end": 1.48
+  },
+  {
+   "text": " ",
+   "start": 1.48,
+   "end": 1.54
+  },
+  {
+   "text": "s",
+   "start": 1.54,
+   "end": 1.62
+  },
+  {
+   "text": "i",
+   "start": 1.62,
+   "end": 1.66
+  },
+  {
+   "text": "d",
+   "start": 1.66,
+   "end": 1.7
+  },
+  {
+   "text": "e",
+   "start": 1.7,
+   "end": 1.74
+  },
+  {
+   "text": " ",
+   "start": 1.74,
+   "end": 1.78
+  },
+  {
+   "text": "o",
+   "start": 1.78,
+   "end": 1.82
+  },
+  {
+   "text": "f",
+   "start": 1.82,
+   "end": 1.88
+  },
+  {
+   "text": " ",
+   "start": 1.88,
+   "end": 1.94
+  },
+  {
+   "text": "E",
+   "start": 1.96,
+   "end": 1.98
+  },
+  {
+   "text": "a",
+   "start": 1.98,
+   "end": 2.02
+  },
+  {
+   "text": "r",
+   "start": 2.04,
+   "end": 2.08
+  },
+  {
+   "text": "t",
+   "start": 2.08,
+   "end": 2.16
+  },
+  {
+   "text": "h",
+   "start": 2.18,
+   "end": 2.26
+  },
+  {
+   "text": " ",
+   "start": 2.26,
+   "end": 2.34
+  },
+  {
+   "text": "i",
+   "start": 2.34,
+   "end": 2.4
+  },
+  {
+   "text": "s",
+   "start": 2.4,
+   "end": 2.48
+  },
+  {
+   "text": " ",
+   "start": 2.48,
+   "end": 2.56
+  },
+  {
+   "text": "g",
+   "start": 2.56,
+   "end": 2.64
+  },
+  {
+   "text": "l",
+   "start": 2.64,
+   "end": 2.7
+  },
+  {
+   "text": "o",
+   "start": 2.7,
+   "end": 2.76
+  },
+  {
+   "text": "w",
+   "start": 2.76,
+   "end": 2.88
+  },
+  {
+   "text": "i",
+   "start": 2.88,
+   "end": 2.92
+  },
+  {
+   "text": "n",
+   "start": 2.92,
+   "end": 3.02
+  },
+  {
+   "text": "g",
+   "start": 3.02,
+   "end": 3.1
+  },
+  {
+   "text": ".",
+   "start": 3.1,
+   "end": 3.1
+  }
+ ]
+}

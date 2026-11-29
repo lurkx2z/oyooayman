@@ -1,0 +1,774 @@
+{
+ "id": "46-slow",
+ "text": "But that took millions of years. Nothing's getting bigger tonight.",
+ "seconds": 4.47,
+ "source": "forced-alignment",
+ "words": [
+  {
+   "text": "But",
+   "start": 0.02,
+   "end": 0.14
+  },
+  {
+   "text": "that",
+   "start": 0.2,
+   "end": 0.34
+  },
+  {
+   "text": "took",
+   "start": 0.4,
+   "end": 0.64
+  },
+  {
+   "text": "millions",
+   "start": 0.86,
+   "end": 1.32
+  },
+  {
+   "text": "of",
+   "start": 1.38,
+   "end": 1.48
+  },
+  {
+   "text": "years.",
+   "start": 1.56,
+   "end": 2
+  },
+  {
+   "text": "Nothing's",
+   "start": 2.48,
+   "end": 2.82
+  },
+  {
+   "text": "getting",
+   "start": 2.84,
+   "end": 3.06
+  },
+  {
+   "text": "bigger",
+   "start": 3.12,
+   "end": 3.32
+  },
+  {
+   "text": "tonight.",
+   "start": 3.38,
+   "end": 3.82
+  }
+ ],
+ "characters": [
+  {
+   "text": "B",
+   "start": 0,
+   "end": 0.027
+  },
+  {
+   "text": "u",
+   "start": 0.027,
+   "end": 0.053
+  },
+  {
+   "text": "t",
+   "start": 0.053,
+   "end": 0.08
+  },
+  {
+   "text": " ",
+   "start": 0.08,
+   "end": 0.16
+  },
+  {
+   "text": "t",
+   "start": 0.16,
+   "end": 0.2
+  },
+  {
+   "text": "h",
+   "start": 0.2,
+   "end": 0.24
+  },
+  {
+   "text": "a",
+   "start": 0.24,
+   "end": 0.28
+  },
+  {
+   "text": "t",
+   "start": 0.28,
+   "end": 0.32
+  },
+  {
+   "text": " ",
+   "start": 0.32,
+   "end": 0.44
+  },
+  {
+   "text": "t",
+   "start": 0.44,
+   "end": 0.47
+  },
+  {
+   "text": "o",
+   "start": 0.47,
+   "end": 0.5
+  },
+  {
+   "text": "o",
+   "start": 0.5,
+   "end": 0.53
+  },
+  {
+   "text": "k",
+   "start": 0.53,
+   "end": 0.56
+  },
+  {
+   "text": " ",
+   "start": 0.56,
+   "end": 0.8
+  },
+  {
+   "text": "m",
+   "start": 0.8,
+   "end": 0.86
+  },
+  {
+   "text": "i",
+   "start": 0.86,
+   "end": 0.92
+  },
+  {
+   "text": "l",
+   "start": 0.92,
+   "end": 0.98
+  },
+  {
+   "text": "l",
+   "start": 0.98,
+   "end": 1.04
+  },
+  {
+   "text": "i",
+   "start": 1.04,
+   "end": 1.1
+  },
+  {
+   "text": "o",
+   "start": 1.1,
+   "end": 1.16
+  },
+  {
+   "text": "n",
+   "start": 1.16,
+   "end": 1.22
+  },
+  {
+   "text": "s",
+   "start": 1.22,
+   "end": 1.28
+  },
+  {
+   "text": " ",
+   "start": 1.28,
+   "end": 1.36
+  },
+  {
+   "text": "o",
+   "start": 1.36,
+   "end": 1.4
+  },
+  {
+   "text": "f",
+   "start": 1.4,
+   "end": 1.44
+  },
+  {
+   "text": " ",
+   "start": 1.44,
+   "end": 1.52
+  },
+  {
+   "text": "y",
+   "start": 1.52,
+   "end": 1.616
+  },
+  {
+   "text": "e",
+   "start": 1.616,
+   "end": 1.712
+  },
+  {
+   "text": "a",
+   "start": 1.712,
+   "end": 1.808
+  },
+  {
+   "text": "r",
+   "start": 1.808,
+   "end": 1.904
+  },
+  {
+   "text": "s",
+   "start": 1.904,
+   "end": 2
+  },
+  {
+   "text": ".",
+   "start": 2,
+   "end": 2.4
+  },
+  {
+   "text": " ",
+   "start": 2.4,
+   "end": 2.48
+  },
+  {
+   "text": "N",
+   "start": 2.48,
+   "end": 2.514
+  },
+  {
+   "text": "o",
+   "start": 2.514,
+   "end": 2.549
+  },
+  {
+   "text": "t",
+   "start": 2.549,
+   "end": 2.583
+  },
+  {
+   "text": "h",
+   "start": 2.583,
+   "end": 2.617
+  },
+  {
+   "text": "i",
+   "start": 2.617,
+   "end": 2.651
+  },
+  {
+   "text": "n",
+   "start": 2.651,
+   "end": 2.686
+  },
+  {
+   "text": "g",
+   "start": 2.686,
+   "end": 2.72
+  },
+  {
+   "text": "'",
+   "start": 2.72,
+   "end": 2.76
+  },
+  {
+   "text": "s",
+   "start": 2.76,
+   "end": 2.8
+  },
+  {
+   "text": " ",
+   "start": 2.8,
+   "end": 2.92
+  },
+  {
+   "text": "g",
+   "start": 2.92,
+   "end": 2.937
+  },
+  {
+   "text": "e",
+   "start": 2.937,
+   "end": 2.954
+  },
+  {
+   "text": "t",
+   "start": 2.954,
+   "end": 2.971
+  },
+  {
+   "text": "t",
+   "start": 2.971,
+   "end": 2.989
+  },
+  {
+   "text": "i",
+   "start": 2.989,
+   "end": 3.006
+  },
+  {
+   "text": "n",
+   "start": 3.006,
+   "end": 3.023
+  },
+  {
+   "text": "g",
+   "start": 3.023,
+   "end": 3.04
+  },
+  {
+   "text": " ",
+   "start": 3.04,
+   "end": 3.08
+  },
+  {
+   "text": "b",
+   "start": 3.08,
+   "end": 3.12
+  },
+  {
+   "text": "i",
+   "start": 3.12,
+   "end": 3.152
+  },
+  {
+   "text": "g",
+   "start": 3.152,
+   "end": 3.184
+  },
+  {
+   "text": "g",
+   "start": 3.184,
+   "end": 3.216
+  },
+  {
+   "text": "e",
+   "start": 3.216,
+   "end": 3.248
+  },
+  {
+   "text": "r",
+   "start": 3.248,
+   "end": 3.28
+  },
+  {
+   "text": " ",
+   "start": 3.28,
+   "end": 3.36
+  },
+  {
+   "text": "t",
+   "start": 3.36,
+   "end": 3.413
+  },
+  {
+   "text": "o",
+   "start": 3.413,
+   "end": 3.467
+  },
+  {
+   "text": "n",
+   "start": 3.467,
+   "end": 3.52
+  },
+  {
+   "text": "i",
+   "start": 3.52,
+   "end": 3.58
+  },
+  {
+   "text": "g",
+   "start": 3.58,
+   "end": 3.64
+  },
+  {
+   "text": "h",
+   "start": 3.64,
+   "end": 3.7
+  },
+  {
+   "text": "t",
+   "start": 3.7,
+   "end": 3.76
+  },
+  {
+   "text": ".",
+   "start": 3.76,
+   "end": 4.4
+  }
+ ],
+ "tts_words": [
+  {
+   "text": "But",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "text": "that",
+   "start": 0.16,
+   "end": 0.32
+  },
+  {
+   "text": "took",
+   "start": 0.44,
+   "end": 0.56
+  },
+  {
+   "text": "millions",
+   "start": 0.8,
+   "end": 1.28
+  },
+  {
+   "text": "of",
+   "start": 1.36,
+   "end": 1.44
+  },
+  {
+   "text": "years.",
+   "start": 1.52,
+   "end": 2.4
+  },
+  {
+   "text": "Nothing's",
+   "start": 2.48,
+   "end": 2.8
+  },
+  {
+   "text": "getting",
+   "start": 2.92,
+   "end": 3.04
+  },
+  {
+   "text": "bigger",
+   "start": 3.08,
+   "end": 3.28
+  },
+  {
+   "text": "tonight.",
+   "start": 3.36,
+   "end": 4.4
+  }
+ ],
+ "characters_forced": [
+  {
+   "text": "B",
+   "start": 0.02,
+   "end": 0.04
+  },
+  {
+   "text": "u",
+   "start": 0.04,
+   "end": 0.08
+  },
+  {
+   "text": "t",
+   "start": 0.08,
+   "end": 0.14
+  },
+  {
+   "text": " ",
+   "start": 0.14,
+   "end": 0.2
+  },
+  {
+   "text": "t",
+   "start": 0.2,
+   "end": 0.22
+  },
+  {
+   "text": "h",
+   "start": 0.22,
+   "end": 0.22
+  },
+  {
+   "text": "a",
+   "start": 0.22,
+   "end": 0.28
+  },
+  {
+   "text": "t",
+   "start": 0.28,
+   "end": 0.34
+  },
+  {
+   "text": " ",
+   "start": 0.34,
+   "end": 0.4
+  },
+  {
+   "text": "t",
+   "start": 0.4,
+   "end": 0.44
+  },
+  {
+   "text": "o",
+   "start": 0.44,
+   "end": 0.48
+  },
+  {
+   "text": "o",
+   "start": 0.48,
+   "end": 0.54
+  },
+  {
+   "text": "k",
+   "start": 0.54,
+   "end": 0.64
+  },
+  {
+   "text": " ",
+   "start": 0.64,
+   "end": 0.86
+  },
+  {
+   "text": "m",
+   "start": 0.86,
+   "end": 0.92
+  },
+  {
+   "text": "i",
+   "start": 0.92,
+   "end": 0.94
+  },
+  {
+   "text": "l",
+   "start": 0.96,
+   "end": 1.02
+  },
+  {
+   "text": "l",
+   "start": 1.02,
+   "end": 1.08
+  },
+  {
+   "text": "i",
+   "start": 1.08,
+   "end": 1.14
+  },
+  {
+   "text": "o",
+   "start": 1.14,
+   "end": 1.22
+  },
+  {
+   "text": "n",
+   "start": 1.22,
+   "end": 1.24
+  },
+  {
+   "text": "s",
+   "start": 1.28,
+   "end": 1.32
+  },
+  {
+   "text": " ",
+   "start": 1.32,
+   "end": 1.38
+  },
+  {
+   "text": "o",
+   "start": 1.38,
+   "end": 1.42
+  },
+  {
+   "text": "f",
+   "start": 1.42,
+   "end": 1.48
+  },
+  {
+   "text": " ",
+   "start": 1.48,
+   "end": 1.56
+  },
+  {
+   "text": "y",
+   "start": 1.56,
+   "end": 1.62
+  },
+  {
+   "text": "e",
+   "start": 1.62,
+   "end": 1.66
+  },
+  {
+   "text": "a",
+   "start": 1.66,
+   "end": 1.78
+  },
+  {
+   "text": "r",
+   "start": 1.78,
+   "end": 1.96
+  },
+  {
+   "text": "s",
+   "start": 1.96,
+   "end": 2
+  },
+  {
+   "text": ".",
+   "start": 2,
+   "end": 2
+  },
+  {
+   "text": " ",
+   "start": 2,
+   "end": 2.48
+  },
+  {
+   "text": "N",
+   "start": 2.48,
+   "end": 2.54
+  },
+  {
+   "text": "o",
+   "start": 2.54,
+   "end": 2.56
+  },
+  {
+   "text": "t",
+   "start": 2.56,
+   "end": 2.62
+  },
+  {
+   "text": "h",
+   "start": 2.62,
+   "end": 2.64
+  },
+  {
+   "text": "i",
+   "start": 2.64,
+   "end": 2.68
+  },
+  {
+   "text": "n",
+   "start": 2.68,
+   "end": 2.7
+  },
+  {
+   "text": "g",
+   "start": 2.7,
+   "end": 2.72
+  },
+  {
+   "text": "'",
+   "start": 2.72,
+   "end": 2.72
+  },
+  {
+   "text": "s",
+   "start": 2.78,
+   "end": 2.82
+  },
+  {
+   "text": " ",
+   "start": 2.82,
+   "end": 2.84
+  },
+  {
+   "text": "g",
+   "start": 2.84,
+   "end": 2.88
+  },
+  {
+   "text": "e",
+   "start": 2.88,
+   "end": 2.9
+  },
+  {
+   "text": "t",
+   "start": 2.9,
+   "end": 2.94
+  },
+  {
+   "text": "t",
+   "start": 2.94,
+   "end": 2.96
+  },
+  {
+   "text": "i",
+   "start": 2.96,
+   "end": 2.98
+  },
+  {
+   "text": "n",
+   "start": 2.98,
+   "end": 3
+  },
+  {
+   "text": "g",
+   "start": 3.02,
+   "end": 3.06
+  },
+  {
+   "text": " ",
+   "start": 3.06,
+   "end": 3.12
+  },
+  {
+   "text": "b",
+   "start": 3.12,
+   "end": 3.14
+  },
+  {
+   "text": "i",
+   "start": 3.14,
+   "end": 3.18
+  },
+  {
+   "text": "g",
+   "start": 3.18,
+   "end": 3.2
+  },
+  {
+   "text": "g",
+   "start": 3.2,
+   "end": 3.24
+  },
+  {
+   "text": "e",
+   "start": 3.24,
+   "end": 3.28
+  },
+  {
+   "text": "r",
+   "start": 3.28,
+   "end": 3.32
+  },
+  {
+   "text": " ",
+   "start": 3.32,
+   "end": 3.38
+  },
+  {
+   "text": "t",
+   "start": 3.38,
+   "end": 3.42
+  },
+  {
+   "text": "o",
+   "start": 3.44,
+   "end": 3.5
+  },
+  {
+   "text": "n",
+   "start": 3.5,
+   "end": 3.58
+  },
+  {
+   "text": "i",
+   "start": 3.58,
+   "end": 3.62
+  },
+  {
+   "text": "g",
+   "start": 3.62,
+   "end": 3.64
+  },
+  {
+   "text": "h",
+   "start": 3.64,
+   "end": 3.78
+  },
+  {
+   "text": "t",
+   "start": 3.78,
+   "end": 3.82
+  },
+  {
+   "text": ".",
+   "start": 3.82,
+   "end": 3.82
+  }
+ ]
+}

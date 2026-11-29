@@ -1,0 +1,164 @@
+{
+ "id": "47-h16",
+ "text": "Hour sixteen.",
+ "seconds": 1.59,
+ "source": "forced-alignment",
+ "words": [
+  {
+   "text": "Hour",
+   "start": 0.1,
+   "end": 0.3
+  },
+  {
+   "text": "sixteen.",
+   "start": 0.42,
+   "end": 1.06
+  }
+ ],
+ "characters": [
+  {
+   "text": "H",
+   "start": 0,
+   "end": 0.06
+  },
+  {
+   "text": "o",
+   "start": 0.06,
+   "end": 0.12
+  },
+  {
+   "text": "u",
+   "start": 0.12,
+   "end": 0.18
+  },
+  {
+   "text": "r",
+   "start": 0.18,
+   "end": 0.24
+  },
+  {
+   "text": " ",
+   "start": 0.24,
+   "end": 0.4
+  },
+  {
+   "text": "s",
+   "start": 0.4,
+   "end": 0.48
+  },
+  {
+   "text": "i",
+   "start": 0.48,
+   "end": 0.56
+  },
+  {
+   "text": "x",
+   "start": 0.56,
+   "end": 0.64
+  },
+  {
+   "text": "t",
+   "start": 0.64,
+   "end": 0.74
+  },
+  {
+   "text": "e",
+   "start": 0.74,
+   "end": 0.84
+  },
+  {
+   "text": "e",
+   "start": 0.84,
+   "end": 0.94
+  },
+  {
+   "text": "n",
+   "start": 0.94,
+   "end": 1.04
+  },
+  {
+   "text": ".",
+   "start": 1.04,
+   "end": 1.52
+  }
+ ],
+ "tts_words": [
+  {
+   "text": "Hour",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "text": "sixteen.",
+   "start": 0.4,
+   "end": 1.52
+  }
+ ],
+ "characters_forced": [
+  {
+   "text": "H",
+   "start": 0.1,
+   "end": 0.12
+  },
+  {
+   "text": "o",
+   "start": 0.12,
+   "end": 0.16
+  },
+  {
+   "text": "u",
+   "start": 0.18,
+   "end": 0.26
+  },
+  {
+   "text": "r",
+   "start": 0.26,
+   "end": 0.3
+  },
+  {
+   "text": " ",
+   "start": 0.3,
+   "end": 0.42
+  },
+  {
+   "text": "s",
+   "start": 0.42,
+   "end": 0.46
+  },
+  {
+   "text": "i",
+   "start": 0.46,
+   "end": 0.56
+  },
+  {
+   "text": "x",
+   "start": 0.56,
+   "end": 0.7
+  },
+  {
+   "text": "t",
+   "start": 0.7,
+   "end": 0.72
+  },
+  {
+   "text": "e",
+   "start": 0.72,
+   "end": 0.82
+  },
+  {
+   "text": "e",
+   "start": 0.82,
+   "end": 0.88
+  },
+  {
+   "text": "n",
+   "start": 0.92,
+   "end": 1.06
+  },
+  {
+   "text": ".",
+   "start": 1.06,
+   "end": 1.06
+  }
+ ]
+}

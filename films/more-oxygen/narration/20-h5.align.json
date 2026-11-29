@@ -1,0 +1,134 @@
+{
+ "id": "20-h5",
+ "text": "Hour five.",
+ "seconds": 1.33,
+ "source": "forced-alignment",
+ "words": [
+  {
+   "text": "Hour",
+   "start": 0.08,
+   "end": 0.26
+  },
+  {
+   "text": "five.",
+   "start": 0.38,
+   "end": 0.82
+  }
+ ],
+ "characters": [
+  {
+   "text": "H",
+   "start": 0,
+   "end": 0.04
+  },
+  {
+   "text": "o",
+   "start": 0.04,
+   "end": 0.08
+  },
+  {
+   "text": "u",
+   "start": 0.08,
+   "end": 0.12
+  },
+  {
+   "text": "r",
+   "start": 0.12,
+   "end": 0.16
+  },
+  {
+   "text": " ",
+   "start": 0.16,
+   "end": 0.32
+  },
+  {
+   "text": "f",
+   "start": 0.32,
+   "end": 0.44
+  },
+  {
+   "text": "i",
+   "start": 0.44,
+   "end": 0.56
+  },
+  {
+   "text": "v",
+   "start": 0.56,
+   "end": 0.68
+  },
+  {
+   "text": "e",
+   "start": 0.68,
+   "end": 0.8
+  },
+  {
+   "text": ".",
+   "start": 0.8,
+   "end": 1.28
+  }
+ ],
+ "tts_words": [
+  {
+   "text": "Hour",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "text": "five.",
+   "start": 0.32,
+   "end": 1.28
+  }
+ ],
+ "characters_forced": [
+  {
+   "text": "H",
+   "start": 0.08,
+   "end": 0.12
+  },
+  {
+   "text": "o",
+   "start": 0.12,
+   "end": 0.16
+  },
+  {
+   "text": "u",
+   "start": 0.16,
+   "end": 0.22
+  },
+  {
+   "text": "r",
+   "start": 0.22,
+   "end": 0.26
+  },
+  {
+   "text": " ",
+   "start": 0.26,
+   "end": 0.38
+  },
+  {
+   "text": "f",
+   "start": 0.38,
+   "end": 0.48
+  },
+  {
+   "text": "i",
+   "start": 0.48,
+   "end": 0.58
+  },
+  {
+   "text": "v",
+   "start": 0.58,
+   "end": 0.66
+  },
+  {
+   "text": "e",
+   "start": 0.68,
+   "end": 0.82
+  },
+  {
+   "text": ".",
+   "start": 0.82,
+   "end": 0.82
+  }
+ ]
+}

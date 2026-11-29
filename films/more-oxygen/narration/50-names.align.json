@@ -1,0 +1,334 @@
+{
+ "id": "50-names",
+ "text": "The Amazon. Siberia. Canada.",
+ "seconds": 3.42,
+ "source": "forced-alignment",
+ "words": [
+  {
+   "text": "The",
+   "start": 0.08,
+   "end": 0.14
+  },
+  {
+   "text": "Amazon.",
+   "start": 0.24,
+   "end": 0.84
+  },
+  {
+   "text": "Siberia.",
+   "start": 1.26,
+   "end": 1.98
+  },
+  {
+   "text": "Canada.",
+   "start": 2.42,
+   "end": 2.92
+  }
+ ],
+ "characters": [
+  {
+   "text": "T",
+   "start": 0,
+   "end": 0.027
+  },
+  {
+   "text": "h",
+   "start": 0.027,
+   "end": 0.053
+  },
+  {
+   "text": "e",
+   "start": 0.053,
+   "end": 0.08
+  },
+  {
+   "text": " ",
+   "start": 0.08,
+   "end": 0.24
+  },
+  {
+   "text": "A",
+   "start": 0.24,
+   "end": 0.333
+  },
+  {
+   "text": "m",
+   "start": 0.333,
+   "end": 0.427
+  },
+  {
+   "text": "a",
+   "start": 0.427,
+   "end": 0.52
+  },
+  {
+   "text": "z",
+   "start": 0.52,
+   "end": 0.613
+  },
+  {
+   "text": "o",
+   "start": 0.613,
+   "end": 0.707
+  },
+  {
+   "text": "n",
+   "start": 0.707,
+   "end": 0.8
+  },
+  {
+   "text": ".",
+   "start": 0.8,
+   "end": 1.2
+  },
+  {
+   "text": " ",
+   "start": 1.2,
+   "end": 1.24
+  },
+  {
+   "text": "S",
+   "start": 1.24,
+   "end": 1.28
+  },
+  {
+   "text": "i",
+   "start": 1.28,
+   "end": 1.38
+  },
+  {
+   "text": "b",
+   "start": 1.38,
+   "end": 1.48
+  },
+  {
+   "text": "e",
+   "start": 1.48,
+   "end": 1.58
+  },
+  {
+   "text": "r",
+   "start": 1.58,
+   "end": 1.68
+  },
+  {
+   "text": "i",
+   "start": 1.68,
+   "end": 1.8
+  },
+  {
+   "text": "a",
+   "start": 1.8,
+   "end": 1.92
+  },
+  {
+   "text": ".",
+   "start": 1.92,
+   "end": 2.32
+  },
+  {
+   "text": " ",
+   "start": 2.32,
+   "end": 2.4
+  },
+  {
+   "text": "C",
+   "start": 2.4,
+   "end": 2.48
+  },
+  {
+   "text": "a",
+   "start": 2.48,
+   "end": 2.56
+  },
+  {
+   "text": "n",
+   "start": 2.56,
+   "end": 2.64
+  },
+  {
+   "text": "a",
+   "start": 2.64,
+   "end": 2.72
+  },
+  {
+   "text": "d",
+   "start": 2.72,
+   "end": 2.8
+  },
+  {
+   "text": "a",
+   "start": 2.8,
+   "end": 2.88
+  },
+  {
+   "text": ".",
+   "start": 2.88,
+   "end": 3.36
+  }
+ ],
+ "tts_words": [
+  {
+   "text": "The",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "text": "Amazon.",
+   "start": 0.24,
+   "end": 1.2
+  },
+  {
+   "text": "Siberia.",
+   "start": 1.24,
+   "end": 2.32
+  },
+  {
+   "text": "Canada.",
+   "start": 2.4,
+   "end": 3.36
+  }
+ ],
+ "characters_forced": [
+  {
+   "text": "T",
+   "start": 0.08,
+   "end": 0.1
+  },
+  {
+   "text": "h",
+   "start": 0.1,
+   "end": 0.12
+  },
+  {
+   "text": "e",
+   "start": 0.12,
+   "end": 0.14
+  },
+  {
+   "text": " ",
+   "start": 0.14,
+   "end": 0.24
+  },
+  {
+   "text": "A",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "text": "m",
+   "start": 0.32,
+   "end": 0.4
+  },
+  {
+   "text": "a",
+   "start": 0.4,
+   "end": 0.48
+  },
+  {
+   "text": "z",
+   "start": 0.48,
+   "end": 0.58
+  },
+  {
+   "text": "o",
+   "start": 0.58,
+   "end": 0.68
+  },
+  {
+   "text": "n",
+   "start": 0.68,
+   "end": 0.84
+  },
+  {
+   "text": ".",
+   "start": 0.84,
+   "end": 0.84
+  },
+  {
+   "text": " ",
+   "start": 0.84,
+   "end": 0.84
+  },
+  {
+   "text": "S",
+   "start": 1.26,
+   "end": 1.32
+  },
+  {
+   "text": "i",
+   "start": 1.32,
+   "end": 1.46
+  },
+  {
+   "text": "b",
+   "start": 1.46,
+   "end": 1.5
+  },
+  {
+   "text": "e",
+   "start": 1.56,
+   "end": 1.6
+  },
+  {
+   "text": "r",
+   "start": 1.6,
+   "end": 1.72
+  },
+  {
+   "text": "i",
+   "start": 1.74,
+   "end": 1.78
+  },
+  {
+   "text": "a",
+   "start": 1.92,
+   "end": 1.98
+  },
+  {
+   "text": ".",
+   "start": 1.98,
+   "end": 1.98
+  },
+  {
+   "text": " ",
+   "start": 1.98,
+   "end": 1.98
+  },
+  {
+   "text": "C",
+   "start": 2.42,
+   "end": 2.52
+  },
+  {
+   "text": "a",
+   "start": 2.52,
+   "end": 2.56
+  },
+  {
+   "text": "n",
+   "start": 2.56,
+   "end": 2.64
+  },
+  {
+   "text": "a",
+   "start": 2.64,
+   "end": 2.7
+  },
+  {
+   "text": "d",
+   "start": 2.7,
+   "end": 2.74
+  },
+  {
+   "text": "a",
+   "start": 2.78,
+   "end": 2.92
+  },
+  {
+   "text": ".",
+   "start": 2.92,
+   "end": 2.92
+  }
+ ]
+}

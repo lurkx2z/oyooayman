@@ -1,0 +1,504 @@
+{
+ "id": "73-ships",
+ "text": "Even out at sea, ships are catching fire.",
+ "seconds": 3.5,
+ "source": "forced-alignment",
+ "words": [
+  {
+   "text": "Even",
+   "start": 0.1,
+   "end": 0.3
+  },
+  {
+   "text": "out",
+   "start": 0.36,
+   "end": 0.48
+  },
+  {
+   "text": "at",
+   "start": 0.5,
+   "end": 0.66
+  },
+  {
+   "text": "sea,",
+   "start": 0.78,
+   "end": 1.06
+  },
+  {
+   "text": "ships",
+   "start": 1.38,
+   "end": 1.64
+  },
+  {
+   "text": "are",
+   "start": 1.68,
+   "end": 1.78
+  },
+  {
+   "text": "catching",
+   "start": 1.84,
+   "end": 2.22
+  },
+  {
+   "text": "fire.",
+   "start": 2.32,
+   "end": 2.72
+  }
+ ],
+ "characters": [
+  {
+   "text": "E",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "text": "v",
+   "start": 0.08,
+   "end": 0.16
+  },
+  {
+   "text": "e",
+   "start": 0.16,
+   "end": 0.24
+  },
+  {
+   "text": "n",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "text": " ",
+   "start": 0.32,
+   "end": 0.4
+  },
+  {
+   "text": "o",
+   "start": 0.4,
+   "end": 0.427
+  },
+  {
+   "text": "u",
+   "start": 0.427,
+   "end": 0.453
+  },
+  {
+   "text": "t",
+   "start": 0.453,
+   "end": 0.48
+  },
+  {
+   "text": " ",
+   "start": 0.48,
+   "end": 0.6
+  },
+  {
+   "text": "a",
+   "start": 0.6,
+   "end": 0.66
+  },
+  {
+   "text": "t",
+   "start": 0.66,
+   "end": 0.72
+  },
+  {
+   "text": " ",
+   "start": 0.72,
+   "end": 1
+  },
+  {
+   "text": "s",
+   "start": 1,
+   "end": 1.093
+  },
+  {
+   "text": "e",
+   "start": 1.093,
+   "end": 1.187
+  },
+  {
+   "text": "a",
+   "start": 1.187,
+   "end": 1.28
+  },
+  {
+   "text": ",",
+   "start": 1.28,
+   "end": 1.32
+  },
+  {
+   "text": " ",
+   "start": 1.32,
+   "end": 1.36
+  },
+  {
+   "text": "s",
+   "start": 1.36,
+   "end": 1.408
+  },
+  {
+   "text": "h",
+   "start": 1.408,
+   "end": 1.456
+  },
+  {
+   "text": "i",
+   "start": 1.456,
+   "end": 1.504
+  },
+  {
+   "text": "p",
+   "start": 1.504,
+   "end": 1.552
+  },
+  {
+   "text": "s",
+   "start": 1.552,
+   "end": 1.6
+  },
+  {
+   "text": " ",
+   "start": 1.6,
+   "end": 1.68
+  },
+  {
+   "text": "a",
+   "start": 1.68,
+   "end": 1.707
+  },
+  {
+   "text": "r",
+   "start": 1.707,
+   "end": 1.733
+  },
+  {
+   "text": "e",
+   "start": 1.733,
+   "end": 1.76
+  },
+  {
+   "text": " ",
+   "start": 1.76,
+   "end": 1.84
+  },
+  {
+   "text": "c",
+   "start": 1.84,
+   "end": 1.872
+  },
+  {
+   "text": "a",
+   "start": 1.872,
+   "end": 1.904
+  },
+  {
+   "text": "t",
+   "start": 1.904,
+   "end": 1.936
+  },
+  {
+   "text": "c",
+   "start": 1.936,
+   "end": 1.968
+  },
+  {
+   "text": "h",
+   "start": 1.968,
+   "end": 2
+  },
+  {
+   "text": "i",
+   "start": 2,
+   "end": 2.08
+  },
+  {
+   "text": "n",
+   "start": 2.08,
+   "end": 2.16
+  },
+  {
+   "text": "g",
+   "start": 2.16,
+   "end": 2.24
+  },
+  {
+   "text": " ",
+   "start": 2.24,
+   "end": 2.32
+  },
+  {
+   "text": "f",
+   "start": 2.32,
+   "end": 2.6
+  },
+  {
+   "text": "i",
+   "start": 2.6,
+   "end": 2.88
+  },
+  {
+   "text": "r",
+   "start": 2.88,
+   "end": 3.16
+  },
+  {
+   "text": "e",
+   "start": 3.16,
+   "end": 3.44
+  },
+  {
+   "text": ".",
+   "start": 3.44,
+   "end": 3.52
+  }
+ ],
+ "tts_words": [
+  {
+   "text": "Even",
+   "start": 0,
+   "end": 0.32
+  },
+  {
+   "text": "out",
+   "start": 0.4,
+   "end": 0.48
+  },
+  {
+   "text": "at",
+   "start": 0.6,
+   "end": 0.72
+  },
+  {
+   "text": "sea,",
+   "start": 1,
+   "end": 1.32
+  },
+  {
+   "text": "ships",
+   "start": 1.36,
+   "end": 1.6
+  },
+  {
+   "text": "are",
+   "start": 1.68,
+   "end": 1.76
+  },
+  {
+   "text": "catching",
+   "start": 1.84,
+   "end": 2.24
+  },
+  {
+   "text": "fire.",
+   "start": 2.32,
+   "end": 3.52
+  }
+ ],
+ "characters_forced": [
+  {
+   "text": "E",
+   "start": 0.1,
+   "end": 0.18
+  },
+  {
+   "text": "v",
+   "start": 0.18,
+   "end": 0.2
+  },
+  {
+   "text": "e",
+   "start": 0.2,
+   "end": 0.22
+  },
+  {
+   "text": "n",
+   "start": 0.24,
+   "end": 0.3
+  },
+  {
+   "text": " ",
+   "start": 0.3,
+   "end": 0.36
+  },
+  {
+   "text": "o",
+   "start": 0.36,
+   "end": 0.38
+  },
+  {
+   "text": "u",
+   "start": 0.38,
+   "end": 0.42
+  },
+  {
+   "text": "t",
+   "start": 0.42,
+   "end": 0.48
+  },
+  {
+   "text": " ",
+   "start": 0.48,
+   "end": 0.5
+  },
+  {
+   "text": "a",
+   "start": 0.5,
+   "end": 0.54
+  },
+  {
+   "text": "t",
+   "start": 0.58,
+   "end": 0.66
+  },
+  {
+   "text": " ",
+   "start": 0.66,
+   "end": 0.78
+  },
+  {
+   "text": "s",
+   "start": 0.78,
+   "end": 0.84
+  },
+  {
+   "text": "e",
+   "start": 0.84,
+   "end": 0.9
+  },
+  {
+   "text": "a",
+   "start": 0.9,
+   "end": 1.06
+  },
+  {
+   "text": ",",
+   "start": 1.06,
+   "end": 1.06
+  },
+  {
+   "text": " ",
+   "start": 1.06,
+   "end": 1.38
+  },
+  {
+   "text": "s",
+   "start": 1.38,
+   "end": 1.42
+  },
+  {
+   "text": "h",
+   "start": 1.42,
+   "end": 1.46
+  },
+  {
+   "text": "i",
+   "start": 1.46,
+   "end": 1.5
+  },
+  {
+   "text": "p",
+   "start": 1.5,
+   "end": 1.6
+  },
+  {
+   "text": "s",
+   "start": 1.62,
+   "end": 1.64
+  },
+  {
+   "text": " ",
+   "start": 1.64,
+   "end": 1.68
+  },
+  {
+   "text": "a",
+   "start": 1.68,
+   "end": 1.7
+  },
+  {
+   "text": "r",
+   "start": 1.7,
+   "end": 1.74
+  },
+  {
+   "text": "e",
+   "start": 1.74,
+   "end": 1.78
+  },
+  {
+   "text": " ",
+   "start": 1.78,
+   "end": 1.84
+  },
+  {
+   "text": "c",
+   "start": 1.84,
+   "end": 1.88
+  },
+  {
+   "text": "a",
+   "start": 1.9,
+   "end": 1.92
+  },
+  {
+   "text": "t",
+   "start": 1.92,
+   "end": 1.98
+  },
+  {
+   "text": "c",
+   "start": 1.98,
+   "end": 2
+  },
+  {
+   "text": "h",
+   "start": 2,
+   "end": 2.02
+  },
+  {
+   "text": "i",
+   "start": 2.02,
+   "end": 2.06
+  },
+  {
+   "text": "n",
+   "start": 2.06,
+   "end": 2.1
+  },
+  {
+   "text": "g",
+   "start": 2.1,
+   "end": 2.22
+  },
+  {
+   "text": " ",
+   "start": 2.22,
+   "end": 2.32
+  },
+  {
+   "text": "f",
+   "start": 2.32,
+   "end": 2.42
+  },
+  {
+   "text": "i",
+   "start": 2.42,
+   "end": 2.46
+  },
+  {
+   "text": "r",
+   "start": 2.5,
+   "end": 2.66
+  },
+  {
+   "text": "e",
+   "start": 2.66,
+   "end": 2.72
+  },
+  {
+   "text": ".",
+   "start": 2.72,
+   "end": 2.72
+  }
+ ]
+}

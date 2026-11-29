@@ -1,0 +1,274 @@
+{
+ "id": "11-h2",
+ "text": "Hour two. Twenty-three.",
+ "seconds": 2.46,
+ "source": "forced-alignment",
+ "words": [
+  {
+   "text": "Hour",
+   "start": 0.12,
+   "end": 0.32
+  },
+  {
+   "text": "two.",
+   "start": 0.46,
+   "end": 0.74
+  },
+  {
+   "text": "Twenty-three.",
+   "start": 1.32,
+   "end": 1.96
+  }
+ ],
+ "characters": [
+  {
+   "text": "H",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "text": "o",
+   "start": 0.08,
+   "end": 0.16
+  },
+  {
+   "text": "u",
+   "start": 0.16,
+   "end": 0.24
+  },
+  {
+   "text": "r",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "text": " ",
+   "start": 0.32,
+   "end": 0.4
+  },
+  {
+   "text": "t",
+   "start": 0.4,
+   "end": 0.507
+  },
+  {
+   "text": "w",
+   "start": 0.507,
+   "end": 0.613
+  },
+  {
+   "text": "o",
+   "start": 0.613,
+   "end": 0.72
+  },
+  {
+   "text": ".",
+   "start": 0.72,
+   "end": 1.2
+  },
+  {
+   "text": " ",
+   "start": 1.2,
+   "end": 1.28
+  },
+  {
+   "text": "T",
+   "start": 1.28,
+   "end": 1.32
+  },
+  {
+   "text": "w",
+   "start": 1.32,
+   "end": 1.36
+  },
+  {
+   "text": "e",
+   "start": 1.36,
+   "end": 1.4
+  },
+  {
+   "text": "n",
+   "start": 1.4,
+   "end": 1.44
+  },
+  {
+   "text": "t",
+   "start": 1.44,
+   "end": 1.48
+  },
+  {
+   "text": "y",
+   "start": 1.48,
+   "end": 1.52
+  },
+  {
+   "text": "-",
+   "start": 1.52,
+   "end": 1.587
+  },
+  {
+   "text": "t",
+   "start": 1.587,
+   "end": 1.653
+  },
+  {
+   "text": "h",
+   "start": 1.653,
+   "end": 1.72
+  },
+  {
+   "text": "r",
+   "start": 1.72,
+   "end": 1.787
+  },
+  {
+   "text": "e",
+   "start": 1.787,
+   "end": 1.853
+  },
+  {
+   "text": "e",
+   "start": 1.853,
+   "end": 1.92
+  },
+  {
+   "text": ".",
+   "start": 1.92,
+   "end": 2.4
+  }
+ ],
+ "tts_words": [
+  {
+   "text": "Hour",
+   "start": 0,
+   "end": 0.32
+  },
+  {
+   "text": "two.",
+   "start": 0.4,
+   "end": 1.2
+  },
+  {
+   "text": "Twenty-three.",
+   "start": 1.28,
+   "end": 2.4
+  }
+ ],
+ "characters_forced": [
+  {
+   "text": "H",
+   "start": 0.12,
+   "end": 0.14
+  },
+  {
+   "text": "o",
+   "start": 0.16,
+   "end": 0.2
+  },
+  {
+   "text": "u",
+   "start": 0.2,
+   "end": 0.28
+  },
+  {
+   "text": "r",
+   "start": 0.28,
+   "end": 0.32
+  },
+  {
+   "text": " ",
+   "start": 0.32,
+   "end": 0.46
+  },
+  {
+   "text": "t",
+   "start": 0.46,
+   "end": 0.54
+  },
+  {
+   "text": "w",
+   "start": 0.54,
+   "end": 0.56
+  },
+  {
+   "text": "o",
+   "start": 0.58,
+   "end": 0.74
+  },
+  {
+   "text": ".",
+   "start": 0.74,
+   "end": 0.74
+  },
+  {
+   "text": " ",
+   "start": 0.74,
+   "end": 1.32
+  },
+  {
+   "text": "T",
+   "start": 1.32,
+   "end": 1.36
+  },
+  {
+   "text": "w",
+   "start": 1.36,
+   "end": 1.38
+  },
+  {
+   "text": "e",
+   "start": 1.4,
+   "end": 1.42
+  },
+  {
+   "text": "n",
+   "start": 1.42,
+   "end": 1.46
+  },
+  {
+   "text": "t",
+   "start": 1.46,
+   "end": 1.52
+  },
+  {
+   "text": "y",
+   "start": 1.52,
+   "end": 1.58
+  },
+  {
+   "text": "-",
+   "start": 1.58,
+   "end": 1.58
+  },
+  {
+   "text": "t",
+   "start": 1.64,
+   "end": 1.66
+  },
+  {
+   "text": "h",
+   "start": 1.66,
+   "end": 1.72
+  },
+  {
+   "text": "r",
+   "start": 1.72,
+   "end": 1.74
+  },
+  {
+   "text": "e",
+   "start": 1.74,
+   "end": 1.8
+  },
+  {
+   "text": "e",
+   "start": 1.8,
+   "end": 1.96
+  },
+  {
+   "text": ".",
+   "start": 1.96,
+   "end": 1.96
+  }
+ ]
+}

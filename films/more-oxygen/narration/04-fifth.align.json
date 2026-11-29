@@ -1,0 +1,574 @@
+{
+ "id": "04-fifth",
+ "text": "Every breath you take is about one-fifth oxygen.",
+ "seconds": 3.58,
+ "source": "forced-alignment",
+ "words": [
+  {
+   "text": "Every",
+   "start": 0.06,
+   "end": 0.28
+  },
+  {
+   "text": "breath",
+   "start": 0.38,
+   "end": 0.64
+  },
+  {
+   "text": "you",
+   "start": 0.7,
+   "end": 0.82
+  },
+  {
+   "text": "take",
+   "start": 0.9,
+   "end": 1.26
+  },
+  {
+   "text": "is",
+   "start": 1.32,
+   "end": 1.4
+  },
+  {
+   "text": "about",
+   "start": 1.46,
+   "end": 1.74
+  },
+  {
+   "text": "one-fifth",
+   "start": 1.84,
+   "end": 2.5
+  },
+  {
+   "text": "oxygen.",
+   "start": 2.6,
+   "end": 3.14
+  }
+ ],
+ "characters": [
+  {
+   "text": "E",
+   "start": 0,
+   "end": 0.048
+  },
+  {
+   "text": "v",
+   "start": 0.048,
+   "end": 0.096
+  },
+  {
+   "text": "e",
+   "start": 0.096,
+   "end": 0.144
+  },
+  {
+   "text": "r",
+   "start": 0.144,
+   "end": 0.192
+  },
+  {
+   "text": "y",
+   "start": 0.192,
+   "end": 0.24
+  },
+  {
+   "text": " ",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "text": "b",
+   "start": 0.32,
+   "end": 0.373
+  },
+  {
+   "text": "r",
+   "start": 0.373,
+   "end": 0.427
+  },
+  {
+   "text": "e",
+   "start": 0.427,
+   "end": 0.48
+  },
+  {
+   "text": "a",
+   "start": 0.48,
+   "end": 0.533
+  },
+  {
+   "text": "t",
+   "start": 0.533,
+   "end": 0.587
+  },
+  {
+   "text": "h",
+   "start": 0.587,
+   "end": 0.64
+  },
+  {
+   "text": " ",
+   "start": 0.64,
+   "end": 0.72
+  },
+  {
+   "text": "y",
+   "start": 0.72,
+   "end": 0.747
+  },
+  {
+   "text": "o",
+   "start": 0.747,
+   "end": 0.773
+  },
+  {
+   "text": "u",
+   "start": 0.773,
+   "end": 0.8
+  },
+  {
+   "text": " ",
+   "start": 0.8,
+   "end": 0.88
+  },
+  {
+   "text": "t",
+   "start": 0.88,
+   "end": 0.96
+  },
+  {
+   "text": "a",
+   "start": 0.96,
+   "end": 1.04
+  },
+  {
+   "text": "k",
+   "start": 1.04,
+   "end": 1.12
+  },
+  {
+   "text": "e",
+   "start": 1.12,
+   "end": 1.2
+  },
+  {
+   "text": " ",
+   "start": 1.2,
+   "end": 1.28
+  },
+  {
+   "text": "i",
+   "start": 1.28,
+   "end": 1.32
+  },
+  {
+   "text": "s",
+   "start": 1.32,
+   "end": 1.36
+  },
+  {
+   "text": " ",
+   "start": 1.36,
+   "end": 1.44
+  },
+  {
+   "text": "a",
+   "start": 1.44,
+   "end": 1.504
+  },
+  {
+   "text": "b",
+   "start": 1.504,
+   "end": 1.568
+  },
+  {
+   "text": "o",
+   "start": 1.568,
+   "end": 1.632
+  },
+  {
+   "text": "u",
+   "start": 1.632,
+   "end": 1.696
+  },
+  {
+   "text": "t",
+   "start": 1.696,
+   "end": 1.76
+  },
+  {
+   "text": " ",
+   "start": 1.76,
+   "end": 1.84
+  },
+  {
+   "text": "o",
+   "start": 1.84,
+   "end": 1.92
+  },
+  {
+   "text": "n",
+   "start": 1.92,
+   "end": 2
+  },
+  {
+   "text": "e",
+   "start": 2,
+   "end": 2.08
+  },
+  {
+   "text": "-",
+   "start": 2.08,
+   "end": 2.16
+  },
+  {
+   "text": "f",
+   "start": 2.16,
+   "end": 2.24
+  },
+  {
+   "text": "i",
+   "start": 2.24,
+   "end": 2.3
+  },
+  {
+   "text": "f",
+   "start": 2.3,
+   "end": 2.36
+  },
+  {
+   "text": "t",
+   "start": 2.36,
+   "end": 2.42
+  },
+  {
+   "text": "h",
+   "start": 2.42,
+   "end": 2.48
+  },
+  {
+   "text": " ",
+   "start": 2.48,
+   "end": 2.56
+  },
+  {
+   "text": "o",
+   "start": 2.56,
+   "end": 2.72
+  },
+  {
+   "text": "x",
+   "start": 2.72,
+   "end": 2.88
+  },
+  {
+   "text": "y",
+   "start": 2.88,
+   "end": 3.04
+  },
+  {
+   "text": "g",
+   "start": 3.04,
+   "end": 3.2
+  },
+  {
+   "text": "e",
+   "start": 3.2,
+   "end": 3.36
+  },
+  {
+   "text": "n",
+   "start": 3.36,
+   "end": 3.52
+  },
+  {
+   "text": ".",
+   "start": 3.52,
+   "end": 3.6
+  }
+ ],
+ "tts_words": [
+  {
+   "text": "Every",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "text": "breath",
+   "start": 0.32,
+   "end": 0.64
+  },
+  {
+   "text": "you",
+   "start": 0.72,
+   "end": 0.8
+  },
+  {
+   "text": "take",
+   "start": 0.88,
+   "end": 1.2
+  },
+  {
+   "text": "is",
+   "start": 1.28,
+   "end": 1.36
+  },
+  {
+   "text": "about",
+   "start": 1.44,
+   "end": 1.76
+  },
+  {
+   "text": "one-fifth",
+   "start": 1.84,
+   "end": 2.48
+  },
+  {
+   "text": "oxygen.",
+   "start": 2.56,
+   "end": 3.6
+  }
+ ],
+ "characters_forced": [
+  {
+   "text": "E",
+   "start": 0.06,
+   "end": 0.14
+  },
+  {
+   "text": "v",
+   "start": 0.14,
+   "end": 0.16
+  },
+  {
+   "text": "e",
+   "start": 0.16,
+   "end": 0.2
+  },
+  {
+   "text": "r",
+   "start": 0.2,
+   "end": 0.26
+  },
+  {
+   "text": "y",
+   "start": 0.26,
+   "end": 0.28
+  },
+  {
+   "text": " ",
+   "start": 0.28,
+   "end": 0.38
+  },
+  {
+   "text": "b",
+   "start": 0.38,
+   "end": 0.44
+  },
+  {
+   "text": "r",
+   "start": 0.44,
+   "end": 0.46
+  },
+  {
+   "text": "e",
+   "start": 0.48,
+   "end": 0.5
+  },
+  {
+   "text": "a",
+   "start": 0.5,
+   "end": 0.54
+  },
+  {
+   "text": "t",
+   "start": 0.54,
+   "end": 0.6
+  },
+  {
+   "text": "h",
+   "start": 0.6,
+   "end": 0.64
+  },
+  {
+   "text": " ",
+   "start": 0.64,
+   "end": 0.7
+  },
+  {
+   "text": "y",
+   "start": 0.7,
+   "end": 0.72
+  },
+  {
+   "text": "o",
+   "start": 0.72,
+   "end": 0.74
+  },
+  {
+   "text": "u",
+   "start": 0.74,
+   "end": 0.82
+  },
+  {
+   "text": " ",
+   "start": 0.82,
+   "end": 0.9
+  },
+  {
+   "text": "t",
+   "start": 0.9,
+   "end": 0.96
+  },
+  {
+   "text": "a",
+   "start": 0.98,
+   "end": 1.04
+  },
+  {
+   "text": "k",
+   "start": 1.04,
+   "end": 1.14
+  },
+  {
+   "text": "e",
+   "start": 1.14,
+   "end": 1.26
+  },
+  {
+   "text": " ",
+   "start": 1.26,
+   "end": 1.32
+  },
+  {
+   "text": "i",
+   "start": 1.32,
+   "end": 1.38
+  },
+  {
+   "text": "s",
+   "start": 1.38,
+   "end": 1.4
+  },
+  {
+   "text": " ",
+   "start": 1.4,
+   "end": 1.46
+  },
+  {
+   "text": "a",
+   "start": 1.46,
+   "end": 1.52
+  },
+  {
+   "text": "b",
+   "start": 1.52,
+   "end": 1.56
+  },
+  {
+   "text": "o",
+   "start": 1.56,
+   "end": 1.58
+  },
+  {
+   "text": "u",
+   "start": 1.58,
+   "end": 1.64
+  },
+  {
+   "text": "t",
+   "start": 1.64,
+   "end": 1.74
+  },
+  {
+   "text": " ",
+   "start": 1.74,
+   "end": 1.84
+  },
+  {
+   "text": "o",
+   "start": 1.84,
+   "end": 1.9
+  },
+  {
+   "text": "n",
+   "start": 1.9,
+   "end": 1.92
+  },
+  {
+   "text": "e",
+   "start": 1.92,
+   "end": 2.02
+  },
+  {
+   "text": "-",
+   "start": 2.02,
+   "end": 2.02
+  },
+  {
+   "text": "f",
+   "start": 2.2,
+   "end": 2.24
+  },
+  {
+   "text": "i",
+   "start": 2.24,
+   "end": 2.28
+  },
+  {
+   "text": "f",
+   "start": 2.28,
+   "end": 2.32
+  },
+  {
+   "text": "t",
+   "start": 2.32,
+   "end": 2.42
+  },
+  {
+   "text": "h",
+   "start": 2.42,
+   "end": 2.5
+  },
+  {
+   "text": " ",
+   "start": 2.5,
+   "end": 2.6
+  },
+  {
+   "text": "o",
+   "start": 2.6,
+   "end": 2.76
+  },
+  {
+   "text": "x",
+   "start": 2.76,
+   "end": 2.8
+  },
+  {
+   "text": "y",
+   "start": 2.8,
+   "end": 2.84
+  },
+  {
+   "text": "g",
+   "start": 2.88,
+   "end": 2.92
+  },
+  {
+   "text": "e",
+   "start": 2.92,
+   "end": 3.08
+  },
+  {
+   "text": "n",
+   "start": 3.08,
+   "end": 3.14
+  },
+  {
+   "text": ".",
+   "start": 3.14,
+   "end": 3.14
+  }
+ ]
+}

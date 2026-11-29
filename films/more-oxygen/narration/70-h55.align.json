@@ -1,0 +1,194 @@
+{
+ "id": "70-h55",
+ "text": "Hour fifty-five.",
+ "seconds": 1.75,
+ "source": "forced-alignment",
+ "words": [
+  {
+   "text": "Hour",
+   "start": 0.08,
+   "end": 0.3
+  },
+  {
+   "text": "fifty-five.",
+   "start": 0.42,
+   "end": 1.24
+  }
+ ],
+ "characters": [
+  {
+   "text": "H",
+   "start": 0,
+   "end": 0.06
+  },
+  {
+   "text": "o",
+   "start": 0.06,
+   "end": 0.12
+  },
+  {
+   "text": "u",
+   "start": 0.12,
+   "end": 0.18
+  },
+  {
+   "text": "r",
+   "start": 0.18,
+   "end": 0.24
+  },
+  {
+   "text": " ",
+   "start": 0.24,
+   "end": 0.4
+  },
+  {
+   "text": "f",
+   "start": 0.4,
+   "end": 0.52
+  },
+  {
+   "text": "i",
+   "start": 0.52,
+   "end": 0.55
+  },
+  {
+   "text": "f",
+   "start": 0.55,
+   "end": 0.58
+  },
+  {
+   "text": "t",
+   "start": 0.58,
+   "end": 0.61
+  },
+  {
+   "text": "y",
+   "start": 0.61,
+   "end": 0.64
+  },
+  {
+   "text": "-",
+   "start": 0.64,
+   "end": 0.768
+  },
+  {
+   "text": "f",
+   "start": 0.768,
+   "end": 0.896
+  },
+  {
+   "text": "i",
+   "start": 0.896,
+   "end": 1.024
+  },
+  {
+   "text": "v",
+   "start": 1.024,
+   "end": 1.152
+  },
+  {
+   "text": "e",
+   "start": 1.152,
+   "end": 1.28
+  },
+  {
+   "text": ".",
+   "start": 1.28,
+   "end": 1.68
+  }
+ ],
+ "tts_words": [
+  {
+   "text": "Hour",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "text": "fifty-five.",
+   "start": 0.4,
+   "end": 1.68
+  }
+ ],
+ "characters_forced": [
+  {
+   "text": "H",
+   "start": 0.08,
+   "end": 0.12
+  },
+  {
+   "text": "o",
+   "start": 0.12,
+   "end": 0.18
+  },
+  {
+   "text": "u",
+   "start": 0.18,
+   "end": 0.26
+  },
+  {
+   "text": "r",
+   "start": 0.26,
+   "end": 0.3
+  },
+  {
+   "text": " ",
+   "start": 0.3,
+   "end": 0.42
+  },
+  {
+   "text": "f",
+   "start": 0.42,
+   "end": 0.46
+  },
+  {
+   "text": "i",
+   "start": 0.46,
+   "end": 0.52
+  },
+  {
+   "text": "f",
+   "start": 0.52,
+   "end": 0.54
+  },
+  {
+   "text": "t",
+   "start": 0.58,
+   "end": 0.64
+  },
+  {
+   "text": "y",
+   "start": 0.64,
+   "end": 0.66
+  },
+  {
+   "text": "-",
+   "start": 0.66,
+   "end": 0.66
+  },
+  {
+   "text": "f",
+   "start": 0.78,
+   "end": 0.88
+  },
+  {
+   "text": "i",
+   "start": 0.88,
+   "end": 0.94
+  },
+  {
+   "text": "v",
+   "start": 0.94,
+   "end": 1.06
+  },
+  {
+   "text": "e",
+   "start": 1.06,
+   "end": 1.24
+  },
+  {
+   "text": ".",
+   "start": 1.24,
+   "end": 1.24
+  }
+ ]
+}

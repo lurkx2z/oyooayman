@@ -1,0 +1,234 @@
+{
+ "id": "40-bridge",
+ "text": "The Harbour Bridge.",
+ "seconds": 1.67,
+ "source": "forced-alignment",
+ "words": [
+  {
+   "text": "The",
+   "start": 0.1,
+   "end": 0.16
+  },
+  {
+   "text": "Harbour",
+   "start": 0.24,
+   "end": 0.58
+  },
+  {
+   "text": "Bridge.",
+   "start": 0.66,
+   "end": 1.12
+  }
+ ],
+ "characters": [
+  {
+   "text": "T",
+   "start": 0,
+   "end": 0.053
+  },
+  {
+   "text": "h",
+   "start": 0.053,
+   "end": 0.107
+  },
+  {
+   "text": "e",
+   "start": 0.107,
+   "end": 0.16
+  },
+  {
+   "text": " ",
+   "start": 0.16,
+   "end": 0.24
+  },
+  {
+   "text": "H",
+   "start": 0.24,
+   "end": 0.293
+  },
+  {
+   "text": "a",
+   "start": 0.293,
+   "end": 0.347
+  },
+  {
+   "text": "r",
+   "start": 0.347,
+   "end": 0.4
+  },
+  {
+   "text": "b",
+   "start": 0.4,
+   "end": 0.44
+  },
+  {
+   "text": "o",
+   "start": 0.44,
+   "end": 0.48
+  },
+  {
+   "text": "u",
+   "start": 0.48,
+   "end": 0.52
+  },
+  {
+   "text": "r",
+   "start": 0.52,
+   "end": 0.56
+  },
+  {
+   "text": " ",
+   "start": 0.56,
+   "end": 0.64
+  },
+  {
+   "text": "B",
+   "start": 0.64,
+   "end": 0.72
+  },
+  {
+   "text": "r",
+   "start": 0.72,
+   "end": 0.8
+  },
+  {
+   "text": "i",
+   "start": 0.8,
+   "end": 0.88
+  },
+  {
+   "text": "d",
+   "start": 0.88,
+   "end": 0.96
+  },
+  {
+   "text": "g",
+   "start": 0.96,
+   "end": 1.04
+  },
+  {
+   "text": "e",
+   "start": 1.04,
+   "end": 1.12
+  },
+  {
+   "text": ".",
+   "start": 1.12,
+   "end": 1.6
+  }
+ ],
+ "tts_words": [
+  {
+   "text": "The",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "text": "Harbour",
+   "start": 0.24,
+   "end": 0.56
+  },
+  {
+   "text": "Bridge.",
+   "start": 0.64,
+   "end": 1.6
+  }
+ ],
+ "characters_forced": [
+  {
+   "text": "T",
+   "start": 0.1,
+   "end": 0.12
+  },
+  {
+   "text": "h",
+   "start": 0.12,
+   "end": 0.14
+  },
+  {
+   "text": "e",
+   "start": 0.14,
+   "end": 0.16
+  },
+  {
+   "text": " ",
+   "start": 0.16,
+   "end": 0.24
+  },
+  {
+   "text": "H",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "text": "a",
+   "start": 0.32,
+   "end": 0.36
+  },
+  {
+   "text": "r",
+   "start": 0.36,
+   "end": 0.42
+  },
+  {
+   "text": "b",
+   "start": 0.42,
+   "end": 0.48
+  },
+  {
+   "text": "o",
+   "start": 0.48,
+   "end": 0.5
+  },
+  {
+   "text": "u",
+   "start": 0.5,
+   "end": 0.54
+  },
+  {
+   "text": "r",
+   "start": 0.54,
+   "end": 0.58
+  },
+  {
+   "text": " ",
+   "start": 0.58,
+   "end": 0.66
+  },
+  {
+   "text": "B",
+   "start": 0.66,
+   "end": 0.74
+  },
+  {
+   "text": "r",
+   "start": 0.74,
+   "end": 0.8
+  },
+  {
+   "text": "i",
+   "start": 0.8,
+   "end": 0.86
+  },
+  {
+   "text": "d",
+   "start": 0.86,
+   "end": 0.9
+  },
+  {
+   "text": "g",
+   "start": 0.9,
+   "end": 1.06
+  },
+  {
+   "text": "e",
+   "start": 1.06,
+   "end": 1.12
+  },
+  {
+   "text": ".",
+   "start": 1.12,
+   "end": 1.12
+  }
+ ]
+}

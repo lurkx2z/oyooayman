@@ -1,0 +1,834 @@
+{
+ "id": "67-everest",
+ "text": "The top of Mount Everest now has as much oxygen as a beach used to.",
+ "seconds": 4.94,
+ "source": "forced-alignment",
+ "words": [
+  {
+   "text": "The",
+   "start": 0.06,
+   "end": 0.14
+  },
+  {
+   "text": "top",
+   "start": 0.2,
+   "end": 0.42
+  },
+  {
+   "text": "of",
+   "start": 0.46,
+   "end": 0.54
+  },
+  {
+   "text": "Mount",
+   "start": 0.58,
+   "end": 0.76
+  },
+  {
+   "text": "Everest",
+   "start": 0.86,
+   "end": 1.32
+  },
+  {
+   "text": "now",
+   "start": 1.52,
+   "end": 1.74
+  },
+  {
+   "text": "has",
+   "start": 1.82,
+   "end": 1.96
+  },
+  {
+   "text": "as",
+   "start": 2.02,
+   "end": 2.16
+  },
+  {
+   "text": "much",
+   "start": 2.26,
+   "end": 2.48
+  },
+  {
+   "text": "oxygen",
+   "start": 2.6,
+   "end": 3.14
+  },
+  {
+   "text": "as",
+   "start": 3.22,
+   "end": 3.28
+  },
+  {
+   "text": "a",
+   "start": 3.34,
+   "end": 3.44
+  },
+  {
+   "text": "beach",
+   "start": 3.48,
+   "end": 3.74
+  },
+  {
+   "text": "used",
+   "start": 3.84,
+   "end": 4.019
+  },
+  {
+   "text": "to.",
+   "start": 4.08,
+   "end": 4.28
+  }
+ ],
+ "characters": [
+  {
+   "text": "T",
+   "start": 0,
+   "end": 0.053
+  },
+  {
+   "text": "h",
+   "start": 0.053,
+   "end": 0.107
+  },
+  {
+   "text": "e",
+   "start": 0.107,
+   "end": 0.16
+  },
+  {
+   "text": " ",
+   "start": 0.16,
+   "end": 0.28
+  },
+  {
+   "text": "t",
+   "start": 0.28,
+   "end": 0.32
+  },
+  {
+   "text": "o",
+   "start": 0.32,
+   "end": 0.36
+  },
+  {
+   "text": "p",
+   "start": 0.36,
+   "end": 0.4
+  },
+  {
+   "text": " ",
+   "start": 0.4,
+   "end": 0.44
+  },
+  {
+   "text": "o",
+   "start": 0.44,
+   "end": 0.46
+  },
+  {
+   "text": "f",
+   "start": 0.46,
+   "end": 0.48
+  },
+  {
+   "text": " ",
+   "start": 0.48,
+   "end": 0.56
+  },
+  {
+   "text": "M",
+   "start": 0.56,
+   "end": 0.592
+  },
+  {
+   "text": "o",
+   "start": 0.592,
+   "end": 0.624
+  },
+  {
+   "text": "u",
+   "start": 0.624,
+   "end": 0.656
+  },
+  {
+   "text": "n",
+   "start": 0.656,
+   "end": 0.688
+  },
+  {
+   "text": "t",
+   "start": 0.688,
+   "end": 0.72
+  },
+  {
+   "text": " ",
+   "start": 0.72,
+   "end": 0.8
+  },
+  {
+   "text": "E",
+   "start": 0.8,
+   "end": 0.86
+  },
+  {
+   "text": "v",
+   "start": 0.86,
+   "end": 0.92
+  },
+  {
+   "text": "e",
+   "start": 0.92,
+   "end": 0.98
+  },
+  {
+   "text": "r",
+   "start": 0.98,
+   "end": 1.04
+  },
+  {
+   "text": "e",
+   "start": 1.04,
+   "end": 1.147
+  },
+  {
+   "text": "s",
+   "start": 1.147,
+   "end": 1.253
+  },
+  {
+   "text": "t",
+   "start": 1.253,
+   "end": 1.36
+  },
+  {
+   "text": " ",
+   "start": 1.36,
+   "end": 1.52
+  },
+  {
+   "text": "n",
+   "start": 1.52,
+   "end": 1.6
+  },
+  {
+   "text": "o",
+   "start": 1.6,
+   "end": 1.68
+  },
+  {
+   "text": "w",
+   "start": 1.68,
+   "end": 1.76
+  },
+  {
+   "text": " ",
+   "start": 1.76,
+   "end": 1.84
+  },
+  {
+   "text": "h",
+   "start": 1.84,
+   "end": 1.867
+  },
+  {
+   "text": "a",
+   "start": 1.867,
+   "end": 1.893
+  },
+  {
+   "text": "s",
+   "start": 1.893,
+   "end": 1.92
+  },
+  {
+   "text": " ",
+   "start": 1.92,
+   "end": 2
+  },
+  {
+   "text": "a",
+   "start": 2,
+   "end": 2.08
+  },
+  {
+   "text": "s",
+   "start": 2.08,
+   "end": 2.16
+  },
+  {
+   "text": " ",
+   "start": 2.16,
+   "end": 2.24
+  },
+  {
+   "text": "m",
+   "start": 2.24,
+   "end": 2.3
+  },
+  {
+   "text": "u",
+   "start": 2.3,
+   "end": 2.36
+  },
+  {
+   "text": "c",
+   "start": 2.36,
+   "end": 2.42
+  },
+  {
+   "text": "h",
+   "start": 2.42,
+   "end": 2.48
+  },
+  {
+   "text": " ",
+   "start": 2.48,
+   "end": 2.56
+  },
+  {
+   "text": "o",
+   "start": 2.56,
+   "end": 2.72
+  },
+  {
+   "text": "x",
+   "start": 2.72,
+   "end": 2.8
+  },
+  {
+   "text": "y",
+   "start": 2.8,
+   "end": 2.88
+  },
+  {
+   "text": "g",
+   "start": 2.88,
+   "end": 2.96
+  },
+  {
+   "text": "e",
+   "start": 2.96,
+   "end": 3.04
+  },
+  {
+   "text": "n",
+   "start": 3.04,
+   "end": 3.12
+  },
+  {
+   "text": " ",
+   "start": 3.12,
+   "end": 3.2
+  },
+  {
+   "text": "a",
+   "start": 3.2,
+   "end": 3.24
+  },
+  {
+   "text": "s",
+   "start": 3.24,
+   "end": 3.28
+  },
+  {
+   "text": " ",
+   "start": 3.28,
+   "end": 3.44
+  },
+  {
+   "text": "a",
+   "start": 3.44,
+   "end": 3.467
+  },
+  {
+   "text": " ",
+   "start": 3.467,
+   "end": 3.493
+  },
+  {
+   "text": "b",
+   "start": 3.493,
+   "end": 3.507
+  },
+  {
+   "text": "e",
+   "start": 3.507,
+   "end": 3.52
+  },
+  {
+   "text": "a",
+   "start": 3.52,
+   "end": 3.6
+  },
+  {
+   "text": "c",
+   "start": 3.6,
+   "end": 3.68
+  },
+  {
+   "text": "h",
+   "start": 3.68,
+   "end": 3.76
+  },
+  {
+   "text": " ",
+   "start": 3.76,
+   "end": 3.84
+  },
+  {
+   "text": "u",
+   "start": 3.84,
+   "end": 3.88
+  },
+  {
+   "text": "s",
+   "start": 3.88,
+   "end": 3.92
+  },
+  {
+   "text": "e",
+   "start": 3.92,
+   "end": 3.96
+  },
+  {
+   "text": "d",
+   "start": 3.96,
+   "end": 4
+  },
+  {
+   "text": " ",
+   "start": 4,
+   "end": 4.08
+  },
+  {
+   "text": "t",
+   "start": 4.08,
+   "end": 4.48
+  },
+  {
+   "text": "o",
+   "start": 4.48,
+   "end": 4.88
+  },
+  {
+   "text": ".",
+   "start": 4.88,
+   "end": 4.96
+  }
+ ],
+ "tts_words": [
+  {
+   "text": "The",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "text": "top",
+   "start": 0.28,
+   "end": 0.4
+  },
+  {
+   "text": "of",
+   "start": 0.44,
+   "end": 0.48
+  },
+  {
+   "text": "Mount",
+   "start": 0.56,
+   "end": 0.72
+  },
+  {
+   "text": "Everest",
+   "start": 0.8,
+   "end": 1.36
+  },
+  {
+   "text": "now",
+   "start": 1.52,
+   "end": 1.76
+  },
+  {
+   "text": "has",
+   "start": 1.84,
+   "end": 1.92
+  },
+  {
+   "text": "as",
+   "start": 2,
+   "end": 2.16
+  },
+  {
+   "text": "much",
+   "start": 2.24,
+   "end": 2.48
+  },
+  {
+   "text": "oxygen",
+   "start": 2.56,
+   "end": 3.12
+  },
+  {
+   "text": "as",
+   "start": 3.2,
+   "end": 3.28
+  },
+  {
+   "text": "a",
+   "start": 3.44,
+   "end": 3.467
+  },
+  {
+   "text": "beach",
+   "start": 3.493,
+   "end": 3.76
+  },
+  {
+   "text": "used",
+   "start": 3.84,
+   "end": 4
+  },
+  {
+   "text": "to.",
+   "start": 4.08,
+   "end": 4.96
+  }
+ ],
+ "characters_forced": [
+  {
+   "text": "T",
+   "start": 0.06,
+   "end": 0.08
+  },
+  {
+   "text": "h",
+   "start": 0.08,
+   "end": 0.1
+  },
+  {
+   "text": "e",
+   "start": 0.1,
+   "end": 0.14
+  },
+  {
+   "text": " ",
+   "start": 0.14,
+   "end": 0.2
+  },
+  {
+   "text": "t",
+   "start": 0.2,
+   "end": 0.26
+  },
+  {
+   "text": "o",
+   "start": 0.26,
+   "end": 0.32
+  },
+  {
+   "text": "p",
+   "start": 0.32,
+   "end": 0.42
+  },
+  {
+   "text": " ",
+   "start": 0.42,
+   "end": 0.46
+  },
+  {
+   "text": "o",
+   "start": 0.46,
+   "end": 0.5
+  },
+  {
+   "text": "f",
+   "start": 0.5,
+   "end": 0.54
+  },
+  {
+   "text": " ",
+   "start": 0.54,
+   "end": 0.58
+  },
+  {
+   "text": "M",
+   "start": 0.58,
+   "end": 0.62
+  },
+  {
+   "text": "o",
+   "start": 0.62,
+   "end": 0.66
+  },
+  {
+   "text": "u",
+   "start": 0.66,
+   "end": 0.68
+  },
+  {
+   "text": "n",
+   "start": 0.68,
+   "end": 0.7
+  },
+  {
+   "text": "t",
+   "start": 0.7,
+   "end": 0.76
+  },
+  {
+   "text": " ",
+   "start": 0.76,
+   "end": 0.86
+  },
+  {
+   "text": "E",
+   "start": 0.86,
+   "end": 0.94
+  },
+  {
+   "text": "v",
+   "start": 0.94,
+   "end": 0.96
+  },
+  {
+   "text": "e",
+   "start": 0.96,
+   "end": 1
+  },
+  {
+   "text": "r",
+   "start": 1,
+   "end": 1.06
+  },
+  {
+   "text": "e",
+   "start": 1.06,
+   "end": 1.1
+  },
+  {
+   "text": "s",
+   "start": 1.1,
+   "end": 1.22
+  },
+  {
+   "text": "t",
+   "start": 1.22,
+   "end": 1.32
+  },
+  {
+   "text": " ",
+   "start": 1.32,
+   "end": 1.52
+  },
+  {
+   "text": "n",
+   "start": 1.52,
+   "end": 1.6
+  },
+  {
+   "text": "o",
+   "start": 1.6,
+   "end": 1.62
+  },
+  {
+   "text": "w",
+   "start": 1.62,
+   "end": 1.74
+  },
+  {
+   "text": " ",
+   "start": 1.74,
+   "end": 1.82
+  },
+  {
+   "text": "h",
+   "start": 1.82,
+   "end": 1.86
+  },
+  {
+   "text": "a",
+   "start": 1.86,
+   "end": 1.94
+  },
+  {
+   "text": "s",
+   "start": 1.94,
+   "end": 1.96
+  },
+  {
+   "text": " ",
+   "start": 1.96,
+   "end": 2.02
+  },
+  {
+   "text": "a",
+   "start": 2.02,
+   "end": 2.08
+  },
+  {
+   "text": "s",
+   "start": 2.08,
+   "end": 2.16
+  },
+  {
+   "text": " ",
+   "start": 2.16,
+   "end": 2.26
+  },
+  {
+   "text": "m",
+   "start": 2.26,
+   "end": 2.3
+  },
+  {
+   "text": "u",
+   "start": 2.3,
+   "end": 2.34
+  },
+  {
+   "text": "c",
+   "start": 2.34,
+   "end": 2.4
+  },
+  {
+   "text": "h",
+   "start": 2.4,
+   "end": 2.48
+  },
+  {
+   "text": " ",
+   "start": 2.48,
+   "end": 2.6
+  },
+  {
+   "text": "o",
+   "start": 2.6,
+   "end": 2.74
+  },
+  {
+   "text": "x",
+   "start": 2.74,
+   "end": 2.78
+  },
+  {
+   "text": "y",
+   "start": 2.8,
+   "end": 2.86
+  },
+  {
+   "text": "g",
+   "start": 2.88,
+   "end": 2.9
+  },
+  {
+   "text": "e",
+   "start": 2.9,
+   "end": 3.04
+  },
+  {
+   "text": "n",
+   "start": 3.04,
+   "end": 3.14
+  },
+  {
+   "text": " ",
+   "start": 3.14,
+   "end": 3.2
+  },
+  {
+   "text": "a",
+   "start": 3.22,
+   "end": 3.26
+  },
+  {
+   "text": "s",
+   "start": 3.26,
+   "end": 3.28
+  },
+  {
+   "text": " ",
+   "start": 3.28,
+   "end": 3.34
+  },
+  {
+   "text": "a",
+   "start": 3.34,
+   "end": 3.44
+  },
+  {
+   "text": " ",
+   "start": 3.44,
+   "end": 3.48
+  },
+  {
+   "text": "b",
+   "start": 3.48,
+   "end": 3.52
+  },
+  {
+   "text": "e",
+   "start": 3.52,
+   "end": 3.56
+  },
+  {
+   "text": "a",
+   "start": 3.56,
+   "end": 3.64
+  },
+  {
+   "text": "c",
+   "start": 3.64,
+   "end": 3.68
+  },
+  {
+   "text": "h",
+   "start": 3.68,
+   "end": 3.74
+  },
+  {
+   "text": " ",
+   "start": 3.74,
+   "end": 3.82
+  },
+  {
+   "text": "u",
+   "start": 3.84,
+   "end": 3.86
+  },
+  {
+   "text": "s",
+   "start": 3.86,
+   "end": 3.9
+  },
+  {
+   "text": "e",
+   "start": 3.9,
+   "end": 3.98
+  },
+  {
+   "text": "d",
+   "start": 3.98,
+   "end": 4.019
+  },
+  {
+   "text": " ",
+   "start": 4.019,
+   "end": 4.08
+  },
+  {
+   "text": "t",
+   "start": 4.08,
+   "end": 4.12
+  },
+  {
+   "text": "o",
+   "start": 4.12,
+   "end": 4.28
+  },
+  {
+   "text": ".",
+   "start": 4.28,
+   "end": 4.28
+  }
+ ]
+}

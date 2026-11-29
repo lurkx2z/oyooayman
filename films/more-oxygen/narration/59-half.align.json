@@ -1,0 +1,344 @@
+{
+ "id": "59-half",
+ "text": "Half the air is oxygen now.",
+ "seconds": 2.53,
+ "source": "forced-alignment",
+ "words": [
+  {
+   "text": "Half",
+   "start": 0.1,
+   "end": 0.34
+  },
+  {
+   "text": "the",
+   "start": 0.38,
+   "end": 0.5
+  },
+  {
+   "text": "air",
+   "start": 0.58,
+   "end": 0.82
+  },
+  {
+   "text": "is",
+   "start": 0.88,
+   "end": 1.02
+  },
+  {
+   "text": "oxygen",
+   "start": 1.12,
+   "end": 1.6
+  },
+  {
+   "text": "now.",
+   "start": 1.66,
+   "end": 1.94
+  }
+ ],
+ "characters": [
+  {
+   "text": "H",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "text": "a",
+   "start": 0.08,
+   "end": 0.16
+  },
+  {
+   "text": "l",
+   "start": 0.16,
+   "end": 0.24
+  },
+  {
+   "text": "f",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "text": " ",
+   "start": 0.32,
+   "end": 0.4
+  },
+  {
+   "text": "t",
+   "start": 0.4,
+   "end": 0.427
+  },
+  {
+   "text": "h",
+   "start": 0.427,
+   "end": 0.453
+  },
+  {
+   "text": "e",
+   "start": 0.453,
+   "end": 0.48
+  },
+  {
+   "text": " ",
+   "start": 0.48,
+   "end": 0.56
+  },
+  {
+   "text": "a",
+   "start": 0.56,
+   "end": 0.64
+  },
+  {
+   "text": "i",
+   "start": 0.64,
+   "end": 0.72
+  },
+  {
+   "text": "r",
+   "start": 0.72,
+   "end": 0.8
+  },
+  {
+   "text": " ",
+   "start": 0.8,
+   "end": 0.88
+  },
+  {
+   "text": "i",
+   "start": 0.88,
+   "end": 0.96
+  },
+  {
+   "text": "s",
+   "start": 0.96,
+   "end": 1.04
+  },
+  {
+   "text": " ",
+   "start": 1.04,
+   "end": 1.12
+  },
+  {
+   "text": "o",
+   "start": 1.12,
+   "end": 1.28
+  },
+  {
+   "text": "x",
+   "start": 1.28,
+   "end": 1.344
+  },
+  {
+   "text": "y",
+   "start": 1.344,
+   "end": 1.408
+  },
+  {
+   "text": "g",
+   "start": 1.408,
+   "end": 1.472
+  },
+  {
+   "text": "e",
+   "start": 1.472,
+   "end": 1.536
+  },
+  {
+   "text": "n",
+   "start": 1.536,
+   "end": 1.6
+  },
+  {
+   "text": " ",
+   "start": 1.6,
+   "end": 2.04
+  },
+  {
+   "text": "n",
+   "start": 2.04,
+   "end": 2.187
+  },
+  {
+   "text": "o",
+   "start": 2.187,
+   "end": 2.333
+  },
+  {
+   "text": "w",
+   "start": 2.333,
+   "end": 2.48
+  },
+  {
+   "text": ".",
+   "start": 2.48,
+   "end": 2.56
+  }
+ ],
+ "tts_words": [
+  {
+   "text": "Half",
+   "start": 0,
+   "end": 0.32
+  },
+  {
+   "text": "the",
+   "start": 0.4,
+   "end": 0.48
+  },
+  {
+   "text": "air",
+   "start": 0.56,
+   "end": 0.8
+  },
+  {
+   "text": "is",
+   "start": 0.88,
+   "end": 1.04
+  },
+  {
+   "text": "oxygen",
+   "start": 1.12,
+   "end": 1.6
+  },
+  {
+   "text": "now.",
+   "start": 2.04,
+   "end": 2.56
+  }
+ ],
+ "characters_forced": [
+  {
+   "text": "H",
+   "start": 0.1,
+   "end": 0.16
+  },
+  {
+   "text": "a",
+   "start": 0.16,
+   "end": 0.18
+  },
+  {
+   "text": "l",
+   "start": 0.18,
+   "end": 0.22
+  },
+  {
+   "text": "f",
+   "start": 0.28,
+   "end": 0.34
+  },
+  {
+   "text": " ",
+   "start": 0.34,
+   "end": 0.38
+  },
+  {
+   "text": "t",
+   "start": 0.38,
+   "end": 0.4
+  },
+  {
+   "text": "h",
+   "start": 0.4,
+   "end": 0.42
+  },
+  {
+   "text": "e",
+   "start": 0.42,
+   "end": 0.5
+  },
+  {
+   "text": " ",
+   "start": 0.5,
+   "end": 0.58
+  },
+  {
+   "text": "a",
+   "start": 0.58,
+   "end": 0.62
+  },
+  {
+   "text": "i",
+   "start": 0.62,
+   "end": 0.76
+  },
+  {
+   "text": "r",
+   "start": 0.76,
+   "end": 0.82
+  },
+  {
+   "text": " ",
+   "start": 0.82,
+   "end": 0.88
+  },
+  {
+   "text": "i",
+   "start": 0.88,
+   "end": 0.94
+  },
+  {
+   "text": "s",
+   "start": 0.94,
+   "end": 1.02
+  },
+  {
+   "text": " ",
+   "start": 1.02,
+   "end": 1.12
+  },
+  {
+   "text": "o",
+   "start": 1.12,
+   "end": 1.28
+  },
+  {
+   "text": "x",
+   "start": 1.28,
+   "end": 1.34
+  },
+  {
+   "text": "y",
+   "start": 1.34,
+   "end": 1.42
+  },
+  {
+   "text": "g",
+   "start": 1.42,
+   "end": 1.44
+  },
+  {
+   "text": "e",
+   "start": 1.44,
+   "end": 1.5
+  },
+  {
+   "text": "n",
+   "start": 1.56,
+   "end": 1.6
+  },
+  {
+   "text": " ",
+   "start": 1.6,
+   "end": 1.66
+  },
+  {
+   "text": "n",
+   "start": 1.66,
+   "end": 1.74
+  },
+  {
+   "text": "o",
+   "start": 1.74,
+   "end": 1.88
+  },
+  {
+   "text": "w",
+   "start": 1.88,
+   "end": 1.94
+  },
+  {
+   "text": ".",
+   "start": 1.94,
+   "end": 1.94
+  }
+ ]
+}

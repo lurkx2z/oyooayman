@@ -1,0 +1,894 @@
+{
+ "id": "41-opera",
+ "text": "The Opera House. Its roof is covered in a million tiles. Tiles don't burn.",
+ "seconds": 6.22,
+ "source": "forced-alignment",
+ "words": [
+  {
+   "text": "The",
+   "start": 0.08,
+   "end": 0.16
+  },
+  {
+   "text": "Opera",
+   "start": 0.26,
+   "end": 0.52
+  },
+  {
+   "text": "House.",
+   "start": 0.6,
+   "end": 1
+  },
+  {
+   "text": "Its",
+   "start": 1.66,
+   "end": 1.84
+  },
+  {
+   "text": "roof",
+   "start": 1.9,
+   "end": 2.14
+  },
+  {
+   "text": "is",
+   "start": 2.18,
+   "end": 2.32
+  },
+  {
+   "text": "covered",
+   "start": 2.4,
+   "end": 2.78
+  },
+  {
+   "text": "in",
+   "start": 2.82,
+   "end": 2.88
+  },
+  {
+   "text": "a",
+   "start": 2.94,
+   "end": 2.98
+  },
+  {
+   "text": "million",
+   "start": 3.16,
+   "end": 3.54
+  },
+  {
+   "text": "tiles.",
+   "start": 3.64,
+   "end": 4.2
+  },
+  {
+   "text": "Tiles",
+   "start": 4.64,
+   "end": 4.94
+  },
+  {
+   "text": "don't",
+   "start": 5,
+   "end": 5.2
+  },
+  {
+   "text": "burn.",
+   "start": 5.24,
+   "end": 5.52
+  }
+ ],
+ "characters": [
+  {
+   "text": "T",
+   "start": 0,
+   "end": 0.053
+  },
+  {
+   "text": "h",
+   "start": 0.053,
+   "end": 0.107
+  },
+  {
+   "text": "e",
+   "start": 0.107,
+   "end": 0.16
+  },
+  {
+   "text": " ",
+   "start": 0.16,
+   "end": 0.24
+  },
+  {
+   "text": "O",
+   "start": 0.24,
+   "end": 0.288
+  },
+  {
+   "text": "p",
+   "start": 0.288,
+   "end": 0.336
+  },
+  {
+   "text": "e",
+   "start": 0.336,
+   "end": 0.384
+  },
+  {
+   "text": "r",
+   "start": 0.384,
+   "end": 0.432
+  },
+  {
+   "text": "a",
+   "start": 0.432,
+   "end": 0.48
+  },
+  {
+   "text": " ",
+   "start": 0.48,
+   "end": 0.56
+  },
+  {
+   "text": "H",
+   "start": 0.56,
+   "end": 0.656
+  },
+  {
+   "text": "o",
+   "start": 0.656,
+   "end": 0.752
+  },
+  {
+   "text": "u",
+   "start": 0.752,
+   "end": 0.848
+  },
+  {
+   "text": "s",
+   "start": 0.848,
+   "end": 0.944
+  },
+  {
+   "text": "e",
+   "start": 0.944,
+   "end": 1.04
+  },
+  {
+   "text": ".",
+   "start": 1.04,
+   "end": 1.6
+  },
+  {
+   "text": " ",
+   "start": 1.6,
+   "end": 1.72
+  },
+  {
+   "text": "I",
+   "start": 1.72,
+   "end": 1.76
+  },
+  {
+   "text": "t",
+   "start": 1.76,
+   "end": 1.8
+  },
+  {
+   "text": "s",
+   "start": 1.8,
+   "end": 1.84
+  },
+  {
+   "text": " ",
+   "start": 1.84,
+   "end": 1.96
+  },
+  {
+   "text": "r",
+   "start": 1.96,
+   "end": 1.99
+  },
+  {
+   "text": "o",
+   "start": 1.99,
+   "end": 2.02
+  },
+  {
+   "text": "o",
+   "start": 2.02,
+   "end": 2.05
+  },
+  {
+   "text": "f",
+   "start": 2.05,
+   "end": 2.08
+  },
+  {
+   "text": " ",
+   "start": 2.08,
+   "end": 2.16
+  },
+  {
+   "text": "i",
+   "start": 2.16,
+   "end": 2.24
+  },
+  {
+   "text": "s",
+   "start": 2.24,
+   "end": 2.32
+  },
+  {
+   "text": " ",
+   "start": 2.32,
+   "end": 2.4
+  },
+  {
+   "text": "c",
+   "start": 2.4,
+   "end": 2.446
+  },
+  {
+   "text": "o",
+   "start": 2.446,
+   "end": 2.491
+  },
+  {
+   "text": "v",
+   "start": 2.491,
+   "end": 2.537
+  },
+  {
+   "text": "e",
+   "start": 2.537,
+   "end": 2.583
+  },
+  {
+   "text": "r",
+   "start": 2.583,
+   "end": 2.629
+  },
+  {
+   "text": "e",
+   "start": 2.629,
+   "end": 2.674
+  },
+  {
+   "text": "d",
+   "start": 2.674,
+   "end": 2.72
+  },
+  {
+   "text": " ",
+   "start": 2.72,
+   "end": 2.8
+  },
+  {
+   "text": "i",
+   "start": 2.8,
+   "end": 2.84
+  },
+  {
+   "text": "n",
+   "start": 2.84,
+   "end": 2.88
+  },
+  {
+   "text": " ",
+   "start": 2.88,
+   "end": 3.12
+  },
+  {
+   "text": "a",
+   "start": 3.12,
+   "end": 3.28
+  },
+  {
+   "text": " ",
+   "start": 3.28,
+   "end": 3.44
+  },
+  {
+   "text": "m",
+   "start": 3.44,
+   "end": 3.463
+  },
+  {
+   "text": "i",
+   "start": 3.463,
+   "end": 3.486
+  },
+  {
+   "text": "l",
+   "start": 3.486,
+   "end": 3.509
+  },
+  {
+   "text": "l",
+   "start": 3.509,
+   "end": 3.531
+  },
+  {
+   "text": "i",
+   "start": 3.531,
+   "end": 3.554
+  },
+  {
+   "text": "o",
+   "start": 3.554,
+   "end": 3.577
+  },
+  {
+   "text": "n",
+   "start": 3.577,
+   "end": 3.6
+  },
+  {
+   "text": " ",
+   "start": 3.6,
+   "end": 4.08
+  },
+  {
+   "text": "t",
+   "start": 4.08,
+   "end": 4.176
+  },
+  {
+   "text": "i",
+   "start": 4.176,
+   "end": 4.272
+  },
+  {
+   "text": "l",
+   "start": 4.272,
+   "end": 4.368
+  },
+  {
+   "text": "e",
+   "start": 4.368,
+   "end": 4.464
+  },
+  {
+   "text": "s",
+   "start": 4.464,
+   "end": 4.56
+  },
+  {
+   "text": ".",
+   "start": 4.56,
+   "end": 4.6
+  },
+  {
+   "text": " ",
+   "start": 4.6,
+   "end": 4.64
+  },
+  {
+   "text": "T",
+   "start": 4.64,
+   "end": 4.704
+  },
+  {
+   "text": "i",
+   "start": 4.704,
+   "end": 4.768
+  },
+  {
+   "text": "l",
+   "start": 4.768,
+   "end": 4.832
+  },
+  {
+   "text": "e",
+   "start": 4.832,
+   "end": 4.896
+  },
+  {
+   "text": "s",
+   "start": 4.896,
+   "end": 4.96
+  },
+  {
+   "text": " ",
+   "start": 4.96,
+   "end": 5
+  },
+  {
+   "text": "d",
+   "start": 5,
+   "end": 5.013
+  },
+  {
+   "text": "o",
+   "start": 5.013,
+   "end": 5.027
+  },
+  {
+   "text": "n",
+   "start": 5.027,
+   "end": 5.04
+  },
+  {
+   "text": "'",
+   "start": 5.04,
+   "end": 5.12
+  },
+  {
+   "text": "t",
+   "start": 5.12,
+   "end": 5.2
+  },
+  {
+   "text": " ",
+   "start": 5.2,
+   "end": 5.68
+  },
+  {
+   "text": "b",
+   "start": 5.68,
+   "end": 5.8
+  },
+  {
+   "text": "u",
+   "start": 5.8,
+   "end": 5.92
+  },
+  {
+   "text": "r",
+   "start": 5.92,
+   "end": 6.04
+  },
+  {
+   "text": "n",
+   "start": 6.04,
+   "end": 6.16
+  },
+  {
+   "text": ".",
+   "start": 6.16,
+   "end": 6.24
+  }
+ ],
+ "tts_words": [
+  {
+   "text": "The",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "text": "Opera",
+   "start": 0.24,
+   "end": 0.48
+  },
+  {
+   "text": "House.",
+   "start": 0.56,
+   "end": 1.6
+  },
+  {
+   "text": "Its",
+   "start": 1.72,
+   "end": 1.84
+  },
+  {
+   "text": "roof",
+   "start": 1.96,
+   "end": 2.08
+  },
+  {
+   "text": "is",
+   "start": 2.16,
+   "end": 2.32
+  },
+  {
+   "text": "covered",
+   "start": 2.4,
+   "end": 2.72
+  },
+  {
+   "text": "in",
+   "start": 2.8,
+   "end": 2.88
+  },
+  {
+   "text": "a",
+   "start": 3.12,
+   "end": 3.28
+  },
+  {
+   "text": "million",
+   "start": 3.44,
+   "end": 3.6
+  },
+  {
+   "text": "tiles.",
+   "start": 4.08,
+   "end": 4.6
+  },
+  {
+   "text": "Tiles",
+   "start": 4.64,
+   "end": 4.96
+  },
+  {
+   "text": "don't",
+   "start": 5,
+   "end": 5.2
+  },
+  {
+   "text": "burn.",
+   "start": 5.68,
+   "end": 6.24
+  }
+ ],
+ "characters_forced": [
+  {
+   "text": "T",
+   "start": 0.08,
+   "end": 0.1
+  },
+  {
+   "text": "h",
+   "start": 0.1,
+   "end": 0.12
+  },
+  {
+   "text": "e",
+   "start": 0.12,
+   "end": 0.16
+  },
+  {
+   "text": " ",
+   "start": 0.16,
+   "end": 0.26
+  },
+  {
+   "text": "O",
+   "start": 0.26,
+   "end": 0.32
+  },
+  {
+   "text": "p",
+   "start": 0.32,
+   "end": 0.4
+  },
+  {
+   "text": "e",
+   "start": 0.4,
+   "end": 0.44
+  },
+  {
+   "text": "r",
+   "start": 0.44,
+   "end": 0.46
+  },
+  {
+   "text": "a",
+   "start": 0.48,
+   "end": 0.52
+  },
+  {
+   "text": " ",
+   "start": 0.52,
+   "end": 0.6
+  },
+  {
+   "text": "H",
+   "start": 0.6,
+   "end": 0.66
+  },
+  {
+   "text": "o",
+   "start": 0.66,
+   "end": 0.7
+  },
+  {
+   "text": "u",
+   "start": 0.7,
+   "end": 0.76
+  },
+  {
+   "text": "s",
+   "start": 0.76,
+   "end": 0.92
+  },
+  {
+   "text": "e",
+   "start": 0.92,
+   "end": 1
+  },
+  {
+   "text": ".",
+   "start": 1,
+   "end": 1
+  },
+  {
+   "text": " ",
+   "start": 1,
+   "end": 1.66
+  },
+  {
+   "text": "I",
+   "start": 1.66,
+   "end": 1.68
+  },
+  {
+   "text": "t",
+   "start": 1.68,
+   "end": 1.76
+  },
+  {
+   "text": "s",
+   "start": 1.76,
+   "end": 1.84
+  },
+  {
+   "text": " ",
+   "start": 1.84,
+   "end": 1.9
+  },
+  {
+   "text": "r",
+   "start": 1.9,
+   "end": 1.94
+  },
+  {
+   "text": "o",
+   "start": 1.94,
+   "end": 1.98
+  },
+  {
+   "text": "o",
+   "start": 1.98,
+   "end": 2.04
+  },
+  {
+   "text": "f",
+   "start": 2.08,
+   "end": 2.14
+  },
+  {
+   "text": " ",
+   "start": 2.14,
+   "end": 2.18
+  },
+  {
+   "text": "i",
+   "start": 2.18,
+   "end": 2.26
+  },
+  {
+   "text": "s",
+   "start": 2.26,
+   "end": 2.32
+  },
+  {
+   "text": " ",
+   "start": 2.32,
+   "end": 2.4
+  },
+  {
+   "text": "c",
+   "start": 2.4,
+   "end": 2.48
+  },
+  {
+   "text": "o",
+   "start": 2.48,
+   "end": 2.56
+  },
+  {
+   "text": "v",
+   "start": 2.56,
+   "end": 2.58
+  },
+  {
+   "text": "e",
+   "start": 2.58,
+   "end": 2.62
+  },
+  {
+   "text": "r",
+   "start": 2.62,
+   "end": 2.64
+  },
+  {
+   "text": "e",
+   "start": 2.64,
+   "end": 2.7
+  },
+  {
+   "text": "d",
+   "start": 2.7,
+   "end": 2.78
+  },
+  {
+   "text": " ",
+   "start": 2.78,
+   "end": 2.82
+  },
+  {
+   "text": "i",
+   "start": 2.82,
+   "end": 2.84
+  },
+  {
+   "text": "n",
+   "start": 2.84,
+   "end": 2.88
+  },
+  {
+   "text": " ",
+   "start": 2.88,
+   "end": 2.94
+  },
+  {
+   "text": "a",
+   "start": 2.94,
+   "end": 2.98
+  },
+  {
+   "text": " ",
+   "start": 2.98,
+   "end": 3.16
+  },
+  {
+   "text": "m",
+   "start": 3.16,
+   "end": 3.22
+  },
+  {
+   "text": "i",
+   "start": 3.22,
+   "end": 3.26
+  },
+  {
+   "text": "l",
+   "start": 3.26,
+   "end": 3.32
+  },
+  {
+   "text": "l",
+   "start": 3.32,
+   "end": 3.38
+  },
+  {
+   "text": "i",
+   "start": 3.38,
+   "end": 3.42
+  },
+  {
+   "text": "o",
+   "start": 3.42,
+   "end": 3.46
+  },
+  {
+   "text": "n",
+   "start": 3.46,
+   "end": 3.54
+  },
+  {
+   "text": " ",
+   "start": 3.54,
+   "end": 3.64
+  },
+  {
+   "text": "t",
+   "start": 3.64,
+   "end": 3.76
+  },
+  {
+   "text": "i",
+   "start": 3.76,
+   "end": 3.86
+  },
+  {
+   "text": "l",
+   "start": 3.86,
+   "end": 3.96
+  },
+  {
+   "text": "e",
+   "start": 3.96,
+   "end": 4.16
+  },
+  {
+   "text": "s",
+   "start": 4.16,
+   "end": 4.2
+  },
+  {
+   "text": ".",
+   "start": 4.2,
+   "end": 4.2
+  },
+  {
+   "text": " ",
+   "start": 4.2,
+   "end": 4.64
+  },
+  {
+   "text": "T",
+   "start": 4.64,
+   "end": 4.72
+  },
+  {
+   "text": "i",
+   "start": 4.72,
+   "end": 4.78
+  },
+  {
+   "text": "l",
+   "start": 4.78,
+   "end": 4.84
+  },
+  {
+   "text": "e",
+   "start": 4.84,
+   "end": 4.92
+  },
+  {
+   "text": "s",
+   "start": 4.92,
+   "end": 4.94
+  },
+  {
+   "text": " ",
+   "start": 4.94,
+   "end": 5
+  },
+  {
+   "text": "d",
+   "start": 5,
+   "end": 5.04
+  },
+  {
+   "text": "o",
+   "start": 5.04,
+   "end": 5.06
+  },
+  {
+   "text": "n",
+   "start": 5.06,
+   "end": 5.08
+  },
+  {
+   "text": "'",
+   "start": 5.08,
+   "end": 5.08
+  },
+  {
+   "text": "t",
+   "start": 5.14,
+   "end": 5.2
+  },
+  {
+   "text": " ",
+   "start": 5.2,
+   "end": 5.24
+  },
+  {
+   "text": "b",
+   "start": 5.24,
+   "end": 5.28
+  },
+  {
+   "text": "u",
+   "start": 5.28,
+   "end": 5.34
+  },
+  {
+   "text": "r",
+   "start": 5.34,
+   "end": 5.42
+  },
+  {
+   "text": "n",
+   "start": 5.42,
+   "end": 5.52
+  },
+  {
+   "text": ".",
+   "start": 5.52,
+   "end": 5.52
+  }
+ ]
+}

@@ -1,0 +1,514 @@
+{
+ "id": "02-h0",
+ "text": "And this is normal air. Twenty-one percent.",
+ "seconds": 3.5,
+ "source": "forced-alignment",
+ "words": [
+  {
+   "text": "And",
+   "start": 0.06,
+   "end": 0.2
+  },
+  {
+   "text": "this",
+   "start": 0.3,
+   "end": 0.68
+  },
+  {
+   "text": "is",
+   "start": 0.76,
+   "end": 0.9
+  },
+  {
+   "text": "normal",
+   "start": 0.96,
+   "end": 1.3
+  },
+  {
+   "text": "air.",
+   "start": 1.42,
+   "end": 1.64
+  },
+  {
+   "text": "Twenty-one",
+   "start": 2.06,
+   "end": 2.48
+  },
+  {
+   "text": "percent.",
+   "start": 2.56,
+   "end": 3
+  }
+ ],
+ "characters": [
+  {
+   "text": "A",
+   "start": 0,
+   "end": 0.053
+  },
+  {
+   "text": "n",
+   "start": 0.053,
+   "end": 0.107
+  },
+  {
+   "text": "d",
+   "start": 0.107,
+   "end": 0.16
+  },
+  {
+   "text": " ",
+   "start": 0.16,
+   "end": 0.24
+  },
+  {
+   "text": "t",
+   "start": 0.24,
+   "end": 0.34
+  },
+  {
+   "text": "h",
+   "start": 0.34,
+   "end": 0.44
+  },
+  {
+   "text": "i",
+   "start": 0.44,
+   "end": 0.54
+  },
+  {
+   "text": "s",
+   "start": 0.54,
+   "end": 0.64
+  },
+  {
+   "text": " ",
+   "start": 0.64,
+   "end": 0.72
+  },
+  {
+   "text": "i",
+   "start": 0.72,
+   "end": 0.8
+  },
+  {
+   "text": "s",
+   "start": 0.8,
+   "end": 0.88
+  },
+  {
+   "text": " ",
+   "start": 0.88,
+   "end": 0.96
+  },
+  {
+   "text": "n",
+   "start": 0.96,
+   "end": 1.027
+  },
+  {
+   "text": "o",
+   "start": 1.027,
+   "end": 1.093
+  },
+  {
+   "text": "r",
+   "start": 1.093,
+   "end": 1.16
+  },
+  {
+   "text": "m",
+   "start": 1.16,
+   "end": 1.227
+  },
+  {
+   "text": "a",
+   "start": 1.227,
+   "end": 1.293
+  },
+  {
+   "text": "l",
+   "start": 1.293,
+   "end": 1.36
+  },
+  {
+   "text": " ",
+   "start": 1.36,
+   "end": 1.44
+  },
+  {
+   "text": "a",
+   "start": 1.44,
+   "end": 1.627
+  },
+  {
+   "text": "i",
+   "start": 1.627,
+   "end": 1.813
+  },
+  {
+   "text": "r",
+   "start": 1.813,
+   "end": 2
+  },
+  {
+   "text": ".",
+   "start": 2,
+   "end": 2.04
+  },
+  {
+   "text": " ",
+   "start": 2.04,
+   "end": 2.08
+  },
+  {
+   "text": "T",
+   "start": 2.08,
+   "end": 2.12
+  },
+  {
+   "text": "w",
+   "start": 2.12,
+   "end": 2.16
+  },
+  {
+   "text": "e",
+   "start": 2.16,
+   "end": 2.2
+  },
+  {
+   "text": "n",
+   "start": 2.2,
+   "end": 2.24
+  },
+  {
+   "text": "t",
+   "start": 2.24,
+   "end": 2.28
+  },
+  {
+   "text": "y",
+   "start": 2.28,
+   "end": 2.32
+  },
+  {
+   "text": "-",
+   "start": 2.32,
+   "end": 2.36
+  },
+  {
+   "text": "o",
+   "start": 2.36,
+   "end": 2.4
+  },
+  {
+   "text": "n",
+   "start": 2.4,
+   "end": 2.44
+  },
+  {
+   "text": "e",
+   "start": 2.44,
+   "end": 2.48
+  },
+  {
+   "text": " ",
+   "start": 2.48,
+   "end": 2.56
+  },
+  {
+   "text": "p",
+   "start": 2.56,
+   "end": 2.686
+  },
+  {
+   "text": "e",
+   "start": 2.686,
+   "end": 2.811
+  },
+  {
+   "text": "r",
+   "start": 2.811,
+   "end": 2.937
+  },
+  {
+   "text": "c",
+   "start": 2.937,
+   "end": 3.063
+  },
+  {
+   "text": "e",
+   "start": 3.063,
+   "end": 3.189
+  },
+  {
+   "text": "n",
+   "start": 3.189,
+   "end": 3.314
+  },
+  {
+   "text": "t",
+   "start": 3.314,
+   "end": 3.44
+  },
+  {
+   "text": ".",
+   "start": 3.44,
+   "end": 3.52
+  }
+ ],
+ "tts_words": [
+  {
+   "text": "And",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "text": "this",
+   "start": 0.24,
+   "end": 0.64
+  },
+  {
+   "text": "is",
+   "start": 0.72,
+   "end": 0.88
+  },
+  {
+   "text": "normal",
+   "start": 0.96,
+   "end": 1.36
+  },
+  {
+   "text": "air.",
+   "start": 1.44,
+   "end": 2.04
+  },
+  {
+   "text": "Twenty-one",
+   "start": 2.08,
+   "end": 2.48
+  },
+  {
+   "text": "percent.",
+   "start": 2.56,
+   "end": 3.52
+  }
+ ],
+ "characters_forced": [
+  {
+   "text": "A",
+   "start": 0.06,
+   "end": 0.08
+  },
+  {
+   "text": "n",
+   "start": 0.1,
+   "end": 0.1
+  },
+  {
+   "text": "d",
+   "start": 0.1,
+   "end": 0.2
+  },
+  {
+   "text": " ",
+   "start": 0.2,
+   "end": 0.3
+  },
+  {
+   "text": "t",
+   "start": 0.3,
+   "end": 0.32
+  },
+  {
+   "text": "h",
+   "start": 0.32,
+   "end": 0.34
+  },
+  {
+   "text": "i",
+   "start": 0.34,
+   "end": 0.56
+  },
+  {
+   "text": "s",
+   "start": 0.56,
+   "end": 0.68
+  },
+  {
+   "text": " ",
+   "start": 0.68,
+   "end": 0.76
+  },
+  {
+   "text": "i",
+   "start": 0.76,
+   "end": 0.82
+  },
+  {
+   "text": "s",
+   "start": 0.84,
+   "end": 0.9
+  },
+  {
+   "text": " ",
+   "start": 0.9,
+   "end": 0.96
+  },
+  {
+   "text": "n",
+   "start": 0.96,
+   "end": 1.04
+  },
+  {
+   "text": "o",
+   "start": 1.04,
+   "end": 1.08
+  },
+  {
+   "text": "r",
+   "start": 1.08,
+   "end": 1.16
+  },
+  {
+   "text": "m",
+   "start": 1.16,
+   "end": 1.18
+  },
+  {
+   "text": "a",
+   "start": 1.18,
+   "end": 1.22
+  },
+  {
+   "text": "l",
+   "start": 1.24,
+   "end": 1.3
+  },
+  {
+   "text": " ",
+   "start": 1.3,
+   "end": 1.42
+  },
+  {
+   "text": "a",
+   "start": 1.42,
+   "end": 1.46
+  },
+  {
+   "text": "i",
+   "start": 1.46,
+   "end": 1.6
+  },
+  {
+   "text": "r",
+   "start": 1.6,
+   "end": 1.64
+  },
+  {
+   "text": ".",
+   "start": 1.64,
+   "end": 1.64
+  },
+  {
+   "text": " ",
+   "start": 1.64,
+   "end": 2.06
+  },
+  {
+   "text": "T",
+   "start": 2.06,
+   "end": 2.12
+  },
+  {
+   "text": "w",
+   "start": 2.12,
+   "end": 2.14
+  },
+  {
+   "text": "e",
+   "start": 2.14,
+   "end": 2.16
+  },
+  {
+   "text": "n",
+   "start": 2.16,
+   "end": 2.2
+  },
+  {
+   "text": "t",
+   "start": 2.2,
+   "end": 2.24
+  },
+  {
+   "text": "y",
+   "start": 2.24,
+   "end": 2.28
+  },
+  {
+   "text": "-",
+   "start": 2.28,
+   "end": 2.28
+  },
+  {
+   "text": "o",
+   "start": 2.36,
+   "end": 2.4
+  },
+  {
+   "text": "n",
+   "start": 2.4,
+   "end": 2.44
+  },
+  {
+   "text": "e",
+   "start": 2.44,
+   "end": 2.48
+  },
+  {
+   "text": " ",
+   "start": 2.48,
+   "end": 2.56
+  },
+  {
+   "text": "p",
+   "start": 2.56,
+   "end": 2.58
+  },
+  {
+   "text": "e",
+   "start": 2.58,
+   "end": 2.62
+  },
+  {
+   "text": "r",
+   "start": 2.62,
+   "end": 2.72
+  },
+  {
+   "text": "c",
+   "start": 2.72,
+   "end": 2.8
+  },
+  {
+   "text": "e",
+   "start": 2.8,
+   "end": 2.82
+  },
+  {
+   "text": "n",
+   "start": 2.82,
+   "end": 2.9
+  },
+  {
+   "text": "t",
+   "start": 2.9,
+   "end": 3
+  },
+  {
+   "text": ".",
+   "start": 3,
+   "end": 3
+  }
+ ]
+}
