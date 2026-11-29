@@ -35,8 +35,9 @@ function oxYardBurnT(x, z) {
     return OX_YT.bush + Math.max(0, d + ragged) / (5.2 + 0.035 * d);
   }
   // the lawns and gardens (green grass, damp leaves: hour nine) and the nature strips across the street
-  if (z < 22) { const d = Math.max(0, -z - 3) * 0.0 + Math.max(0, z + 22); return OX_YT.lawn + d / 1.1 + 1.5 * noise1(x * 0.2, 5); }
-  if (z > 34 && z < 40) return OX_YT.lawn + 4.5 + Math.abs(x) / 3.5 + noise1(x * 0.3, 6);
+  // (hour nine: embers have been raining on every yard; the lawns go at once, the front ones first)
+  if (z < 22) return OX_YT.lawn + 2.2 * (1 + noise1(x * 0.13 + z * 0.07, 5)) + Math.abs(z - 17) * 0.12;
+  if (z > 34 && z < 40) return OX_YT.lawn + 2.5 + 2.2 * (1 + noise1(x * 0.11, 6));
   return Infinity;
 }
 
@@ -426,6 +427,8 @@ OX_SETS.yard = (app) => {
     sky.material.uniforms.sd.value.set(sd[0], sd[1], sd[2]); sky.material.uniforms.sc.value.set('#fff0d0').lerp(new THREE.Color('#ff7a2a'), smoke);
     scene.fog.color.set('#c8dbea').lerp(new THREE.Color('#9a6a48'), smoke); scene.fog.density = 0.0009 + 0.006 * smoke * smoke;
     groundMat.userData.uT.value = t; lawnMat.userData.uT.value = t;
+    // the friend's car leaves (hour eight → nine): into the left lane, along the street, west (before the cast: the cameras follow it)
+    { const k = MathX.smooth(t, 139.0, 152.0); const x = 4 - 210 * Math.pow(k, 1.6); cars.friend.group.position.set(x, 0.05, 26.0 + 4.4 * MathX.smooth(t, 139, 141.5)); cars.friend.group.rotation.y = Math.PI; for (const w of cars.friend.wheels) w.rotation.z = -x / 0.31; }
     // ---- the cast
     const X = set.X = oxYardCast(t, shot, { you, friend, bbq, props, cam, crowd, tongs, match, lem, bowl, cars });
     crowd.frame(t, null);
@@ -440,10 +443,8 @@ OX_SETS.yard = (app) => {
     // police lights
     if (cars.policeBar) { const k = Math.floor(t * 4) % 2; cars.policeBar[0].emissiveIntensity = k ? 3 : 0.2; cars.policeBar[1].emissiveIntensity = k ? 0.2 : 3; }
     cars.police.group.visible = t > 126; cars.truck.visible = t > 111;
-    // the friend's car leaves (hour eight → nine): along the street, west
-    { const k = MathX.smooth(t, 139.0, 152.0); const x = 4 - 210 * Math.pow(k, 1.6); cars.friend.group.position.set(x, 0.05, 26.0 + 2.2 * MathX.smooth(t, 139, 140.5)); cars.friend.group.rotation.y = Math.PI; for (const w of cars.friend.wheels) w.rotation.z = -x / 0.31; }
     // ---- fire
-    oxYardFire(t, h, heat, { F, FB, soft, adds, lights, bbq, props, trees, cam, smoke, mode, X });
+    oxYardFire(t, h, heat, { F, FB, soft, adds, lights, bbq, props, trees, houses, cam, smoke, mode, X, hero });
     // the camera
     const C = OX_YARD_CAM[mode] ? OX_YARD_CAM[mode](u, t, X, shot) : { p: [-3, 1.7, 2], at: [0, 1, -12], fov: 45 };
     oxCam(cam, C.p, C.at, C.fov || 45, C.roll || 0);
