@@ -313,19 +313,20 @@ OX_SETS.sydney = (app) => {
     sun.position.set(sd[0] * 600, sd[1] * 600, sd[2] * 600);
     const sunCol = new THREE.Color('#fff2dc').lerp(new THREE.Color('#ff8a3a'), Math.max(low, smoke * 0.7)).lerp(new THREE.Color('#ff3a1a'), smoke * low);
     sun.color.copy(sunCol); sun.intensity = 2.8 * day * (1 - 0.65 * smoke);
+    const redCol = sunCol.clone().lerp(new THREE.Color('#ff3412'), low * 0.85);   // (the sun's own colour low in the smoke: red)
     S.hemi.intensity = 0.06 + 0.9 * day * (1 - 0.4 * smoke); S.hemi.color.set('#cfdff0').lerp(new THREE.Color('#b8865a'), smoke);
     const zen = new THREE.Color('#2f6fc8').lerp(new THREE.Color('#7a5a40'), smoke * 0.85).multiplyScalar(day).add(new THREE.Color('#05070c').multiplyScalar(1 - day));
     const hor = new THREE.Color('#cfe0ee').lerp(new THREE.Color('#d6955a'), smoke).lerp(new THREE.Color('#ff7a3a'), low * 0.6).multiplyScalar(0.1 + 0.9 * day).add(new THREE.Color('#3a1808').multiplyScalar(burning * (1 - day)));
     sky.material.uniforms.a.value.copy(zen); sky.material.uniforms.b.value.copy(hor); sky.material.uniforms.c.value.copy(hor).multiplyScalar(0.5);
-    sky.material.uniforms.sd.value.set(sd[0], sd[1], sd[2]); sky.material.uniforms.sc.value.copy(sunCol).multiplyScalar(day * (1 - 0.5 * smoke));
+    sky.material.uniforms.sd.value.set(sd[0], sd[1], sd[2]); sky.material.uniforms.sc.value.copy(redCol).multiplyScalar(day * (1 - 0.5 * smoke));
     scene.fog.color.copy(hor); scene.fog.density = 0.00006 + 0.00012 * smoke * smoke + (1 - day) * 0.00004;
     stars.material.opacity = (1 - day) * (1 - smoke) * 0.9;
     // the sun's disc: big and red through the smoke near the horizon
     const sdV = new THREE.Vector3(sd[0], sd[1], sd[2]); sunDisc.position.copy(cam.position).addScaledVector(sdV, 30000); sunDisc.lookAt(cam.position);
-    sunDisc.scale.setScalar(30000 * 0.0047 * (1 + 0.3 * low)); sunDisc.material.color.copy(sunCol).multiplyScalar(1.4 + 2 * (1 - smoke)); sunDisc.material.opacity = MathX.smooth(el, -1.2, 0.6) * (1 - 0.55 * smoke * (1 - low));
+    sunDisc.scale.setScalar(30000 * 0.0047 * (1 + 0.3 * low)); sunDisc.material.color.copy(redCol).multiplyScalar((1.1 + 2 * (1 - smoke)) * (1 - 0.6 * low));   // (low through smoke: a deep red disc, not a white one) sunDisc.material.opacity = MathX.smooth(el, -1.2, 0.6) * (1 - 0.55 * smoke * (1 - low));
     sunDisc.visible = el > -1.5;
     // the sea
-    const U = sea.U; U.uT.value = t; U.uZen.value.copy(zen); U.uHor.value.copy(hor); U.uSun.value.copy(sdV); U.uSunCol.value.copy(sunCol).multiplyScalar(day); U.uLight.value = 0.05 + 0.95 * day;
+    const U = sea.U; U.uT.value = t; U.uZen.value.copy(zen); U.uHor.value.copy(hor); U.uSun.value.copy(sdV); U.uSunCol.value.copy(redCol).multiplyScalar(day); U.uLight.value = 0.05 + 0.95 * day;
     U.uGlow.value.set(1.0, 0.36, 0.08).multiplyScalar(0.5 * burning * (1 - 0.7 * day)); U.uFogC.value.copy(scene.fog.color); U.uFogD.value = scene.fog.density; U.uAsh.value = MathX.smooth(sh, 70, 76);
     // night lights: the bridge lamps, the floodlit sails, the towers' windows (the power fails as the city burns)
     const night = 1 - day, power = 1 - MathX.smooth(sh, 24, 27);
@@ -372,6 +373,7 @@ OX_SETS.sydney = (app) => {
     p.warmth = 0.03 + 0.2 * smoke; p.saturation = 1.12 - 0.12 * smoke; p.exposure = 1.0 + 0.25 * (1 - day); p.bloom = 0.35 + 0.35 * (1 - day); p.bloomThreshold = 0.88 - 0.2 * (1 - day);
     p.vignette = 0.38 + 0.08 * (1 - day);
     if (sh > 72) { p.saturation -= 0.25; p.warmth -= 0.05; }   // (the ash: grey days)
+    if (shot.mode === 'wharfAerial') { p.contrast = Math.max(p.contrast || 1, 1.2); p.exposure *= 0.88; p.saturation += 0.15; }   // (up in the smoke: cut through the haze)
     if (shot.mode === 'openFlash') { const u = t - shot.t0; p.flash = Math.max(p.flash, 0.3 * Math.exp(-u / 0.35)); p.flashColor.setRGB(1, 0.7, 0.35); }
   };
   return set;

@@ -20,8 +20,8 @@ const DIR = __dirname, NAR = path.join(DIR, 'narration');
 const OPEN = 0.25;         // the cold open's "This is one hundred percent oxygen." first word
 // the film time each narrated hour starts (the hours between are spread evenly between their neighbours)
 const ANCHOR = { 0: 2.75, 1: 29.5, 2: 42.5, 3: 52.0, 4: 63.0, 5: 80.0, 6: 88.0, 7: 108.5, 8: 126.5, 9: 141.0, 10: 152.0, 11: 168.0, 12: 176.0,
-  13: 191.0, 14: 199.0, 16: 229.0, 20: 259.0, 24: 291.0, 29: 318.0, 30: 338.0, 39: 362.5, 40: 384.5, 42: 390.0, 43: 403.0, 48: 418.0, 49: 430.5, 55: 446.0, 56: 456.0, 66: 478.5,
-  67: 489.5, 74: 505.0, 75: 515.5, 79: 524.0 };
+  13: 191.0, 14: 199.0, 16: 229.0, 20: 253.8, 24: 279.9, 29: 297.0, 30: 316.0, 39: 324.6, 40: 346.6, 42: 352.1, 43: 365.1, 48: 373.1, 49: 385.6, 55: 390.1, 56: 400.1, 66: 418.7,
+  67: 429.7, 74: 436.2, 75: 446.7, 79: 452.7 };
 const TICK = [];
 { const ks = Object.keys(ANCHOR).map(Number).sort((a, b) => a - b);
   for (let i = 0; i < ks.length - 1; i++) { const a = ks[i], b = ks[i + 1]; for (let k = a; k < b; k++) TICK[k] = ANCHOR[a] + (ANCHOR[b] - ANCHOR[a]) * (k - a) / (b - a); }
@@ -44,17 +44,17 @@ const AT = {
   bridge: 177.5, opera: 182.0,
   sea: 193.0,
   h14: H(14), carbon: 204.0, insects: 211.0, slow: 219.0,
-  h16: H(16), glow: 232.0, lightning: 237.0, names: 245.0,
-  h20: H(20), red: 263.5, lighters: 269.0, bondi: 274.0,
-  h24: H(24), pvc: 296.0, city: 301.0,
-  h29: H(29), half: 322.5, hospital: 326.5, lungs: 332.0,
-  h39: H(39), apollo: 367.5, nasa: 377.5,
-  h42: H(42), good: 395.0, everest: 397.5,
-  h48: H(48), cough: 422.5,
-  h55: H(55), continents: 449.0,
-  h66: H(66), ships: 483.5,
-  h74: H(74), ash: 510.0,
-  h79: H(79), pure: 529.5, torch: 536.5, normal: 545.0, lighter: 553.5, question: 557.5,
+  h16: H(16), glow: 232.0, lightning: 237.0, names: 243.8,
+  h20: H(20), red: 258.3, lighters: 263.8, bondi: 268.8,
+  h24: H(24), pvc: 284.9, city: 290.4,
+  h29: H(29), half: 301.5, hospital: 305.5, lungs: 311.0,
+  h39: H(39), apollo: 329.6, nasa: 339.6,
+  h42: H(42), good: 357.1, everest: 359.6,
+  h48: H(48), cough: 377.6,
+  h55: H(55), continents: 393.1, normal: 405.4,
+  h66: H(66), ships: 423.7,
+  h74: H(74), ash: 441.2,
+  h79: H(79), pure: 458.2, torch: 465.2, lighter: 473.4, question: 477.4,
 };
 const SKIP = { alarm: 1 };
 const TAIL = 6.4;          // after "Would you jump?": your face, the click, black, the honest note

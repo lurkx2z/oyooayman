@@ -123,9 +123,9 @@ OX_SETS.world = (app) => {
   }
   // ---- the submarine
   {
-    const S = mk('sub', { sky: '#0a3352', fog: 0.009, fogColor: '#0e4466', fov: 44, near: 0.1, far: 900, hemi: ['#4a8ab8', '#04121c', 0.6], sun: [20, 200, 10], sunColor: '#a8d8f0', sunI: 0.9, env: ['#2a6a98', '#0c3a58', '#04121c'] });
+    const S = mk('sub', { sky: '#1d6690', fog: 0.0075, fogColor: '#1d6690', fov: 44, near: 0.1, far: 900, hemi: ['#4a8ab8', '#04121c', 0.6], sun: [20, 200, 10], sunColor: '#a8d8f0', sunI: 0.9, env: ['#2a6a98', '#0c3a58', '#04121c'] });
     const sc = S.scene;
-    const hullM = oxStd('#3a4048', 0.5, 0.35); hullM.side = THREE.DoubleSide;   // (the loft's faces wind inward: draw both sides)
+    const hullM = oxStd('#1a1d22', 0.45, 0.4); hullM.side = THREE.DoubleSide;   // (the loft's faces wind inward: draw both sides)
     const rings = []; for (let i = 0; i <= 24; i++) { const x = -55 + i * (110 / 24), u = (x + 55) / 110, r = 5 * Math.pow(Math.sin(Math.PI * Math.min(1, u * 1.08)), 0.35) * (u > 0.85 ? Math.pow(Math.max(0, (1 - u) / 0.15), 0.7) * 0.9 + 0.1 : 1); rings.push([x, 0, 0, Math.max(0.3, r), Math.max(0.3, r)]); }
     const hull = new THREE.Mesh(oxLoft(rings, 24, 0.5), hullM); sc.add(hull);
     const sail = new THREE.Mesh(oxRoundBox(10, 7, 2.2, 1.0), hullM); sail.position.set(-14, 4, 0); sc.add(sail);
@@ -180,7 +180,7 @@ OX_SETS.world = (app) => {
     } else if (C === cards.sub) {
       C.hull.parent.children.forEach(() => 0);
       C.motes.begin(); for (let i = 0; i < 700; i++) { const x = (oxR(i, 1) - 0.5) * 120 - u * 1.5, y = (oxR(i, 2) - 0.5) * 60, z = 20 + (oxR(i, 3) - 0.5) * 60; C.motes.add(x, y + Math.sin(t * 0.3 + i) * 0.3, z, 0.08, 0.35, 0.6, 0.8, 0.9); } C.motes.end();
-      p = oxV([-22, 5, 34], [-10, 4, 31], u / 5); at = [-4, 1, 0]; fov = 46;
+      p = oxV([-44, -5, 66], [-30, -4, 62], u / 5); at = [-4, 2, 0]; fov = 42;
     }
     const dr = oxDrift(t, C === cards.torch ? 0.003 : 0.05, 0.35, shot.id.length);
     oxCam(set.camera, [p[0] + dr[0], p[1] + dr[1], p[2] + dr[2]], at, fov);

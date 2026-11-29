@@ -6,7 +6,7 @@ frame (one hundred percent: a stranger's lighter turns into a fireball and the f
 hundred percent oxygen", then hour zero; no title card. "You" with a face; a ladder of famous things; a new picture every
 2–5 s (138 shots); minimal bold text. Page `more-oxygen.html`, code `films/more-oxygen/`, prefix `ox` / `OX`.
 
-**The rule (the one made-up thing).** From Saturday 9:30 AM the air's oxygen goes up one percentage point every hour
+**The rule (the one made-up thing).** From Saturday 9:00 AM the air's oxygen goes up one percentage point every hour
 (21 % → 100 % at hour 79, Tuesday about 5 PM) and never stops. Nitrogen makes room. Everything else follows real
 chemistry, and every number is tagged on screen; where science is unsettled the tag says so.
 

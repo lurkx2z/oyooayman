@@ -442,7 +442,7 @@ OX_SETS.yard = (app) => {
     kook.visible = t < OX_YT.leaves;
     // police lights
     if (cars.policeBar) { const k = Math.floor(t * 4) % 2; cars.policeBar[0].emissiveIntensity = k ? 3 : 0.2; cars.policeBar[1].emissiveIntensity = k ? 0.2 : 3; }
-    cars.police.group.visible = t > 126; cars.truck.visible = t > 111;
+    cars.police.group.visible = t > 126; cars.truck.visible = t > 111; cars.truck.userData.bar.emissiveIntensity = Math.sin(t * 13) > 0 ? 4 : 0.4;
     // ---- fire
     oxYardFire(t, h, heat, { F, FB, soft, adds, lights, bbq, props, trees, houses, cam, smoke, mode, X, hero });
     // the camera
@@ -487,6 +487,13 @@ function oxFireTruck(scene) {
   for (let k = 0; k < 10; k++) b(0.06, 0.08, 1.9, oxStd('#c0c4c8', 0.3, 0.9), -3.2 + k * 0.48, 3.55, 0);
   const lb = b(0.3, 0.14, 2.0, new THREE.MeshStandardMaterial({ color: '#e21b1b', emissive: '#ff3020', emissiveIntensity: 2.5 }), 2.9, 3.62, 0);
   const wg = new THREE.CylinderGeometry(0.5, 0.5, 0.35, 16); for (const x of [-2.3, 2.4]) for (const z of [-1.1, 1.1]) { const w = new THREE.Mesh(wg, dark); w.rotation.x = Math.PI / 2; w.position.set(x, 0.5, z); G.add(w); }
+  // (the details that make it read as a fire engine, not a red box: grille, lamps, bumper, cab windows, the lettering, the lockers)
+  b(0.06, 0.7, 1.2, dark, 3.74, 1.45, 0); b(0.3, 0.35, 2.5, dark, 3.75, 0.62, 0);
+  const lamp = new THREE.MeshStandardMaterial({ color: '#fffbe8', emissive: '#fff4d0', emissiveIntensity: 1.6 });
+  for (const z of [-0.85, 0.85]) { b(0.05, 0.22, 0.34, lamp, 3.75, 1.35, z); b(0.62, 0.75, 0.04, glass, 2.75, 2.95, z * 1.425); b(0.08, 0.3, 0.06, dark, 3.6, 2.9, z * 1.5); }
+  for (const s of [-1, 1]) for (let k = 0; k < 4; k++) b(0.05, 1.5, 0.03, oxStd('#c0c4c8', 0.3, 0.9), -3.2 + k * 1.1, 2.5, s * 1.215);
+  const sign = oxTex(oxCanvas(512, 96, (g, w, h) => { g.fillStyle = '#c8201a'; g.fillRect(0, 0, w, h); g.fillStyle = '#ffffff'; g.font = 'bold 64px Arial, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('FIRE & RESCUE', w / 2, h / 2 + 4); }));
+  for (const s of [-1, 1]) { const pl = new THREE.Mesh(new THREE.PlaneGeometry(3.6, 0.68), new THREE.MeshStandardMaterial({ map: sign, roughness: 0.5 })); pl.position.set(-1.0, 2.75, s * 1.222); pl.rotation.y = s > 0 ? 0 : Math.PI; G.add(pl); }
   G.userData.bar = lb.material;
   return G;
 }

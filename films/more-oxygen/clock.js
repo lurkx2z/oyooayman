@@ -5,11 +5,11 @@
      the clock    hour k starts at film time OXN.tick[k] (build-timing.cjs: narrated hours get room, the others pass in
                   a few seconds); between two ticks the story clock runs evenly. Story hours h (a real number):
                   oxH(t). The cold open pins its own story time (shot.h: just after the end).
-     your days    hour 0 = Saturday 9:30 AM in Sydney (summer, AEDT): sunrise ~5:40, sunset ~8:05 PM.
+     your days    hour 0 = Saturday 9:00 AM in Sydney (summer, AEDT): sunrise ~5:40, sunset ~8:05 PM.
    Everything is a pure function of film time t (or story hours h).
    ===================================================================== */
 
-const OX = { end: OXN.duration, tick: OXN.tick, clock0: 9.5, last: OXN.tick.length - 1 };
+const OX = { end: OXN.duration, tick: OXN.tick, clock0: 9.0, last: OXN.tick.length - 1 };
 // story hours at film time t (before hour 0: a little below 0; after hour 79: an hour a minute)
 function oxH(t) {
   const T = OX.tick;
@@ -30,7 +30,7 @@ const oxWE = (id, k) => { const c = oxClip(id); return c.words[Math.min(k, c.wor
 const oxE_ = (id) => oxClip(id).speechEnd;
 function oxWord(id, text, i = 0) { const c = oxClip(id), m = c.words.filter((w) => w.text.toLowerCase().replace(/[^a-z0-9']/g, '') === text.toLowerCase()); if (!m[i]) throw new Error(`no word "${text}" in ${id}`); return m[i]; }
 
-// ---- your clock: Saturday 9:30 AM at hour 0
+// ---- your clock: Saturday 9:00 AM at hour 0 (so hour eleven is sunset, 8:00 PM)
 const OX_DAYS = ['SAT', 'SUN', 'MON', 'TUE', 'WED'];
 function oxClockParts(h) {
   const x = OX.clock0 + Math.max(0, h), d = Math.floor(x / 24), hr = x - d * 24, H = Math.floor(hr), M = Math.floor((hr - H) * 60);
@@ -60,8 +60,10 @@ function oxStatus(o2) {
   if (o2 <= 24) return ['ENRICHED', 'warm'];
   if (o2 <= 29) return ['DANGEROUS', 'hot'];
   if (o2 <= 34) return ['EXTREME', 'hot'];
-  if (o2 <= 49) return ['EVERYTHING BURNS', 'max'];
-  if (o2 <= 99) return ['TOXIC', 'max'];
+  if (o2 <= 49) return ['MOST THINGS BURN', 'max'];
+  if (o2 <= 68) return ['TOXIC', 'max'];
+  if (o2 <= 89) return ['HURTS TO BREATHE', 'max'];
+  if (o2 <= 99) return ['NEARLY PURE', 'max'];
   return ['PURE OXYGEN', 'max'];
 }
 

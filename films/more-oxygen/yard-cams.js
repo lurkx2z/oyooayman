@@ -293,7 +293,7 @@ function oxFace(head, yaw, d, side = 0, up = 0, shift = 0, fov = 32) {
   return { p, at: [head[0] + r[0] * shift, head[1] - 0.03, head[2] + r[2] * shift], fov, shadowR: 6 };
 }
 const OX_YARD_CAM = {
-  // hour zero: 9:30 on a Saturday morning
+  // hour zero: 9:00 on a Saturday morning
   aerialSyd: (u) => ({ p: oxPush([-170, 120, -175], [-128, 92, -132], u, 4.5), at: oxPush([10, 0, 0], [6, 0, -4], u, 4.5), fov: 50, shadowR: 140 }),
   yardWide: (u, t, X) => ({ p: oxPush([-5.8, 2.7, 0.4], [-5.4, 2.6, -0.2], u, 2.2), at: [3.0, 1.0, -13.5], fov: 54, shadowR: 24 }),
   youArrive: (u, t, X) => ({ p: oxPush([7.4, 1.55, -11.2], [7.1, 1.5, -10.6], u, 2.8), at: [X.you[0] - 0.4, 1.15 + X.you[1] * 0.8, X.you[2] - 0.5], fov: 40, shadowR: 14 }),
@@ -337,10 +337,10 @@ const OX_YARD_CAM = {
   guestsRun: (u) => ({ p: oxPush([-10.9, 1.55, 12.0], [-10.9, 1.55, 12.6], u, 2.4), at: [-11.0, 1.2, -5.0], fov: 44, shadowR: 14 }),
   // hour seven: the brigade
   smokeSky: (u) => ({ p: oxPush([7.0, 1.6, 31.6], [6.4, 1.6, 31.4], u, 4), at: oxPush([2, 16, -40], [2, 34, -60], u, 4), fov: 54, shadowR: 40 }),
-  truck: (u) => ({ p: oxPush([-15.5, 1.4, 34.6], [-15.0, 1.4, 34.4], u, 3), at: [-6, 1.7, 27.4], fov: 44, shadowR: 14 }),
+  truck: (u) => ({ p: oxPush([-14.8, 2.3, 36.4], [-14.2, 2.25, 36.0], u, 3), at: [-6.4, 1.9, 30.4], fov: 46, shadowR: 14 }),
   suits: (u) => ({ p: oxPush([1.2, 1.7, -9.4], [1.5, 1.7, -9.9], u, 3.1), at: [5.0, 1.6, -19.5], fov: 44, shadowR: 14 }),
   suitSmoke: (u) => ({ p: oxPush([2.2, 1.7, -12.6], [2.4, 1.68, -13.0], u, 3.9), at: [4.4, 1.5, -15.4], fov: 34, shadowR: 6 }),
-  hoseBack: (u) => ({ p: [2.0, 1.5, -2.2], at: [2.6, 1.3, -12.5], fov: 44, shadowR: 12 }),
+  hoseBack: (u) => ({ p: [2.3, 1.6, -4.8], at: [2.6, 1.3, -12.5], fov: 46, shadowR: 12 }),
   // hour eight: the street is told to leave
   street: (u) => ({ p: [-36, 1.5, 26.4], at: oxPush([-28, 1.2, 30.0], [-24, 1.2, 30.6], u, 2.2), fov: 40, shadowR: 16 }),
   police: (u) => ({ p: oxPush([-16.5, 1.6, 35.2], [-17.5, 1.6, 35.0], u, 5.2), at: [-26, 1.3, 29.5], fov: 46, shadowR: 20 }),
@@ -349,7 +349,7 @@ const OX_YARD_CAM = {
   drive1: (u, t, X) => ({ p: [11.5, 1.35, 22.6], at: [X.car[0] - 2, 1.0, X.car[2]], fov: 42, shadowR: 16 }),
   // hour nine: even green grass burns
   lawnFire: (u) => ({ p: oxPush([-21, 1.25, 24.6], [-20, 1.25, 24.4], u, 3.9), at: [-11, 0.5, 16.5], fov: 46, shadowR: 16 }),
-  green: (u) => ({ p: oxPush([-3.4, 0.5, 20.3], [-3.6, 0.45, 20.0], u, 4), at: [-6.0, 0.15, 17.4], fov: 40, shadowR: 6 }),
+  green: (u) => ({ p: oxPush([-1.6, 1.6, 22.5], [-1.9, 1.55, 22.1], u, 5), at: [-6.0, 0.2, 16.5], fov: 44, shadowR: 8 }),
   drive2: (u, t, X) => ({ p: [X.car[0] + 9.5, 2.3, 29.4], at: [X.car[0] - 14, 1.0, 28.4], fov: 50, shadowR: 24 }),
 };
 

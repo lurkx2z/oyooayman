@@ -16,40 +16,40 @@ const OX_TAGS = (() => {
   return [
     [W('sydney'), E('sydney'), 'SYDNEY IS REAL · YOUR FRIEND’S HOUSE IS MADE UP'],
     [W('fifth'), E('nitrogen', 0.3), 'REAL: DRY AIR IS ABOUT 78 % NITROGEN, 21 % OXYGEN, 1 % ARGON'],
-    [W('rule'), E('never', 0.8), 'THE ONE MADE-UP RULE: +1 % OXYGEN AN HOUR, FOREVER\nNITROGEN MAKES ROOM · THE AIR PRESSURE STAYS THE SAME'],
+    [W('rule'), E('never', 0.8), 'THE ONE MADE-UP RULE: +1 % OXYGEN AN HOUR, UNTIL THE AIR IS ALL OXYGEN\nNITROGEN MAKES ROOM · THE AIR PRESSURE STAYS THE SAME'],
     [W('feel'), E('feel'), 'REAL: HEALTHY BLOOD IS ABOUT 97–99 % LOADED WITH OXYGEN IN NORMAL AIR'],
     [W('candle'), E('candle', 1.0), 'REAL: IN RICHER AIR A FLAME BURNS HOTTER, BRIGHTER AND FASTER'],
-    [W('spark'), E('spark', 1.2), 'WATSON, LOVELOCK & MARGULIS, 1978: ABOUT +70 % PER EXTRA PERCENT\nLATER TESTS SAY THE REAL EFFECT IS SMALLER · STILL DEBATED'],
+    [W('spark'), E('spark', 1.2), 'WATSON, LOVELOCK & MARGULIS, 1978: ABOUT +70 % PER EXTRA PERCENT\nLATER TESTS WITH REAL PLANTS: DAMPNESS MATTERS MORE · STILL DEBATED'],
     [W('lunch'), E('brows', 0.6), 'A GAS BARBECUE CAN GO “WHOOMP” IN NORMAL AIR TOO, IF THE GAS BUILDS UP\nIN 25 % OXYGEN IT IS BIGGER AND FASTER'],
     [W('wool'), E('wool', 1.6), 'REAL: WOOL’S OXYGEN INDEX IS ABOUT 25 %\nBELOW THAT IT PUTS ITSELF OUT (ASTM D2863)'],
     [W('gum'), E('gum'), 'REAL: EUCALYPTUS LEAVES ARE FULL OF FLAMMABLE OIL'],
     [W('bush'), E('bush'), 'REAL: SYDNEY’S NORTHERN SUBURBS BACK ONTO BUSHLAND NATIONAL PARKS'],
     [W('suits'), E('back', 1.0), 'REAL: FIREFIGHTERS’ SUITS ARE ARAMID (NOMEX, KEVLAR): OXYGEN INDEX ABOUT 28–30 %'],
     [W('water'), E('water', 1.2), 'REAL: WATER IS ALREADY BURNT · IT IS WHAT HYDROGEN TURNS INTO WHEN IT BURNS'],
-    [W('green'), E('green', 1.2), 'EXPERIMENTS SUGGEST: IN AIR THIS RICH, A FIRE DRIES DAMP PLANTS FAST ENOUGH TO BURN THEM'],
+    [W('green'), E('green', 1.2), 'STILL DEBATED: LAB TESTS SHOW DAMP PLANT MATTER BURNS MORE EASILY IN RICHER AIR\nNO ONE HAS TESTED A WHOLE GREEN LAWN'],
     [W('black'), E('black', 0.2), 'REAL: BLACK SUMMER, 2019–20: ABOUT 24 MILLION HECTARES BURNED\nTHE UNITED KINGDOM: ABOUT 24 MILLION HECTARES'],
     [W('h11'), E('h11', 1.0), 'SYDNEY IN DECEMBER: SUNSET IS ABOUT 8:05 PM'],
-    [W('bridge'), E('bridge', 2.0), 'SYDNEY HARBOUR BRIDGE, 1932: 134 M HIGH, ALL STEEL'],
+    [W('bridge'), E('bridge', 2.0), 'SYDNEY HARBOUR BRIDGE, 1932: 134 M HIGH, A STEEL ARCH ON GRANITE PYLONS'],
     [W('opera'), E('opera', 0.8), 'REAL: THE OPERA HOUSE ROOF HAS 1,056,006 CERAMIC TILES'],
     [W('sea'), E('sea', 2.5), 'HARBOUR FERRIES DON’T USUALLY GO TO SEA · THIS ONE HAS NOWHERE ELSE TO GO'],
-    [W('carbon'), E('carbon'), 'REAL: ABOUT 300 MILLION YEARS AGO (THE CARBONIFEROUS), OXYGEN PEAKED NEAR 30–35 %\nESTIMATES VARY BETWEEN STUDIES'],
-    [W('insects'), E('insects'), 'REAL FOSSILS: MEGANEURA (WINGS ABOUT 70 CM) · ARTHROPLEURA (UP TO ABOUT 2.6 M)'],
+    [W('carbon'), E('carbon'), 'REAL: ABOUT 300 MILLION YEARS AGO (THE CARBONIFEROUS), OXYGEN PEAKED SOMEWHERE AROUND 25–35 %\nESTIMATES VARY BETWEEN STUDIES'],
+    [W('insects'), E('insects'), 'REAL FOSSILS: MEGANEURA (WINGS ABOUT 70 CM) · ARTHROPLEURA (UP TO ABOUT 2.6 M)\nMANY SCIENTISTS LINK THEIR SIZE TO THE EXTRA OXYGEN · STILL DEBATED'],
     [W('slow'), E('slow'), 'GIANT INSECTS TOOK MILLIONS OF YEARS OF EVOLUTION'],
-    [W('lightning'), E('lightning'), 'REAL: ABOUT 45 FLASHES A SECOND WORLDWIDE · ROUGHLY ONE IN FOUR HITS THE GROUND'],
+    [W('lightning'), E('lightning'), 'REAL: ABOUT 45 FLASHES A SECOND WORLDWIDE · ROUGHLY ONE IN FOUR HITS THE GROUND\nNO ONE HAS SEEN WILD FIRES IN AIR ABOVE ABOUT 35 % · FROM HERE ON, OUR BEST GUESS'],
     [W('red'), E('red', 1.0), 'REAL: THICK SMOKE SCATTERS BLUE LIGHT AWAY · SYDNEY SAW RED SUNS IN 2019'],
-    [W('bondi'), E('bondi', 1.0), 'REAL: IN JANUARY 2020, THOUSANDS SHELTERED ON BEACHES FROM BUSHFIRES (MALLACOOTA)'],
+    [W('bondi'), E('bondi', 1.0), 'REAL: ON NEW YEAR’S EVE 2019, ABOUT 4,000 PEOPLE SHELTERED FROM A BUSHFIRE ON THE BEACH AT MALLACOOTA'],
     [W('pvc'), E('pvc', 1.0), 'REAL: RIGID PVC’S OXYGEN INDEX IS ABOUT 45 %\nBELOW THAT IT PUTS ITSELF OUT'],
     [W('hospital'), E('hospital'), 'REAL: HOSPITALS GIVE UP TO 100 % OXYGEN, WATCHED, FOR AS SHORT A TIME AS THEY CAN'],
-    [W('lungs'), E('lungs', 1.2), 'REAL: MORE THAN ABOUT 50 % OXYGEN FOR A DAY OR MORE CAN DAMAGE THE LUNGS\n(PULMONARY OXYGEN TOXICITY)'],
+    [W('lungs'), E('lungs', 1.2), 'REAL: BREATHING MORE THAN ABOUT 50 % OXYGEN FOR A DAY OR MORE CAN START TO DAMAGE THE LUNGS\n(PULMONARY OXYGEN TOXICITY)'],
     [W('apollo'), E('apollo'), 'APOLLO 1, 27 JANUARY 1967: GUS GRISSOM, ED WHITE, ROGER CHAFFEE\nTHE CABIN WAS PURE OXYGEN, A LITTLE ABOVE SEA-LEVEL PRESSURE'],
-    [W('nasa'), E('nasa'), 'REAL: AFTER APOLLO 1, THE CABIN ON THE LAUNCH PAD WAS 60 % OXYGEN, 40 % NITROGEN'],
-    [W('everest'), E('everest', 1.6), 'REAL: THE AIR ON TOP OF EVEREST IS ABOUT ⅓ OF SEA-LEVEL PRESSURE\nAT 63 % OXYGEN IT HOLDS AS MUCH OXYGEN AS A BEACH AT 21 %'],
+    [W('nasa'), E('nasa'), 'REAL: AFTER APOLLO 1, THE CABIN AIR ON THE LAUNCH PAD WAS 60 % OXYGEN, 40 % NITROGEN\n(THE CREW STILL BREATHED PURE OXYGEN IN THEIR SUITS)'],
+    [W('everest'), E('everest', 1.6), 'REAL: THE AIR ON TOP OF EVEREST IS ABOUT ⅓ OF SEA-LEVEL PRESSURE · AT 63 % IT HOLDS AS MUCH OXYGEN AS A BEACH\nIN YOUR LUNGS IT WOULD STILL FEEL LIKE A HILL ABOUT 1,000 M UP'],
     [W('cough'), E('cough', 1.0), 'REAL: THE FIRST SIGN OF OXYGEN TOXICITY IS A BURNING PAIN WHEN YOU BREATHE IN'],
-    [W('continents'), E('continents', 1.5), 'ANTARCTICA IS ICE AND ROCK: ALMOST NOTHING THERE CAN BURN'],
+    [W('continents'), E('continents', 1.5), 'ANTARCTICA IS ICE AND ROCK: ALMOST NOTHING THERE CAN BURN\nFIRES IN AIR THIS RICH HAVE ONLY BEEN TESTED IN LABS · THIS IS OUR BEST GUESS'],
     [W('ships'), E('ships', 1.5), 'PAINT, ROPE, FUEL AND PLASTIC ALL CATCH FIRE MORE EASILY IN AIR THIS RICH'],
     [W('ash'), E('ash', 1.5), 'THE ASH IS FROM THE FIRES ON LAND, BLOWN OUT TO SEA'],
-    [W('pure'), E('pure'), 'REAL: APOLLO 1’S CABIN WAS PURE OXYGEN AT A LITTLE ABOVE SEA-LEVEL PRESSURE · SO IS THIS AIR'],
-    [W('torch'), E('torch'), 'REAL: PROPANE BURNS AT ABOUT 2,000 °C IN AIR AND ABOUT 2,800 °C IN PURE OXYGEN\nOXY-FUEL TORCHES CUT STEEL'],
+    [W('pure'), E('pure'), 'REAL: APOLLO 1: PURE OXYGEN AT 16.7 PSI · THIS AIR: PURE OXYGEN AT SEA-LEVEL PRESSURE (14.7 PSI)'],
+    [W('torch'), E('torch'), 'REAL: PROPANE BURNS AT ABOUT 2,000 °C IN AIR AND ABOUT 2,800 °C IN PURE OXYGEN\nOXY-FUEL TORCHES CUT STEEL BY BURNING IT IN A JET OF PURE OXYGEN'],
     [W('normal'), E('normal', 0.3), 'REAL: SUBMARINES AND THE SPACE STATION MAKE THEIR OWN AIR AND KEEP IT NORMAL'],
   ];
 })();
@@ -170,7 +170,7 @@ const OX_DIA = (() => {
       for (let i = 0; i <= N * k; i++) { const my = 420 * (1 - i / N); let v = P[P.length - 1][1]; for (let j = 0; j < P.length - 1; j++) if (my <= P[j][0] && my >= P[j + 1][0]) { const q = (P[j][0] - my) / (P[j][0] - P[j + 1][0]); v = P[j][1] + (P[j + 1][1] - P[j][1]) * MathX.smooth(q, 0, 1); } d += (i ? 'L' : 'M') + f1(X(my)) + ' ' + f1(Y(v)); }
       s += `<path d="${d}" stroke="${O2C}" stroke-width="6" fill="none" stroke-linejoin="round"/>`;
       s += tx(x0, y0 + 46, 22, 'w', '400 MILLION YEARS AGO') + tx(x1, y0 + 46, 22, 'w', 'TODAY', 'end');
-      s += op(K(u, 2.0, 2.6), `<circle cx="${f1(X(300))}" cy="${f1(Y(35))}" r="12" fill="${AMB}"/>${tx(X(300), Y(35) - 26, 28, 'b', '300 MILLION YEARS AGO: ~35 %', 'middle', `style="fill:${AMB}"`)}`);
+      s += op(K(u, 2.0, 2.6), `<circle cx="${f1(X(300))}" cy="${f1(Y(35))}" r="12" fill="${AMB}"/>${tx(X(300), Y(35) - 26, 28, 'b', '300 MILLION YEARS AGO: ~35 % (ONE ESTIMATE)', 'middle', `style="fill:${AMB}"`)}`);
       const now = Math.floor(oxO2(oxH(t)));
       s += op(K(u, 3.4, 4.0), `<circle cx="${x1}" cy="${f1(Y(now))}" r="14" fill="${RED}"/>${tx(x1 - 22, Y(now) + 50, 30, 'b', `TONIGHT: ${now} %`, 'end', `style="fill:${RED}"`)}`);
       return s;
@@ -216,7 +216,7 @@ const OX_DIA = (() => {
       const x0 = 1230, x1 = 1820, hrs = Math.max(0, oxH(t) - 29), X = (hh) => x0 + (x1 - x0) * MathX.clamp(hh / 36, 0, 1);
       s += `<rect x="${x0}" y="420" width="${x1 - x0}" height="40" rx="20" fill="rgba(255,255,255,0.14)"/>` + bar(x0, 420, (x1 - x0) * MathX.clamp(hrs / 36, 0, 1), 40, AMB, 1, 20);
       s += tx(x0, 510, 24, 'w', '0 H') + tx(X(24), 510, 24, 'w', '24 H', 'middle') + tx(x1, 510, 24, 'w', '36 H', 'end');
-      s += op(K(u, 1.6, 2.2), `<rect x="${X(24) - 4}" y="404" width="8" height="72" rx="4" fill="${RED}"/>${tx(X(24), 590, 34, 'b', hl('LUNG DAMAGE STARTS', RED), 'middle')}`);
+      s += op(K(u, 1.6, 2.2), `<rect x="${X(24) - 4}" y="404" width="8" height="72" rx="4" fill="${RED}"/>${tx(X(24), 590, 34, 'b', hl('DAMAGE CAN START', RED), 'middle')}`);
       s += op(K(u, 0.4, 0.9), tx(x0, 390, 26, 's', 'YOU: ' + hrs.toFixed(0) + ' H'));
       return s;
     },

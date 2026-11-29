@@ -308,7 +308,7 @@ const OX_SYD_CAM = (() => {
     bridgeWide: (u, t, set, F) => ({ p: push([420, 22, 160], [400, 22, 150], u, 2.2), at: [0, 60, 0], fov: 50, shadowR: 400 }),
     operaWide: (u) => ({ p: push([980, 30, -120], [940, 28, -110], u, 3.6), at: [555, 34, 400], fov: 40, shadowR: 300 }),
     operaTiles: (u) => ({ p: push([590, 66, 300], [585, 64, 306], u, 3.2), at: [545, 52, 352], fov: 34, shadowR: 90 }),
-    operaDeck: (u, t, set, F) => ({ local: true, p: [17.2, OX_DECK + 1.9, -1.0], at: [555, 32, 400], fov: 46, shadowR: 30 }),
+    operaDeck: (u, t, set, F) => ({ local: true, p: [20.6, OX_DECK + 1.9, 2.4], at: [555, 32, 400], fov: 46, shadowR: 30 }),
     heads: (u, t, set, F) => ({ p: push([F.x + 260, 70, F.z - 340], [F.x + 240, 66, F.z - 330], u, 3), at: [F.x, 2, F.z], fov: 44, shadowR: 300 }),
     seaBehind: () => local([-23.6, OX_DECK + 2.0, 1.6], [-120, 10, -10], 50, { shadowR: 20 }),
     // at sea, night: hours fourteen to twenty
@@ -319,7 +319,7 @@ const OX_SYD_CAM = (() => {
     // dawn, Sunday: the red sun, the lighters, Bondi
     dawnDeck: () => local([23.0, OX_DECK + 1.7, -0.6], [19.4, OX_DECK + 1.5, 3.0], 40, { shadowR: 10 }),
     redSun: (u, t, set, F) => { const sd = set.X.sd || oxSunDir(oxSceneH(t, { t0: t - u })); return { p: ferryW(F, 18.6, OX_DECK + 1.7, 2.6), at: [F.x + sd[0] * 5000, F.y + Math.max(sd[1], 0.01) * 5000 + 10, F.z + sd[2] * 5000], fov: 30, shadowR: 30 }; },
-    lighters: (u) => local([17.4, OX_DECK + 1.5, -1.2], [15.6 + 1.2 * u, OX_DECK + 0.9, -3.6], 44, { shadowR: 10 }),
+    lighters: (u) => local([17.6, OX_DECK + 2.05, -0.7], [15.6 + 1.2 * u, OX_DECK + 0.9, -3.6], 44, { shadowR: 10 }),
     bondiAerial: (u) => ({ p: push([OX_BONDI[0] + 900, 320, OX_BONDI[1] + 500], [OX_BONDI[0] + 780, 280, OX_BONDI[1] + 420], u, 4.4), at: [OX_BONDI[0] - 120, 0, OX_BONDI[1]], fov: 46, shadowR: 900 }),
     bondiSand: (u) => ({ p: push([OX_BONDI[0] + 60, 22, OX_BONDI[1] + 160], [OX_BONDI[0] + 40, 20, OX_BONDI[1] + 120], u, 4.4), at: [OX_BONDI[0] - 90, 0, OX_BONDI[1] - 40], fov: 46, shadowR: 140 }),
     bondiFerry: (u, t, set, F) => ({ local: true, p: [17.2, OX_DECK + 1.8, 1.2], at: [OX_BONDI[0] - 100, 20, OX_BONDI[1]], fov: 40, shadowR: 20 }),
@@ -334,12 +334,12 @@ const OX_SYD_CAM = (() => {
     // Sunday afternoon: half oxygen
     afternoon: () => local([22.5, OX_DECK + 1.6, 1.0], [18.0, OX_DECK + 0.9, -2.2], 44, { shadowR: 10 }),
     deckHalf: () => local([23.2, OX_DECK + 2.8, 2.4], [17.0, OX_DECK + 0.6, -1.0], 52, { shadowR: 14 }),
-    youSit: (u, t, set) => youFace(set, 1.1, -0.1, 0.36, 36),
-    youFace: (u, t, set) => youFace(set, 0.95, 0.1, 0.36, 33),
+    youSit: (u, t, set) => youFace(set, 1.15, -0.1, 0.2, 38),
+    youFace: (u, t, set) => youFace(set, 1.0, 0.1, 0.2, 35),
     sunsetRed: (u, t, set, F) => ({ p: ferryW(F, 26, 6, -16), at: [F.x - 5000, 60, F.z + 200], fov: 40, shadowR: 200 }),
     droneNight: (u, t, set, F) => { const a = 0.4 + u * 0.06; return { p: [F.x + Math.cos(a) * 120, 48, F.z + Math.sin(a) * 120], at: [F.x, 4, F.z], fov: 46, shadowR: 120 }; },
     coastNight2: (u, t, set, F) => ({ p: ferryW(F, -10, 14, -12), at: [F.x - 6000, 60, F.z - 2000], fov: 30, shadowR: 100 }),
-    deckSleep: () => local([19.4, OX_DECK + 1.05, -3.2], [18.0, OX_DECK + 0.65, -2.5], 44, { shadowR: 6, near: 0.03 }),
+    deckSleep: () => local([20.2, OX_DECK + 1.45, -3.9], [18.0, OX_DECK + 0.85, -2.3], 50, { shadowR: 6, near: 0.03 }),
     stars: () => local([23.6, OX_DECK + 1.1, -1.2], [34, 30, -9], 56, { shadowR: 8 }),
     // Monday: Apollo's sixty percent; Everest; morning
     night39: () => local([23.8, OX_DECK + 1.7, -1.0], [19.4, OX_DECK + 1.4, -3.2], 40, { shadowR: 10 }),
@@ -362,7 +362,7 @@ const OX_SYD_CAM = (() => {
     night66: () => local([23.8, OX_DECK + 1.7, 0.4], [19.4, OX_DECK + 1.4, 3.0], 40, { shadowR: 10 }),
     shipFire: (u, t, set, F) => ({ p: ferryW(F, 20, OX_DECK + 1.7, 3.4), at: push([12800, 30, 900], [12780, 30, 900], u, 4.6), fov: 7, shadowR: 30 }),
     shipClose: (u) => ({ p: push([12450, 40, 1260], [12470, 38, 1230], u, 6), at: [12800, 18, 900], fov: 42, shadowR: 400 }),
-    watchShip: () => local([23.0, OX_DECK + 1.7, -0.6], [19.4, OX_DECK + 1.5, 3.0], 40, { shadowR: 10 }),
+    watchShip: () => ({ local: true, p: [16.4, OX_DECK + 1.9, 1.4], at: [12800, 30, 900], fov: 24, shadowR: 10 }),   // (past a passenger at the rail: the burning ship 4 km off)
     dawn70: (u, t, set, F) => ({ p: push(ferryW(F, 50, 18, 120), ferryW(F, 40, 18, 110), u, 5), at: [F.x + 3000, 30, F.z + 300], fov: 40, shadowR: 200 }),
     day74: () => local([23.6, OX_DECK + 2.0, -2.0], [17.2, OX_DECK + 0.8, 1.6], 50, { shadowR: 14 }),
     ashFall: () => local([18.4, OX_DECK + 1.4, -1.4], [21.0, OX_DECK + 1.9, -4.0], 46, { shadowR: 10 }),
@@ -372,7 +372,7 @@ const OX_SYD_CAM = (() => {
     pureDeck: () => local([24.2, OX_DECK + 2.6, 2.4], [17.4, OX_DECK + 0.8, -1.2], 52, { shadowR: 14 }),
     lighterHand: (u, t, set) => { const l = set.X.lt || [0, 0, 0]; return { local: true, p: oxPush([20.45, OX_DECK + 1.48, -2.3], [20.6, OX_DECK + 1.5, -2.15], u, 2.4), at: [l[0], l[1] + 0.1, l[2]], fov: 40, near: 0.02, drift: 0.004, shC: l, shadowR: 5 }; },
     lighterFaces: () => local([21.0, OX_DECK + 1.55, -1.35], [19.4, OX_DECK + 1.45, -3.2], 42, { shadowR: 10, near: 0.03 }),
-    question: (u, t, set) => { const h = set.X.head || [0, 0, 0]; return Object.assign(youFace(set, 1.0 + 0.3 * MathX.smooth(u, 0, 6), -0.3, 0.3, 34), {}); },
+    question: (u, t, set) => { const h = set.X.head || [0, 0, 0]; return Object.assign(youFace(set, 1.0 + 0.3 * MathX.smooth(u, 0, 6), 0.3, -0.3, 34), {}); },
     // (a few fallbacks)
     deckFallback: () => local([23.0, OX_DECK + 1.8, 0], [18.0, OX_DECK + 1.0, 0], 46),
   };
@@ -397,10 +397,11 @@ function oxSydLabels(set, t, shot) {
   const mode = shot.mode, u = t - shot.t0, a = MathX.smooth(u, 0.35, 0.8), L = [];
   const X = set.X;
   if (mode === 'boardRun' && X.head) L.push({ p: [X.head[0], X.head[1] + 0.32, X.head[2]], text: 'YOU', a, you: true });
+  if ((mode === 'boardRun' || mode === 'deckSleep' || mode === 'lighterFaces') && X.fh) L.push({ p: [X.fh[0], X.fh[1] + 0.32, X.fh[2]], text: 'YOUR FRIEND', a: a * (1 - MathX.smooth(u, 3.0, 3.5)), you: true });
   if (mode === 'bridgeWide') L.push({ p: [0, 140, 0], text: 'HARBOUR BRIDGE', sub: '134 M · STEEL', a, side: 'l' });
   if (mode === 'operaWide') L.push({ p: [555, 72, 400], text: 'SYDNEY OPERA HOUSE', sub: 'TILES AND CONCRETE', a, side: 'r' });
   if (mode === 'bondiAerial') L.push({ p: [OX_BONDI[0] - 100, 8, OX_BONDI[1]], text: 'BONDI BEACH', sub: 'SAND DOESN’T BURN', a, side: 'r' });
-  if (mode === 'cityLong') L.push({ p: [380, 260, 1250], text: 'SYDNEY', sub: '8 KM BEHIND YOU', a, side: 'r' });
+  if (mode === 'cityTowers') L.push({ p: [380, 260, 1250], text: 'SYDNEY', sub: 'THE CITY CENTRE', a, side: 'r' });
   if (mode === 'pvc') L.push({ p: [OX_PVC[0], OX_PVC[1] + 12, OX_PVC[2] + 2], text: 'PVC WINDOW FRAMES', sub: 'BURN ON THEIR OWN ABOVE ~45 %', a, side: 'r' });
   if (mode === 'shipFire') L.push({ p: [12800, 40, 900], text: 'A CONTAINER SHIP', sub: '4 KM AWAY', a, side: 'l' });
   if ((mode === 'tick14' || mode === 'dawnDeck') && X.head) L.push({ p: [X.head[0], X.head[1] + 0.32, X.head[2]], text: 'YOU', a: a * (1 - MathX.smooth(u, 2.5, 3.0)), you: true });

@@ -322,14 +322,14 @@ oxSound('music', 'score', function (ctx, bus, K) {
     M.strings(W('glow'), W('names'), ch(k, 'hi', 1), 0.06, { att: 1.5, rel: 0.5, cut: 7000, wave: 'triangle', vib: 9 });
     { const r = new RNG(CONFIG.seed + 61); for (let t = W('lightning'); t < W('names') - 0.3; t += r.range(0.12, 0.4)) M.bell(t, KY(k) + 36 + r.int(0, 7), 0.03 + 0.03 * oxEv(t, W('lightning'), W('names')), r.range(-0.8, 0.8)); }
     pulse(wd('lightning', 'more'), W('names'), [KY(k) - 12, KY(k) - 5], 0.25, 0.5, { cut: 400, cutTo: 1800, acc: 4, decay: 0.28, ramp: (u) => 0.5 + 0.5 * u });
-    ['amazon', 'siberia', 'canada'].forEach((w, i) => stab(wd('names', w), wd('names', w) + 1.2 + (i === 2 ? 2 : 0), ch(k, i === 1 ? 'cl' : 'low'), 0.16));
-    M.prog([[wd('names', 'canada') + 1, ch(k, 'min')], [B('nightTurn'), ch(k, 'six')], [B('deckNight'), ch(k, 'min9')]], t20 - 0.1, 0.2, { cut: 900, cutTo: 2400, lastRel: 0.2 });
-    groove(wd('names', 'canada') + 1, t20 - 0.1, 0.6, 0.5, { tom: true });
+    ['amazon', 'africa', 'india'].forEach((w, i) => stab(wd('names', w), wd('names', w) + 1.2 + (i === 2 ? 2 : 0), ch(k, i === 1 ? 'cl' : 'low'), 0.16));
+    M.prog([[wd('names', 'india') + 1, ch(k, 'min')], [B('deckNight'), ch(k, 'six')]], t20 - 0.1, 0.2, { cut: 900, cutTo: 2400, lastRel: 0.2 });
+    groove(wd('names', 'india') + 1, t20 - 0.1, 0.6, 0.5, { tom: true });
     rise(B('deckNight'), t20 - 0.02, 0.045, 1 / 6, 420); }
 
   // ================================================================== hours 20–28: a red sunrise; Bondi; the city burning
   { const k = 20, t24 = T(24);
-    M.prog([[T(20) + 0.8, ch(k, 'min')], [wd('red', 'red'), ch(k, 'cl')], [W('lighters'), ch(k, 'six')], [W('bondi'), ch(k, 'four')], [wd('bondi', 'sand', 1), ch(k, 'maj')], [B('bondiFerry'), ch(k, 'six')], [B('bondiSmoke'), ch(k, 'min9')]], t24 - 0.1, 0.22, { cut: 1300, cutTo: 2600, lastRel: 0.2 });
+    M.prog([[T(20) + 0.8, ch(k, 'min')], [wd('red', 'red'), ch(k, 'cl')], [W('lighters'), ch(k, 'six')], [W('bondi'), ch(k, 'four')], [wd('bondi', 'sand', 1), ch(k, 'maj')], [B('bondiSmoke'), ch(k, 'min9')]], t24 - 0.1, 0.22, { cut: 1300, cutTo: 2600, lastRel: 0.2 });
     stab(wd('red', 'red'), wd('red', 'red') + 3, ch(k, 'low'), 0.18);
     // the lighters into the bucket: plucks, one per lighter
     for (let i = 0; i < 6; i++) M.pluck(wd('lighters', 'lighters') + 0.3 + i * 0.28, KY(k) + 24 - (i % 3) * 2, 0.18, (i % 2 ? 0.3 : -0.3), 0.4);
@@ -337,10 +337,10 @@ oxSound('music', 'score', function (ctx, bus, K) {
     pulse(W('bondi'), t24 - 0.05, [KY(k) - 12, KY(k) - 5], 0.3, 0.5, { cut: 400, cutTo: 1400, acc: 2, decay: 0.3 });
     rise(B('bondiSmoke'), t24 - 0.02, 0.045, 1 / 6, 420); }
   { const k = 24, t29 = T(29), cb = wd('city', 'burning');   // F: plastic burns; "behind you, the city is burning": the heaviest drive so far
-    M.prog([[T(24) + 0.8, ch(k, 'min')], [W('pvc'), ch(k, 'six')], [wd('pvc', 'burn'), ch(k, 'cl')]], W('city'), 0.22, { cut: 1200, cutTo: 2600, lastRel: 0.1 });
+    M.prog([[T(24) + 0.8, ch(k, 'min')], [W('pvc'), ch(k, 'six')], [wd('pvc', 'burns'), ch(k, 'cl')]], W('city'), 0.22, { cut: 1200, cutTo: 2600, lastRel: 0.1 });
     groove(T(24) + 0.8, W('city') - 0.2, 0.6, 0.5, { tom: true });
     roll(W('city') - 0.2, cb, 0.4); hit(cb, 1.0, 27.5);
-    M.prog([[cb, ch(k, 'min')], [B('cityLong') + 2, ch(k, 'six')], [B('cityTowers'), ch(k, 'cl')], [B('cityFerry'), ch(k, 'min9')]], t29 - 0.1, 0.27, { cut: 1600, cutTo: 3400, lastRel: 0.2 });
+    M.prog([[cb, ch(k, 'min')], [B('turnCity') + 1.5, ch(k, 'six')], [B('cityTowers'), ch(k, 'cl')]], t29 - 0.1, 0.27, { cut: 1600, cutTo: 3400, lastRel: 0.2 });
     groove(cb, t29 - 0.3, 0.5, 0.68, { four: true, tom: true });
     arp(cb, t29 - 0.3, [KY(k) + 12, KY(k) + 15, KY(k) + 19, KY(k) + 24, KY(k) + 19, KY(k) + 15], 0.125, 0.3, { acc: 6, dec: 0.5 });
     pulse(cb, t29 - 0.1, [KY(k) - 12, KY(k) - 5, KY(k)], 0.25, 0.64, { cut: 700, cutTo: 3000, acc: 2, decay: 0.26 });
@@ -354,9 +354,9 @@ oxSound('music', 'score', function (ctx, bus, K) {
     M.piano(W('half') + 0.1, KY(k) + 12, 0.3, 3); M.piano(wd('half', 'oxygen'), KY(k) + 15, 0.26, 3);
     M.piano(wd('hospital', 'while') + 0.3, KY(k) + 19, 0.28, 3); M.piano(wd('lungs', 'lungs') + 0.4, KY(k) + 13, 0.3, 4);
     // the night passes: hours tick by every 2.7 s: a ticking pulse and the endless rise
-    const n0 = B('sunsetRed');
+    const n0 = B('droneNight');
     clock(n0, t39 - 0.05, 0.5, 0.6, { ramp: (u) => 0.4 + 0.6 * u });
-    M.prog([[n0, ch(k, 'min')], [B('droneNight'), ch(k, 'six')], [B('coastNight2'), ch(k, 'min9')], [B('deckSleep'), ch(k, 'cl')], [B('stars'), ch(k + 3, 'min')]], t39 - 0.1, 0.18, { cut: 700, cutTo: 2000, lastRel: 0.2 });
+    M.prog([[n0, ch(k, 'min')], [n0 + 2, ch(k, 'six')], [B('deckSleep'), ch(k, 'cl')], [B('deckSleep') + 2.5, ch(k + 3, 'min')]], t39 - 0.1, 0.18, { cut: 700, cutTo: 2000, lastRel: 0.2 });
     pulse(n0, t39 - 0.05, [KY(k) - 12, KY(k) - 5], 0.5, 0.5, { cut: 300, cutTo: 900, acc: 2, decay: 0.35, ramp: (u) => 0.5 + 0.5 * u });
     rise(n0, t39 - 0.02, 0.045, 1 / 9, 380); }
 
@@ -369,33 +369,38 @@ oxSound('music', 'score', function (ctx, bus, K) {
     pulse(B('nightDeck2'), t42 - 0.05, [KY(k) - 12, KY(k) - 5], 0.5, 0.42, { cut: 300, cutTo: 800, acc: 2, decay: 0.4 }); }
   { const k = 42, t48 = T(48), g = wd('good', 'good');   // G: good news (major, high); Everest
     M.prog([[T(42) + 0.8, ch(k, 'min')]], W('good') - 0.1, 0.14, { cut: 900, lastRel: 0.1 });
-    M.prog([[g, ch(k, 'maj9')], [W('everest'), ch(k, 'six6')], [wd('everest', 'oxygen'), ch(k, 'four')], [wd('everest', 'beach'), ch(k, 'maj')], [B('everest2'), ch(k, 'sus')]], B('dawnHaze'), 0.2, { cut: 2600, vib: 6, lastRel: 1.2 });
-    M.strings(g + 0.3, B('dawnHaze'), [KY(k) + 28, KY(k) + 31, KY(k) + 35], 0.05, { att: 2, rel: 1.5, cut: 7000, wave: 'triangle', vib: 8 });
-    you(g + 0.2, k, { vel: 0.36, gap: 0.6 }); arp(W('everest'), B('dawnHaze'), [KY(k) + 12, KY(k) + 16, KY(k) + 19, KY(k) + 24], 0.3, 0.22);
-    M.prog([[B('dawnHaze'), ch(k, 'min')], [B('deckMorning'), ch(k, 'six')]], t48 - 0.1, 0.16, { cut: 900, cutTo: 1600, lastRel: 0.2 });
-    pulse(B('dawnHaze'), t48 - 0.05, [KY(k) - 12, KY(k) - 5], 0.5, 0.42, { cut: 300, cutTo: 900, acc: 2, decay: 0.4 }); }
+    M.prog([[g, ch(k, 'maj9')], [W('everest'), ch(k, 'six6')], [wd('everest', 'oxygen'), ch(k, 'four')], [wd('everest', 'beach'), ch(k, 'maj')], [B('everest2'), ch(k, 'sus')]], B('deckMorning'), 0.2, { cut: 2600, vib: 6, lastRel: 1.2 });
+    M.strings(g + 0.3, B('deckMorning'), [KY(k) + 28, KY(k) + 31, KY(k) + 35], 0.05, { att: 2, rel: 1.5, cut: 7000, wave: 'triangle', vib: 8 });
+    you(g + 0.2, k, { vel: 0.36, gap: 0.6 }); arp(W('everest'), B('deckMorning'), [KY(k) + 12, KY(k) + 16, KY(k) + 19, KY(k) + 24], 0.3, 0.22);
+    M.prog([[B('deckMorning'), ch(k, 'min')], [B('deckMorning') + 1.8, ch(k, 'six')]], t48 - 0.1, 0.16, { cut: 900, cutTo: 1600, lastRel: 0.2 });
+    pulse(B('deckMorning'), t48 - 0.05, [KY(k) - 12, KY(k) - 5], 0.5, 0.42, { cut: 300, cutTo: 900, acc: 2, decay: 0.4 }); }
 
   // ================================================================== hours 48–73: it hurts to breathe; every continent; ships
   { const k = 48, t55 = T(55);
-    M.strings(T(48) + 0.5, B('ashBegin'), ch(k, 'low'), 0.14, { att: 1.5, rel: 1.0, cut: 220 });
-    M.prog([[T(48) + 0.5, ch(k, 'min9')], [W('cough'), ch(k, 'cl')], [wd('cough', 'hurts'), ch(k, 'min')], [B('coughWide'), ch(k, 'six')]], B('ashBegin'), 0.13, { cut: 700, wave: 'triangle', vib: 3, lastRel: 0.6 });
-    M.piano(wd('cough', 'hurts'), KY(k) + 13, 0.28, 3);
-    M.prog([[B('ashBegin'), ch(k, 'min')], [B('afternoon55pre'), ch(k, 'cl')]], t55 - 0.1, 0.18, { cut: 800, cutTo: 2000, lastRel: 0.2 });
-    pulse(B('ashBegin'), t55 - 0.05, [KY(k) - 12, KY(k) - 5], 0.3, 0.5, { cut: 300, cutTo: 1200, acc: 2, decay: 0.3, ramp: (u) => 0.5 + 0.5 * u });
-    rise(B('afternoon55pre'), t55 - 0.02, 0.045, 1 / 6, 420); }
+    M.strings(T(48) + 0.5, B('coughWide'), ch(k, 'low'), 0.14, { att: 1.5, rel: 1.0, cut: 220 });
+    M.prog([[T(48) + 0.5, ch(k, 'min9')], [W('cough'), ch(k, 'cl')], [wd('cough', 'chest'), ch(k, 'min')]], B('coughWide'), 0.13, { cut: 700, wave: 'triangle', vib: 3, lastRel: 0.6 });
+    M.piano(wd('cough', 'chest'), KY(k) + 13, 0.28, 3);
+    M.prog([[B('coughWide'), ch(k, 'six')], [B('coughWide') + 2, ch(k, 'cl')]], t55 - 0.1, 0.18, { cut: 800, cutTo: 2000, lastRel: 0.2 });
+    pulse(B('coughWide'), t55 - 0.05, [KY(k) - 12, KY(k) - 5], 0.3, 0.5, { cut: 300, cutTo: 1200, acc: 2, decay: 0.3, ramp: (u) => 0.5 + 0.5 * u });
+    rise(B('coughWide'), t55 - 0.02, 0.045, 1 / 4, 420); }
   { const k = 55, t66 = T(66);   // every continent: the big drive (A♭ → A at hour 56)
     hit(wd('continents', 'every') - 0.05, 0.9);
-    M.prog([[T(55) + 0.8, ch(k, 'min')], [W('continents'), ch(k, 'six')], [wd('continents', 'antarctica'), ch(k, 'cl')], [B('continents2'), ch(k, 'min9')], [B('dusk56'), ch(56, 'min')], [B('night60'), ch(56, 'six')], [B('nightSea2'), ch(56, 'cl')]], t66 - 0.1, 0.26, { cut: 1600, cutTo: 3200, lastRel: 0.2 });
-    groove(T(55) + 0.8, B('dusk56') - 0.2, 0.5, 0.66, { four: true, tom: true });
-    arp(T(55) + 0.8, B('dusk56') - 0.2, [KY(k) + 12, KY(k) + 15, KY(k) + 19, KY(k) + 24, KY(k) + 19, KY(k) + 15], 0.125, 0.28, { acc: 6, dec: 0.5 });
-    pulse(T(55) + 0.8, t66 - 0.05, [KY(k) - 12, KY(k) - 5, KY(k)], 0.25, 0.6, { cut: 600, cutTo: 2800, acc: 2, decay: 0.26 });
-    groove(B('night60'), t66 - 0.1, 0.6, 0.5, { tom: true }); rise(B('nightSea2'), t66 - 0.02, 0.05, 1 / 5, 440); }
+    M.prog([[T(55) + 0.8, ch(k, 'min')], [W('continents'), ch(k, 'six')], [wd('continents', 'antarctica'), ch(k, 'cl')], [B('continents2'), ch(k, 'min9')]], W('normal') - 0.2, 0.26, { cut: 1600, cutTo: 3200, lastRel: 0.2 });
+    groove(T(55) + 0.8, W('normal') - 0.4, 0.5, 0.66, { four: true, tom: true });
+    arp(T(55) + 0.8, W('normal') - 0.4, [KY(k) + 12, KY(k) + 15, KY(k) + 19, KY(k) + 24, KY(k) + 19, KY(k) + 15], 0.125, 0.28, { acc: 6, dec: 0.5 });
+    pulse(T(55) + 0.8, W('normal') - 0.3, [KY(k) - 12, KY(k) - 5, KY(k)], 0.25, 0.6, { cut: 600, cutTo: 2800, acc: 2, decay: 0.26 });
+    // the sealed places: thin and high (a submarine, the space station)
+    M.strings(W('normal'), B('night60'), ch(56, 'hi', 1), 0.07, { att: 0.8, rel: 0.5, cut: 6000, wave: 'triangle', vib: 9 });
+    M.strings(W('normal'), B('night60'), ch(56, 'sus'), 0.1, { att: 0.8, rel: 0.5, cut: 1400, wave: 'triangle' });
+    M.prog([[B('night60'), ch(56, 'min')], [B('night60') + 2.5, ch(56, 'cl')]], t66 - 0.1, 0.24, { cut: 1300, cutTo: 2800, lastRel: 0.2 });
+    groove(B('night60'), t66 - 0.1, 0.6, 0.55, { tom: true }); pulse(B('night60'), t66 - 0.05, [KY(56) - 12, KY(56) - 5], 0.25, 0.55, { cut: 500, cutTo: 2200, acc: 2, decay: 0.28 });
+    rise(B('night60'), t66 - 0.02, 0.05, 1 / 4, 440); }
   { const k = 66, t74 = T(74), sf = B('shipFire') + 1.5;   // B♭: ships catching fire
-    M.prog([[T(66) + 0.8, ch(k, 'min')], [W('ships'), ch(k, 'cl')], [B('shipClose'), ch(k, 'min9')], [B('watchShip'), ch(k, 'six')], [B('dawn70'), ch(k, 'four')]], t74 - 0.1, 0.24, { cut: 1300, cutTo: 2800, lastRel: 0.2 });
+    M.prog([[T(66) + 0.8, ch(k, 'min')], [W('ships'), ch(k, 'cl')], [B('shipClose'), ch(k, 'min9')], [B('watchShip'), ch(k, 'six')], [B('watchShip') + 2, ch(k, 'four')]], t74 - 0.1, 0.24, { cut: 1300, cutTo: 2800, lastRel: 0.2 });
     hit(sf, 1.0, 27.5); stab(sf + 0.02, sf + 3, ch(k, 'low'), 0.2);
-    groove(W('ships'), B('dawn70') - 0.2, 0.5, 0.62, { four: true, tom: true });
+    groove(W('ships'), t74 - 0.3, 0.5, 0.62, { four: true, tom: true });
     pulse(W('ships'), t74 - 0.05, [KY(k) - 12, KY(k) - 5, KY(k)], 0.25, 0.56, { cut: 600, cutTo: 2600, acc: 2, decay: 0.26 });
-    rise(B('dawn70'), t74 - 0.02, 0.05, 1 / 6, 440); }
+    rise(B('watchShip'), t74 - 0.02, 0.05, 1 / 4, 440); }
 
   // ================================================================== hours 74–79: ash like snow; one hundred percent; the lighter
   { const k = 74, t79 = T(79);
@@ -405,14 +410,11 @@ oxSound('music', 'score', function (ctx, bus, K) {
     { const r = new RNG(CONFIG.seed + 74); for (let t = W('ash'); t < t79 - 0.8; t += r.range(0.25, 0.6)) M.bell(t, KY(k) + 36 - r.int(0, 3) * 2 - (t - W('ash')) * 0.6, 0.06, r.range(-0.8, 0.8)); }
     you(wd('ash', 'snow') + 0.3, k, { vel: 0.3, gap: 0.8, minor: true, dur: 4 });
     rise(B('ashWide'), t79 - 0.02, 0.05, 1 / 5, 460); roll(t79 - 1.6, t79 - 0.05, 0.45); }
-  { const k = 79, last = W('lighter'), q = W('question');   // C: everything; the torch; the sealed places; the lighter: stop
-    M.prog([[T(79) + 0.5, ch(k, 'min')], [W('pure'), ch(k, 'cl')], [wd('pure', 'apollo'), ch(k, 'min9')], [W('torch'), ch(k, 'min')], [wd('torch', 'cut'), ch(k, 'cl')]], W('normal') - 0.2, 0.28, { cut: 1600, cutTo: 3400, lastRel: 0.3 });
-    groove(T(79) + 0.5, W('normal') - 0.4, 0.5, 0.66, { four: true, tom: true });
-    pulse(T(79) + 0.5, W('normal') - 0.3, [KY(k) - 12, KY(k) - 5, KY(k)], 0.25, 0.6, { cut: 700, cutTo: 3000, acc: 2, decay: 0.26 });
+  { const k = 79, last = W('lighter'), q = W('question');   // C: everything; the torch; the lighter: stop
+    M.prog([[T(79) + 0.5, ch(k, 'min')], [W('pure'), ch(k, 'cl')], [wd('pure', 'apollo'), ch(k, 'min9')], [W('torch'), ch(k, 'min')], [wd('torch', 'this'), ch(k, 'cl')]], last - 0.15, 0.28, { cut: 1600, cutTo: 3400, lastRel: 0.3 });
+    groove(T(79) + 0.5, last - 0.3, 0.5, 0.66, { four: true, tom: true });
+    pulse(T(79) + 0.5, last - 0.2, [KY(k) - 12, KY(k) - 5, KY(k)], 0.25, 0.6, { cut: 700, cutTo: 3000, acc: 2, decay: 0.26 });
     stab(wd('torch', 'steel'), wd('torch', 'steel') + 2.5, ch(k, 'low'), 0.22);
-    // the sealed places: thin and high (a submarine, the space station)
-    M.strings(W('normal'), last - 0.2, ch(k, 'hi', 1), 0.07, { att: 0.8, rel: 0.5, cut: 6000, wave: 'triangle', vib: 9 });
-    M.strings(W('normal'), last - 0.2, ch(k, 'sus'), 0.1, { att: 0.8, rel: 0.5, cut: 1400, wave: 'triangle' });
     // "And someone on deck just found a lighter.": everything stops; a low drone; one bell on the question
     M.kill(last - 0.1, END + 2);
     M.strings(last - 0.05, END + 0.4, ch(k, 'low'), 0.14, { att: 1.5, rel: 0.05, cut: 160 });

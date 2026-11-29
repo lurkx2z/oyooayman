@@ -129,7 +129,7 @@ oxSound('sfx', 'events', function (ctx, bus, K) {
     [...new Set(ts)].forEach((d) => { const sm = fx.smash({ v: 2.0, pan: r.range(-0.5, 0.5), len: 1.2 }); putLR([sm.L, sm.R], p.t0 + d, { vol: 0.12, room: far, wet: 0.5 }); put(oxThump(fx, 80, 40, 0.15, { click: 0.4 }), p.t0 + d, { vol: 0.25 }); });
     roar(p.t0, p.t1 + 0.2, (t) => 0.5 * oxEv(t, p.t0 + 0.3, p.t0 + 1.5), { low: 1.2, mid: 0.3 }); }
   // the city burning: far explosions (gas mains, tankers), each a thud and a long roll across the water
-  { const a = S('cityLong').t0, b = S('cityFerry').t1; for (let t = a + 0.8; t < b - 0.5; t += r.range(1.6, 3.2)) boom(t, r.range(0.6, 1.1), { vol: 0.5, room: far, pitch: 0.7 }); }
+  { const a = S('turnCity').t0, b = S('cityTowers').t1; for (let t = a + 0.8; t < b - 0.5; t += r.range(1.6, 3.2)) boom(t, r.range(0.6, 1.1), { vol: 0.5, room: far, pitch: 0.7 }); }
 
   // ============================================================ at sea
   // coughs: you (close), then the others along the deck, then far off (short accents only)

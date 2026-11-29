@@ -23,6 +23,7 @@ function oxWorldBurnH(lat, lon, r) {
   if (box(15, 32, -15, 35) || box(16, 31, 36, 58) || box(38, 46, 92, 115)) return 34 + 30 * r;      // the Sahara, Arabia, the Gobi
   if (box(-20, 14, -15, 42)) return 11 + 7 * r;                                                    // Africa's savannas
   if (box(-16, 6, -76, -44)) return 14 + 8 * r;                                                    // the Amazon
+  if (box(8, 30, 68, 90)) return 13 + 6 * r;                                                      // India's forests and farmland
   if (box(48, 72, 60, 150)) return 13 + 9 * r;                                                     // Siberia
   if (box(45, 68, -135, -60)) return 12 + 10 * r;                                                  // Canada
   if (box(35, 60, -12, 45)) return 19 + 10 * r;                                                    // Europe
@@ -83,8 +84,8 @@ OX_SETS.globe = (app) => {
     glow: (u) => view(lerpV(L(-12, 140, 3.4), L(-8, 128, 3.1), u / 5)),
     lightning: (u) => view(lerpV(L(-8, 126, 2.4), L(-4, 115, 2.2), u / 8), oxGeo(-6, 118, 0.4)),
     amazon: (u) => view(lerpV(L(-6, -62, 2.2), L(-5, -64, 2.1), u / 1.2), oxGeo(-6, -62, 0.4)),
-    siberia: (u) => view(lerpV(L(62, 102, 2.2), L(61, 100, 2.1), u / 1.2), oxGeo(62, 102, 0.4)),
-    canada: (u) => view(lerpV(L(56, -102, 2.3), L(55, -106, 2.2), u / 4), oxGeo(56, -102, 0.4)),
+    africa: (u) => view(lerpV(L(6, 24, 2.2), L(5, 21, 2.1), u / 1.2), oxGeo(6, 22, 0.4)),
+    india: (u) => view(lerpV(L(22, 81, 2.3), L(21, 77, 2.2), u / 4), oxGeo(22, 79, 0.4)),
     nightTurn: (u) => view(lerpV(L(30, 60, 3.4), L(25, 40, 3.4), u / 4)),
     day55: (u) => view(lerpV(L(-20, 120, 3.4), L(-20, 110, 3.3), u / 3)),
     continents: (u) => view(lerpV(L(-5, 60, 3.6), L(10, 10, 3.6), u / 6.2)),
@@ -114,7 +115,7 @@ OX_SETS.globe = (app) => {
   const NAMES = {
     australia: [['AUSTRALIA', null, -25, 134], ['YOU', 'SYDNEY', -33.9, 151.2, 1]],
     glow: [['AUSTRALIA', null, -25, 134], ['INDONESIA', null, -2, 114]],
-    amazon: [['THE AMAZON', 'RAINFOREST', -5, -62]], siberia: [['SIBERIA', 'BOREAL FOREST', 62, 102]], canada: [['CANADA', 'BOREAL FOREST', 56, -102]],
+    amazon: [['THE AMAZON', 'RAINFOREST', -5, -62]], africa: [['AFRICA', 'SAVANNA AND FOREST', 6, 22]], india: [['INDIA', 'FORESTS AND FARMS', 22, 79]],
     day55: [['AUSTRALIA', null, -25, 134], ['YOU', 'OFF SYDNEY', -33.9, 151.6, 1]],
     continents: [['AFRICA', null, 5, 22], ['EUROPE', null, 50, 15], ['ASIA', null, 40, 70]], continents2: [['SOUTH AMERICA', null, -15, -58], ['ANTARCTICA', 'ICE DOESN’T BURN', -78, -60]],
     iss: [],
