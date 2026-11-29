@@ -1,13 +1,13 @@
 {
  "id": "57-city",
  "text": "Behind you, the city is burning.",
- "seconds": 3.03,
+ "seconds": 2.8,
  "source": "forced-alignment",
  "words": [
   {
    "text": "Behind",
    "start": 0.06,
-   "end": 0.52
+   "end": 0.5
   },
   {
    "text": "you,",
@@ -16,23 +16,23 @@
   },
   {
    "text": "the",
-   "start": 1.1,
-   "end": 1.22
+   "start": 1.06,
+   "end": 1.18
   },
   {
    "text": "city",
-   "start": 1.32,
-   "end": 1.64
+   "start": 1.28,
+   "end": 1.54
   },
   {
    "text": "is",
-   "start": 1.7,
-   "end": 1.82
+   "start": 1.6,
+   "end": 1.72
   },
   {
    "text": "burning.",
-   "start": 1.92,
-   "end": 2.36
+   "start": 1.82,
+   "end": 2.28
   }
  ],
  "characters": [
@@ -69,46 +69,46 @@
   {
    "text": " ",
    "start": 0.48,
-   "end": 0.56
+   "end": 0.6
   },
   {
    "text": "y",
-   "start": 0.56,
-   "end": 0.613
+   "start": 0.6,
+   "end": 0.64
   },
   {
    "text": "o",
-   "start": 0.613,
-   "end": 0.667
+   "start": 0.64,
+   "end": 0.68
   },
   {
    "text": "u",
-   "start": 0.667,
+   "start": 0.68,
    "end": 0.72
   },
   {
    "text": ",",
    "start": 0.72,
-   "end": 1.04
+   "end": 0.96
   },
   {
    "text": " ",
-   "start": 1.04,
-   "end": 1.12
+   "start": 0.96,
+   "end": 1.04
   },
   {
    "text": "t",
-   "start": 1.12,
-   "end": 1.147
+   "start": 1.04,
+   "end": 1.093
   },
   {
    "text": "h",
-   "start": 1.147,
-   "end": 1.173
+   "start": 1.093,
+   "end": 1.147
   },
   {
    "text": "e",
-   "start": 1.173,
+   "start": 1.147,
    "end": 1.2
   },
   {
@@ -119,82 +119,82 @@
   {
    "text": "c",
    "start": 1.28,
-   "end": 1.36
+   "end": 1.34
   },
   {
    "text": "i",
-   "start": 1.36,
-   "end": 1.44
+   "start": 1.34,
+   "end": 1.4
   },
   {
    "text": "t",
-   "start": 1.44,
-   "end": 1.52
+   "start": 1.4,
+   "end": 1.46
   },
   {
    "text": "y",
+   "start": 1.46,
+   "end": 1.52
+  },
+  {
+   "text": " ",
    "start": 1.52,
    "end": 1.6
   },
   {
-   "text": " ",
+   "text": "i",
    "start": 1.6,
    "end": 1.68
   },
   {
-   "text": "i",
+   "text": "s",
    "start": 1.68,
    "end": 1.76
   },
   {
-   "text": "s",
-   "start": 1.76,
-   "end": 1.84
-  },
-  {
    "text": " ",
-   "start": 1.84,
-   "end": 2
+   "start": 1.76,
+   "end": 1.92
   },
   {
    "text": "b",
+   "start": 1.92,
+   "end": 1.96
+  },
+  {
+   "text": "u",
+   "start": 1.96,
+   "end": 2
+  },
+  {
+   "text": "r",
    "start": 2,
    "end": 2.04
   },
   {
-   "text": "u",
+   "text": "n",
    "start": 2.04,
    "end": 2.08
   },
   {
-   "text": "r",
-   "start": 2.08,
-   "end": 2.12
-  },
-  {
-   "text": "n",
-   "start": 2.12,
-   "end": 2.16
-  },
-  {
    "text": "i",
-   "start": 2.16,
-   "end": 2.427
+   "start": 2.08,
+   "end": 2.293
   },
   {
    "text": "n",
-   "start": 2.427,
-   "end": 2.693
+   "start": 2.293,
+   "end": 2.507
   },
   {
    "text": "g",
-   "start": 2.693,
-   "end": 2.96
+   "start": 2.507,
+   "end": 2.72
   },
   {
    "text": ".",
-   "start": 2.96,
-   "end": 3.04
+   "start": 2.72,
+   "end": 2.8
   }
  ],
  "tts_words": [
@@ -205,28 +205,28 @@
   },
   {
    "text": "you,",
-   "start": 0.56,
-   "end": 1.04
+   "start": 0.6,
+   "end": 0.96
   },
   {
    "text": "the",
-   "start": 1.12,
+   "start": 1.04,
    "end": 1.2
   },
   {
    "text": "city",
    "start": 1.28,
-   "end": 1.6
+   "end": 1.52
   },
   {
    "text": "is",
-   "start": 1.68,
-   "end": 1.84
+   "start": 1.6,
+   "end": 1.76
   },
   {
    "text": "burning.",
-   "start": 2,
-   "end": 3.04
+   "start": 1.92,
+   "end": 2.8
   }
  ],
  "characters_forced": [
@@ -253,31 +253,31 @@
   {
    "text": "n",
    "start": 0.32,
-   "end": 0.42
+   "end": 0.38
   },
   {
    "text": "d",
    "start": 0.42,
-   "end": 0.52
+   "end": 0.5
   },
   {
    "text": " ",
-   "start": 0.52,
+   "start": 0.5,
    "end": 0.58
   },
   {
    "text": "y",
    "start": 0.58,
-   "end": 0.62
+   "end": 0.6
   },
   {
    "text": "o",
-   "start": 0.62,
-   "end": 0.7
+   "start": 0.6,
+   "end": 0.62
   },
   {
    "text": "u",
-   "start": 0.7,
+   "start": 0.62,
    "end": 0.72
   },
   {
@@ -288,107 +288,107 @@
   {
    "text": " ",
    "start": 0.72,
-   "end": 1.1
+   "end": 1.04
   },
   {
    "text": "t",
-   "start": 1.1,
-   "end": 1.12
+   "start": 1.06,
+   "end": 1.06
   },
   {
    "text": "h",
-   "start": 1.12,
-   "end": 1.14
+   "start": 1.06,
+   "end": 1.1
   },
   {
    "text": "e",
-   "start": 1.14,
-   "end": 1.22
+   "start": 1.1,
+   "end": 1.18
   },
   {
    "text": " ",
-   "start": 1.22,
-   "end": 1.32
+   "start": 1.18,
+   "end": 1.28
   },
   {
    "text": "c",
-   "start": 1.32,
-   "end": 1.4
+   "start": 1.28,
+   "end": 1.34
   },
   {
    "text": "i",
-   "start": 1.4,
-   "end": 1.44
+   "start": 1.34,
+   "end": 1.38
   },
   {
    "text": "t",
-   "start": 1.46,
-   "end": 1.56
+   "start": 1.38,
+   "end": 1.5
   },
   {
    "text": "y",
-   "start": 1.56,
-   "end": 1.64
+   "start": 1.5,
+   "end": 1.54
   },
   {
    "text": " ",
-   "start": 1.64,
-   "end": 1.7
+   "start": 1.54,
+   "end": 1.6
   },
   {
    "text": "i",
-   "start": 1.7,
-   "end": 1.76
+   "start": 1.6,
+   "end": 1.66
   },
   {
    "text": "s",
-   "start": 1.76,
-   "end": 1.82
+   "start": 1.66,
+   "end": 1.72
   },
   {
    "text": " ",
-   "start": 1.82,
-   "end": 1.92
+   "start": 1.72,
+   "end": 1.82
   },
   {
    "text": "b",
-   "start": 1.92,
-   "end": 1.98
+   "start": 1.82,
+   "end": 1.88
   },
   {
    "text": "u",
-   "start": 1.98,
-   "end": 2.02
+   "start": 1.88,
+   "end": 1.92
   },
   {
    "text": "r",
+   "start": 1.92,
+   "end": 2.02
+  },
+  {
+   "text": "n",
    "start": 2.02,
+   "end": 2.08
+  },
+  {
+   "text": "i",
+   "start": 2.08,
    "end": 2.1
   },
   {
    "text": "n",
    "start": 2.1,
-   "end": 2.16
-  },
-  {
-   "text": "i",
-   "start": 2.16,
-   "end": 2.18
-  },
-  {
-   "text": "n",
-   "start": 2.18,
-   "end": 2.28
+   "end": 2.2
   },
   {
    "text": "g",
-   "start": 2.28,
-   "end": 2.36
+   "start": 2.2,
+   "end": 2.28
   },
   {
    "text": ".",
-   "start": 2.36,
-   "end": 2.36
+   "start": 2.28,
+   "end": 2.28
   }
  ]
 }

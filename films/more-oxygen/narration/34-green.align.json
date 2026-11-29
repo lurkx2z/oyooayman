@@ -1,53 +1,78 @@
 {
  "id": "34-green",
- "text": "Now even green grass and damp leaves catch fire.",
- "seconds": 4.15,
+ "text": "Now even damp leaves can catch fire. Some scientists think green grass could too.",
+ "seconds": 6.14,
  "source": "forced-alignment",
  "words": [
   {
    "text": "Now",
    "start": 0.1,
-   "end": 0.38
+   "end": 0.32
   },
   {
    "text": "even",
-   "start": 0.46,
-   "end": 0.72
-  },
-  {
-   "text": "green",
-   "start": 0.8,
-   "end": 1.16
-  },
-  {
-   "text": "grass",
-   "start": 1.24,
-   "end": 1.72
-  },
-  {
-   "text": "and",
-   "start": 1.78,
-   "end": 1.96
+   "start": 0.4,
+   "end": 0.6
   },
   {
    "text": "damp",
-   "start": 2.02,
-   "end": 2.32
+   "start": 0.76,
+   "end": 1.04
   },
   {
    "text": "leaves",
-   "start": 2.42,
-   "end": 2.82
+   "start": 1.12,
+   "end": 1.46
+  },
+  {
+   "text": "can",
+   "start": 1.5,
+   "end": 1.64
   },
   {
    "text": "catch",
-   "start": 2.9,
-   "end": 3.14
+   "start": 1.68,
+   "end": 1.9
   },
   {
    "text": "fire.",
-   "start": 3.2,
-   "end": 3.58
+   "start": 1.98,
+   "end": 2.34
+  },
+  {
+   "text": "Some",
+   "start": 2.94,
+   "end": 3.12
+  },
+  {
+   "text": "scientists",
+   "start": 3.16,
+   "end": 3.68
+  },
+  {
+   "text": "think",
+   "start": 3.74,
+   "end": 3.96
+  },
+  {
+   "text": "green",
+   "start": 4.019,
+   "end": 4.3
+  },
+  {
+   "text": "grass",
+   "start": 4.38,
+   "end": 4.72
+  },
+  {
+   "text": "could",
+   "start": 4.78,
+   "end": 5
+  },
+  {
+   "text": "too.",
+   "start": 5.08,
+   "end": 5.38
   }
  ],
  "characters": [
@@ -94,202 +119,367 @@
   {
    "text": " ",
    "start": 0.72,
-   "end": 0.92
-  },
-  {
-   "text": "g",
-   "start": 0.92,
-   "end": 0.96
-  },
-  {
-   "text": "r",
-   "start": 0.96,
-   "end": 1
-  },
-  {
-   "text": "e",
-   "start": 1,
-   "end": 1.04
-  },
-  {
-   "text": "e",
-   "start": 1.04,
-   "end": 1.08
-  },
-  {
-   "text": "n",
-   "start": 1.08,
-   "end": 1.12
-  },
-  {
-   "text": " ",
-   "start": 1.12,
-   "end": 1.2
-  },
-  {
-   "text": "g",
-   "start": 1.2,
-   "end": 1.296
-  },
-  {
-   "text": "r",
-   "start": 1.296,
-   "end": 1.392
-  },
-  {
-   "text": "a",
-   "start": 1.392,
-   "end": 1.488
-  },
-  {
-   "text": "s",
-   "start": 1.488,
-   "end": 1.584
-  },
-  {
-   "text": "s",
-   "start": 1.584,
-   "end": 1.68
-  },
-  {
-   "text": " ",
-   "start": 1.68,
-   "end": 1.8
-  },
-  {
-   "text": "a",
-   "start": 1.8,
-   "end": 1.84
-  },
-  {
-   "text": "n",
-   "start": 1.84,
-   "end": 1.88
+   "end": 0.76
   },
   {
    "text": "d",
-   "start": 1.88,
+   "start": 0.76,
+   "end": 0.8
+  },
+  {
+   "text": "a",
+   "start": 0.8,
+   "end": 0.88
+  },
+  {
+   "text": "m",
+   "start": 0.88,
+   "end": 0.96
+  },
+  {
+   "text": "p",
+   "start": 0.96,
+   "end": 1.04
+  },
+  {
+   "text": " ",
+   "start": 1.04,
+   "end": 1.12
+  },
+  {
+   "text": "l",
+   "start": 1.12,
+   "end": 1.16
+  },
+  {
+   "text": "e",
+   "start": 1.16,
+   "end": 1.2
+  },
+  {
+   "text": "a",
+   "start": 1.2,
+   "end": 1.26
+  },
+  {
+   "text": "v",
+   "start": 1.26,
+   "end": 1.32
+  },
+  {
+   "text": "e",
+   "start": 1.32,
+   "end": 1.38
+  },
+  {
+   "text": "s",
+   "start": 1.38,
+   "end": 1.44
+  },
+  {
+   "text": " ",
+   "start": 1.44,
+   "end": 1.52
+  },
+  {
+   "text": "c",
+   "start": 1.52,
+   "end": 1.547
+  },
+  {
+   "text": "a",
+   "start": 1.547,
+   "end": 1.573
+  },
+  {
+   "text": "n",
+   "start": 1.573,
+   "end": 1.6
+  },
+  {
+   "text": " ",
+   "start": 1.6,
+   "end": 1.68
+  },
+  {
+   "text": "c",
+   "start": 1.68,
+   "end": 1.728
+  },
+  {
+   "text": "a",
+   "start": 1.728,
+   "end": 1.776
+  },
+  {
+   "text": "t",
+   "start": 1.776,
+   "end": 1.824
+  },
+  {
+   "text": "c",
+   "start": 1.824,
+   "end": 1.872
+  },
+  {
+   "text": "h",
+   "start": 1.872,
    "end": 1.92
   },
   {
    "text": " ",
    "start": 1.92,
-   "end": 1.96
-  },
-  {
-   "text": "d",
-   "start": 1.96,
-   "end": 2
-  },
-  {
-   "text": "a",
-   "start": 2,
-   "end": 2.107
-  },
-  {
-   "text": "m",
-   "start": 2.107,
-   "end": 2.213
-  },
-  {
-   "text": "p",
-   "start": 2.213,
-   "end": 2.32
-  },
-  {
-   "text": " ",
-   "start": 2.32,
    "end": 2.4
   },
   {
-   "text": "l",
+   "text": "f",
    "start": 2.4,
-   "end": 2.44
+   "end": 2.52
   },
   {
-   "text": "e",
-   "start": 2.44,
-   "end": 2.48
-  },
-  {
-   "text": "a",
-   "start": 2.48,
-   "end": 2.56
-  },
-  {
-   "text": "v",
-   "start": 2.56,
+   "text": "i",
+   "start": 2.52,
    "end": 2.64
   },
   {
-   "text": "e",
+   "text": "r",
    "start": 2.64,
-   "end": 2.72
+   "end": 2.76
   },
   {
-   "text": "s",
-   "start": 2.72,
-   "end": 2.8
-  },
-  {
-   "text": " ",
-   "start": 2.8,
+   "text": "e",
+   "start": 2.76,
    "end": 2.88
   },
   {
-   "text": "c",
+   "text": ".",
    "start": 2.88,
-   "end": 2.928
+   "end": 2.96
   },
   {
-   "text": "a",
-   "start": 2.928,
-   "end": 2.976
+   "text": " ",
+   "start": 2.96,
+   "end": 3.04
   },
   {
-   "text": "t",
-   "start": 2.976,
-   "end": 3.024
+   "text": "S",
+   "start": 3.04,
+   "end": 3.06
   },
   {
-   "text": "c",
-   "start": 3.024,
-   "end": 3.072
+   "text": "o",
+   "start": 3.06,
+   "end": 3.08
   },
   {
-   "text": "h",
-   "start": 3.072,
+   "text": "m",
+   "start": 3.08,
+   "end": 3.1
+  },
+  {
+   "text": "e",
+   "start": 3.1,
    "end": 3.12
   },
   {
    "text": " ",
    "start": 3.12,
-   "end": 3.6
+   "end": 3.28
   },
   {
-   "text": "f",
-   "start": 3.6,
-   "end": 3.72
+   "text": "s",
+   "start": 3.28,
+   "end": 3.307
+  },
+  {
+   "text": "c",
+   "start": 3.307,
+   "end": 3.333
   },
   {
    "text": "i",
-   "start": 3.72,
-   "end": 3.84
-  },
-  {
-   "text": "r",
-   "start": 3.84,
-   "end": 3.96
+   "start": 3.333,
+   "end": 3.36
   },
   {
    "text": "e",
-   "start": 3.96,
-   "end": 4.08
+   "start": 3.36,
+   "end": 3.387
+  },
+  {
+   "text": "n",
+   "start": 3.387,
+   "end": 3.413
+  },
+  {
+   "text": "t",
+   "start": 3.413,
+   "end": 3.44
+  },
+  {
+   "text": "i",
+   "start": 3.44,
+   "end": 3.5
+  },
+  {
+   "text": "s",
+   "start": 3.5,
+   "end": 3.56
+  },
+  {
+   "text": "t",
+   "start": 3.56,
+   "end": 3.62
+  },
+  {
+   "text": "s",
+   "start": 3.62,
+   "end": 3.68
+  },
+  {
+   "text": " ",
+   "start": 3.68,
+   "end": 3.76
+  },
+  {
+   "text": "t",
+   "start": 3.76,
+   "end": 3.808
+  },
+  {
+   "text": "h",
+   "start": 3.808,
+   "end": 3.856
+  },
+  {
+   "text": "i",
+   "start": 3.856,
+   "end": 3.904
+  },
+  {
+   "text": "n",
+   "start": 3.904,
+   "end": 3.952
+  },
+  {
+   "text": "k",
+   "start": 3.952,
+   "end": 4
+  },
+  {
+   "text": " ",
+   "start": 4,
+   "end": 4.16
+  },
+  {
+   "text": "g",
+   "start": 4.16,
+   "end": 4.192
+  },
+  {
+   "text": "r",
+   "start": 4.192,
+   "end": 4.224
+  },
+  {
+   "text": "e",
+   "start": 4.224,
+   "end": 4.256
+  },
+  {
+   "text": "e",
+   "start": 4.256,
+   "end": 4.288
+  },
+  {
+   "text": "n",
+   "start": 4.288,
+   "end": 4.32
+  },
+  {
+   "text": " ",
+   "start": 4.32,
+   "end": 4.52
+  },
+  {
+   "text": "g",
+   "start": 4.52,
+   "end": 4.56
+  },
+  {
+   "text": "r",
+   "start": 4.56,
+   "end": 4.6
+  },
+  {
+   "text": "a",
+   "start": 4.6,
+   "end": 4.64
+  },
+  {
+   "text": "s",
+   "start": 4.64,
+   "end": 4.68
+  },
+  {
+   "text": "s",
+   "start": 4.68,
+   "end": 4.72
+  },
+  {
+   "text": " ",
+   "start": 4.72,
+   "end": 4.8
+  },
+  {
+   "text": "c",
+   "start": 4.8,
+   "end": 4.848
+  },
+  {
+   "text": "o",
+   "start": 4.848,
+   "end": 4.896
+  },
+  {
+   "text": "u",
+   "start": 4.896,
+   "end": 4.944
+  },
+  {
+   "text": "l",
+   "start": 4.944,
+   "end": 4.992
+  },
+  {
+   "text": "d",
+   "start": 4.992,
+   "end": 5.04
+  },
+  {
+   "text": " ",
+   "start": 5.04,
+   "end": 5.56
+  },
+  {
+   "text": "t",
+   "start": 5.56,
+   "end": 5.733
+  },
+  {
+   "text": "o",
+   "start": 5.733,
+   "end": 5.907
+  },
+  {
+   "text": "o",
+   "start": 5.907,
+   "end": 6.08
   },
   {
    "text": ".",
-   "start": 4.08,
-   "end": 4.16
+   "start": 6.08,
+   "end": 6.16
   }
  ],
  "tts_words": [
@@ -304,39 +494,64 @@
    "end": 0.72
   },
   {
-   "text": "green",
-   "start": 0.92,
-   "end": 1.12
-  },
-  {
-   "text": "grass",
-   "start": 1.2,
-   "end": 1.68
-  },
-  {
-   "text": "and",
-   "start": 1.8,
-   "end": 1.92
-  },
-  {
    "text": "damp",
-   "start": 1.96,
-   "end": 2.32
+   "start": 0.76,
+   "end": 1.04
   },
   {
    "text": "leaves",
-   "start": 2.4,
-   "end": 2.8
+   "start": 1.12,
+   "end": 1.44
+  },
+  {
+   "text": "can",
+   "start": 1.52,
+   "end": 1.6
   },
   {
    "text": "catch",
-   "start": 2.88,
-   "end": 3.12
+   "start": 1.68,
+   "end": 1.92
   },
   {
    "text": "fire.",
-   "start": 3.6,
-   "end": 4.16
+   "start": 2.4,
+   "end": 2.96
+  },
+  {
+   "text": "Some",
+   "start": 3.04,
+   "end": 3.12
+  },
+  {
+   "text": "scientists",
+   "start": 3.28,
+   "end": 3.68
+  },
+  {
+   "text": "think",
+   "start": 3.76,
+   "end": 4
+  },
+  {
+   "text": "green",
+   "start": 4.16,
+   "end": 4.32
+  },
+  {
+   "text": "grass",
+   "start": 4.52,
+   "end": 4.72
+  },
+  {
+   "text": "could",
+   "start": 4.8,
+   "end": 5.04
+  },
+  {
+   "text": "too.",
+   "start": 5.56,
+   "end": 6.16
   }
  ],
  "characters_forced": [
@@ -348,237 +563,402 @@
   {
    "text": "o",
    "start": 0.16,
-   "end": 0.2
+   "end": 0.18
   },
   {
    "text": "w",
-   "start": 0.2,
-   "end": 0.38
+   "start": 0.18,
+   "end": 0.32
   },
   {
    "text": " ",
-   "start": 0.38,
-   "end": 0.46
+   "start": 0.32,
+   "end": 0.4
   },
   {
    "text": "e",
-   "start": 0.46,
-   "end": 0.54
+   "start": 0.4,
+   "end": 0.48
   },
   {
    "text": "v",
-   "start": 0.54,
-   "end": 0.56
+   "start": 0.48,
+   "end": 0.5
   },
   {
    "text": "e",
-   "start": 0.56,
-   "end": 0.6
+   "start": 0.5,
+   "end": 0.52
   },
   {
    "text": "n",
+   "start": 0.52,
+   "end": 0.6
+  },
+  {
+   "text": " ",
    "start": 0.6,
    "end": 0.72
   },
   {
-   "text": " ",
-   "start": 0.72,
-   "end": 0.8
+   "text": "d",
+   "start": 0.76,
+   "end": 0.84
   },
   {
-   "text": "g",
-   "start": 0.8,
+   "text": "a",
+   "start": 0.84,
    "end": 0.88
   },
   {
-   "text": "r",
-   "start": 0.88,
-   "end": 0.9
-  },
-  {
-   "text": "e",
-   "start": 0.9,
-   "end": 0.96
-  },
-  {
-   "text": "e",
-   "start": 0.96,
-   "end": 1.02
-  },
-  {
-   "text": "n",
-   "start": 1.08,
-   "end": 1.16
-  },
-  {
-   "text": " ",
-   "start": 1.16,
-   "end": 1.24
-  },
-  {
-   "text": "g",
-   "start": 1.24,
-   "end": 1.3
-  },
-  {
-   "text": "r",
-   "start": 1.3,
-   "end": 1.4
-  },
-  {
-   "text": "a",
-   "start": 1.4,
-   "end": 1.44
-  },
-  {
-   "text": "s",
-   "start": 1.44,
-   "end": 1.62
-  },
-  {
-   "text": "s",
-   "start": 1.64,
-   "end": 1.72
-  },
-  {
-   "text": " ",
-   "start": 1.72,
-   "end": 1.78
-  },
-  {
-   "text": "a",
-   "start": 1.78,
-   "end": 1.8
-  },
-  {
-   "text": "n",
-   "start": 1.8,
-   "end": 1.86
-  },
-  {
-   "text": "d",
-   "start": 1.86,
-   "end": 1.96
-  },
-  {
-   "text": " ",
-   "start": 1.96,
-   "end": 2.02
-  },
-  {
-   "text": "d",
-   "start": 2.02,
-   "end": 2.1
-  },
-  {
-   "text": "a",
-   "start": 2.1,
-   "end": 2.14
-  },
-  {
    "text": "m",
-   "start": 2.14,
-   "end": 2.18
+   "start": 0.9,
+   "end": 0.92
   },
   {
    "text": "p",
-   "start": 2.24,
-   "end": 2.32
+   "start": 0.98,
+   "end": 1.04
   },
   {
    "text": " ",
-   "start": 2.32,
-   "end": 2.42
+   "start": 1.04,
+   "end": 1.12
   },
   {
    "text": "l",
-   "start": 2.42,
-   "end": 2.48
+   "start": 1.12,
+   "end": 1.18
   },
   {
    "text": "e",
-   "start": 2.48,
-   "end": 2.52
+   "start": 1.18,
+   "end": 1.22
   },
   {
    "text": "a",
-   "start": 2.52,
-   "end": 2.62
+   "start": 1.22,
+   "end": 1.28
   },
   {
    "text": "v",
-   "start": 2.62,
-   "end": 2.68
+   "start": 1.28,
+   "end": 1.34
   },
   {
    "text": "e",
-   "start": 2.68,
-   "end": 2.76
+   "start": 1.34,
+   "end": 1.42
   },
   {
    "text": "s",
-   "start": 2.76,
-   "end": 2.82
+   "start": 1.42,
+   "end": 1.46
   },
   {
    "text": " ",
-   "start": 2.82,
-   "end": 2.9
+   "start": 1.46,
+   "end": 1.5
   },
   {
    "text": "c",
-   "start": 2.9,
-   "end": 2.96
+   "start": 1.5,
+   "end": 1.52
   },
   {
    "text": "a",
-   "start": 2.96,
-   "end": 2.98
+   "start": 1.52,
+   "end": 1.58
   },
   {
-   "text": "t",
-   "start": 2.98,
-   "end": 3.06
-  },
-  {
-   "text": "c",
-   "start": 3.06,
-   "end": 3.08
-  },
-  {
-   "text": "h",
-   "start": 3.08,
-   "end": 3.14
+   "text": "n",
+   "start": 1.58,
+   "end": 1.64
   },
   {
    "text": " ",
-   "start": 3.14,
-   "end": 3.2
+   "start": 1.64,
+   "end": 1.68
+  },
+  {
+   "text": "c",
+   "start": 1.68,
+   "end": 1.74
+  },
+  {
+   "text": "a",
+   "start": 1.74,
+   "end": 1.76
+  },
+  {
+   "text": "t",
+   "start": 1.76,
+   "end": 1.82
+  },
+  {
+   "text": "c",
+   "start": 1.82,
+   "end": 1.84
+  },
+  {
+   "text": "h",
+   "start": 1.86,
+   "end": 1.9
+  },
+  {
+   "text": " ",
+   "start": 1.9,
+   "end": 1.98
   },
   {
    "text": "f",
-   "start": 3.2,
-   "end": 3.3
+   "start": 1.98,
+   "end": 2.06
   },
   {
    "text": "i",
-   "start": 3.3,
-   "end": 3.36
+   "start": 2.06,
+   "end": 2.12
   },
   {
    "text": "r",
-   "start": 3.36,
-   "end": 3.5
+   "start": 2.12,
+   "end": 2.3
   },
   {
    "text": "e",
-   "start": 3.5,
-   "end": 3.58
+   "start": 2.3,
+   "end": 2.34
   },
   {
    "text": ".",
-   "start": 3.58,
-   "end": 3.58
+   "start": 2.34,
+   "end": 2.34
+  },
+  {
+   "text": " ",
+   "start": 2.34,
+   "end": 2.34
+  },
+  {
+   "text": "S",
+   "start": 2.94,
+   "end": 2.98
+  },
+  {
+   "text": "o",
+   "start": 2.98,
+   "end": 3.02
+  },
+  {
+   "text": "m",
+   "start": 3.02,
+   "end": 3.04
+  },
+  {
+   "text": "e",
+   "start": 3.04,
+   "end": 3.12
+  },
+  {
+   "text": " ",
+   "start": 3.12,
+   "end": 3.16
+  },
+  {
+   "text": "s",
+   "start": 3.16,
+   "end": 3.22
+  },
+  {
+   "text": "c",
+   "start": 3.24,
+   "end": 3.28
+  },
+  {
+   "text": "i",
+   "start": 3.28,
+   "end": 3.32
+  },
+  {
+   "text": "e",
+   "start": 3.32,
+   "end": 3.36
+  },
+  {
+   "text": "n",
+   "start": 3.36,
+   "end": 3.44
+  },
+  {
+   "text": "t",
+   "start": 3.44,
+   "end": 3.48
+  },
+  {
+   "text": "i",
+   "start": 3.48,
+   "end": 3.52
+  },
+  {
+   "text": "s",
+   "start": 3.52,
+   "end": 3.54
+  },
+  {
+   "text": "t",
+   "start": 3.54,
+   "end": 3.62
+  },
+  {
+   "text": "s",
+   "start": 3.62,
+   "end": 3.68
+  },
+  {
+   "text": " ",
+   "start": 3.68,
+   "end": 3.74
+  },
+  {
+   "text": "t",
+   "start": 3.74,
+   "end": 3.76
+  },
+  {
+   "text": "h",
+   "start": 3.76,
+   "end": 3.8
+  },
+  {
+   "text": "i",
+   "start": 3.8,
+   "end": 3.82
+  },
+  {
+   "text": "n",
+   "start": 3.82,
+   "end": 3.88
+  },
+  {
+   "text": "k",
+   "start": 3.88,
+   "end": 3.96
+  },
+  {
+   "text": " ",
+   "start": 3.96,
+   "end": 4.019
+  },
+  {
+   "text": "g",
+   "start": 4.019,
+   "end": 4.08
+  },
+  {
+   "text": "r",
+   "start": 4.08,
+   "end": 4.1
+  },
+  {
+   "text": "e",
+   "start": 4.1,
+   "end": 4.14
+  },
+  {
+   "text": "e",
+   "start": 4.14,
+   "end": 4.2
+  },
+  {
+   "text": "n",
+   "start": 4.2,
+   "end": 4.3
+  },
+  {
+   "text": " ",
+   "start": 4.3,
+   "end": 4.36
+  },
+  {
+   "text": "g",
+   "start": 4.38,
+   "end": 4.44
+  },
+  {
+   "text": "r",
+   "start": 4.44,
+   "end": 4.5
+  },
+  {
+   "text": "a",
+   "start": 4.5,
+   "end": 4.54
+  },
+  {
+   "text": "s",
+   "start": 4.54,
+   "end": 4.66
+  },
+  {
+   "text": "s",
+   "start": 4.66,
+   "end": 4.72
+  },
+  {
+   "text": " ",
+   "start": 4.72,
+   "end": 4.78
+  },
+  {
+   "text": "c",
+   "start": 4.78,
+   "end": 4.82
+  },
+  {
+   "text": "o",
+   "start": 4.82,
+   "end": 4.86
+  },
+  {
+   "text": "u",
+   "start": 4.86,
+   "end": 4.88
+  },
+  {
+   "text": "l",
+   "start": 4.88,
+   "end": 4.94
+  },
+  {
+   "text": "d",
+   "start": 4.94,
+   "end": 5
+  },
+  {
+   "text": " ",
+   "start": 5,
+   "end": 5.08
+  },
+  {
+   "text": "t",
+   "start": 5.08,
+   "end": 5.16
+  },
+  {
+   "text": "o",
+   "start": 5.16,
+   "end": 5.2
+  },
+  {
+   "text": "o",
+   "start": 5.2,
+   "end": 5.38
+  },
+  {
+   "text": ".",
+   "start": 5.38,
+   "end": 5.38
   }
  ]
 }

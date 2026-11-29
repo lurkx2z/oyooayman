@@ -1,7 +1,7 @@
 {
  "id": "62-h39",
  "text": "Hour thirty-nine. Sixty percent.",
- "seconds": 3.11,
+ "seconds": 2.95,
  "source": "forced-alignment",
  "words": [
   {
@@ -16,13 +16,13 @@
   },
   {
    "text": "Sixty",
-   "start": 1.6,
-   "end": 1.9
+   "start": 1.58,
+   "end": 1.88
   },
   {
    "text": "percent.",
-   "start": 1.98,
-   "end": 2.48
+   "start": 1.96,
+   "end": 2.42
   }
  ],
  "characters": [
@@ -114,21 +114,21 @@
   {
    "text": " ",
    "start": 1.52,
-   "end": 1.6
+   "end": 1.64
   },
   {
    "text": "S",
-   "start": 1.6,
-   "end": 1.653
+   "start": 1.64,
+   "end": 1.68
   },
   {
    "text": "i",
-   "start": 1.653,
-   "end": 1.707
+   "start": 1.68,
+   "end": 1.72
   },
   {
    "text": "x",
-   "start": 1.707,
+   "start": 1.72,
    "end": 1.76
   },
   {
@@ -149,42 +149,42 @@
   {
    "text": "p",
    "start": 1.92,
-   "end": 2
+   "end": 1.989
   },
   {
    "text": "e",
-   "start": 2,
-   "end": 2.08
+   "start": 1.989,
+   "end": 2.057
   },
   {
    "text": "r",
-   "start": 2.08,
-   "end": 2.16
+   "start": 2.057,
+   "end": 2.126
   },
   {
    "text": "c",
-   "start": 2.16,
-   "end": 2.24
+   "start": 2.126,
+   "end": 2.194
   },
   {
    "text": "e",
-   "start": 2.24,
-   "end": 2.32
+   "start": 2.194,
+   "end": 2.263
   },
   {
    "text": "n",
-   "start": 2.32,
-   "end": 2.4
+   "start": 2.263,
+   "end": 2.331
   },
   {
    "text": "t",
-   "start": 2.4,
-   "end": 2.48
+   "start": 2.331,
+   "end": 2.4
   },
   {
    "text": ".",
-   "start": 2.48,
-   "end": 3.04
+   "start": 2.4,
+   "end": 2.88
   }
  ],
  "tts_words": [
@@ -200,13 +200,13 @@
   },
   {
    "text": "Sixty",
-   "start": 1.6,
+   "start": 1.64,
    "end": 1.84
   },
   {
    "text": "percent.",
    "start": 1.92,
-   "end": 3.04
+   "end": 2.88
   }
  ],
  "characters_forced": [
@@ -218,11 +218,11 @@
   {
    "text": "o",
    "start": 0.12,
-   "end": 0.14
+   "end": 0.16
   },
   {
    "text": "u",
-   "start": 0.14,
+   "start": 0.16,
    "end": 0.24
   },
   {
@@ -248,27 +248,27 @@
   {
    "text": "i",
    "start": 0.46,
-   "end": 0.5
+   "end": 0.48
   },
   {
    "text": "r",
-   "start": 0.5,
+   "start": 0.48,
    "end": 0.54
   },
   {
    "text": "t",
-   "start": 0.56,
+   "start": 0.54,
    "end": 0.58
   },
   {
    "text": "y",
-   "start": 0.6,
-   "end": 0.64
+   "start": 0.58,
+   "end": 0.62
   },
   {
    "text": "-",
-   "start": 0.64,
-   "end": 0.64
+   "start": 0.62,
+   "end": 0.62
   },
   {
    "text": "n",
@@ -298,17 +298,17 @@
   {
    "text": " ",
    "start": 1.06,
-   "end": 1.6
+   "end": 1.58
   },
   {
    "text": "S",
-   "start": 1.6,
-   "end": 1.64
+   "start": 1.58,
+   "end": 1.62
   },
   {
    "text": "i",
-   "start": 1.64,
-   "end": 1.72
+   "start": 1.62,
+   "end": 1.7
   },
   {
    "text": "x",
@@ -322,53 +322,53 @@
   },
   {
    "text": "y",
-   "start": 1.88,
-   "end": 1.9
+   "start": 1.86,
+   "end": 1.88
   },
   {
    "text": " ",
-   "start": 1.9,
-   "end": 1.98
+   "start": 1.88,
+   "end": 1.96
   },
   {
    "text": "p",
-   "start": 1.98,
-   "end": 2.02
+   "start": 1.96,
+   "end": 1.98
   },
   {
    "text": "e",
-   "start": 2.02,
-   "end": 2.04
+   "start": 1.98,
+   "end": 2
   },
   {
    "text": "r",
-   "start": 2.04,
-   "end": 2.16
+   "start": 2.02,
+   "end": 2.12
   },
   {
    "text": "c",
-   "start": 2.16,
-   "end": 2.24
+   "start": 2.12,
+   "end": 2.2
   },
   {
    "text": "e",
-   "start": 2.24,
-   "end": 2.26
+   "start": 2.2,
+   "end": 2.22
   },
   {
    "text": "n",
-   "start": 2.26,
-   "end": 2.3
+   "start": 2.22,
+   "end": 2.26
   },
   {
    "text": "t",
-   "start": 2.3,
-   "end": 2.48
+   "start": 2.26,
+   "end": 2.42
   },
   {
    "text": ".",
-   "start": 2.48,
-   "end": 2.48
+   "start": 2.42,
+   "end": 2.42
   }
  ]
 }

@@ -7,93 +7,93 @@
   {
    "text": "Hour",
    "start": 0.08,
-   "end": 0.3
+   "end": 0.28
   },
   {
    "text": "fifty-five.",
-   "start": 0.42,
-   "end": 1.24
+   "start": 0.4,
+   "end": 1.2
   }
  ],
  "characters": [
   {
    "text": "H",
    "start": 0,
-   "end": 0.06
+   "end": 0.04
   },
   {
    "text": "o",
-   "start": 0.06,
-   "end": 0.12
+   "start": 0.04,
+   "end": 0.08
   },
   {
    "text": "u",
-   "start": 0.12,
-   "end": 0.18
+   "start": 0.08,
+   "end": 0.12
   },
   {
    "text": "r",
-   "start": 0.18,
-   "end": 0.24
+   "start": 0.12,
+   "end": 0.16
   },
   {
    "text": " ",
-   "start": 0.24,
+   "start": 0.16,
+   "end": 0.32
+  },
+  {
+   "text": "f",
+   "start": 0.32,
    "end": 0.4
   },
   {
-   "text": "f",
-   "start": 0.4,
-   "end": 0.52
-  },
-  {
    "text": "i",
-   "start": 0.52,
-   "end": 0.55
+   "start": 0.4,
+   "end": 0.44
   },
   {
    "text": "f",
-   "start": 0.55,
-   "end": 0.58
+   "start": 0.44,
+   "end": 0.48
   },
   {
    "text": "t",
-   "start": 0.58,
-   "end": 0.61
+   "start": 0.48,
+   "end": 0.52
   },
   {
    "text": "y",
-   "start": 0.61,
-   "end": 0.64
+   "start": 0.52,
+   "end": 0.56
   },
   {
    "text": "-",
-   "start": 0.64,
-   "end": 0.768
+   "start": 0.56,
+   "end": 0.688
   },
   {
    "text": "f",
-   "start": 0.768,
-   "end": 0.896
+   "start": 0.688,
+   "end": 0.816
   },
   {
    "text": "i",
-   "start": 0.896,
-   "end": 1.024
+   "start": 0.816,
+   "end": 0.944
   },
   {
    "text": "v",
-   "start": 1.024,
-   "end": 1.152
+   "start": 0.944,
+   "end": 1.072
   },
   {
    "text": "e",
-   "start": 1.152,
-   "end": 1.28
+   "start": 1.072,
+   "end": 1.2
   },
   {
    "text": ".",
-   "start": 1.28,
+   "start": 1.2,
    "end": 1.68
   }
  ],
@@ -101,11 +101,11 @@
   {
    "text": "Hour",
    "start": 0,
-   "end": 0.24
+   "end": 0.16
   },
   {
    "text": "fifty-five.",
-   "start": 0.4,
+   "start": 0.32,
    "end": 1.68
   }
  ],
@@ -123,72 +123,72 @@
   {
    "text": "u",
    "start": 0.18,
-   "end": 0.26
+   "end": 0.24
   },
   {
    "text": "r",
-   "start": 0.26,
-   "end": 0.3
+   "start": 0.24,
+   "end": 0.28
   },
   {
    "text": " ",
-   "start": 0.3,
-   "end": 0.42
+   "start": 0.28,
+   "end": 0.4
   },
   {
    "text": "f",
-   "start": 0.42,
-   "end": 0.46
+   "start": 0.4,
+   "end": 0.44
   },
   {
    "text": "i",
-   "start": 0.46,
-   "end": 0.52
+   "start": 0.44,
+   "end": 0.46
   },
   {
    "text": "f",
-   "start": 0.52,
+   "start": 0.5,
    "end": 0.54
   },
   {
    "text": "t",
-   "start": 0.58,
-   "end": 0.64
+   "start": 0.54,
+   "end": 0.6
   },
   {
    "text": "y",
-   "start": 0.64,
-   "end": 0.66
+   "start": 0.62,
+   "end": 0.64
   },
   {
    "text": "-",
-   "start": 0.66,
-   "end": 0.66
+   "start": 0.64,
+   "end": 0.64
   },
   {
    "text": "f",
-   "start": 0.78,
-   "end": 0.88
+   "start": 0.76,
+   "end": 0.86
   },
   {
    "text": "i",
-   "start": 0.88,
+   "start": 0.86,
    "end": 0.94
   },
   {
    "text": "v",
    "start": 0.94,
-   "end": 1.06
+   "end": 1.04
   },
   {
    "text": "e",
-   "start": 1.06,
-   "end": 1.24
+   "start": 1.04,
+   "end": 1.2
   },
   {
    "text": ".",
-   "start": 1.24,
-   "end": 1.24
+   "start": 1.2,
+   "end": 1.2
   }
  ]
 }

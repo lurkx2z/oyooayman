@@ -1,33 +1,33 @@
 {
  "id": "45-insects",
  "text": "Dragonflies had wings seventy centimetres wide. Millipedes were longer than a person.",
- "seconds": 6.3,
+ "seconds": 6.22,
  "source": "forced-alignment",
  "words": [
   {
    "text": "Dragonflies",
    "start": 0.08,
-   "end": 0.8
+   "end": 0.76
   },
   {
    "text": "had",
-   "start": 0.86,
-   "end": 1.02
+   "start": 0.82,
+   "end": 0.98
   },
   {
    "text": "wings",
-   "start": 1.1,
-   "end": 1.46
+   "start": 1.04,
+   "end": 1.42
   },
   {
    "text": "seventy",
-   "start": 1.58,
-   "end": 1.94
+   "start": 1.54,
+   "end": 1.9
   },
   {
    "text": "centimetres",
-   "start": 2.1,
-   "end": 2.64
+   "start": 2.06,
+   "end": 2.7
   },
   {
    "text": "wide.",
@@ -41,28 +41,28 @@
   },
   {
    "text": "were",
-   "start": 4.38,
-   "end": 4.52
+   "start": 4.4,
+   "end": 4.54
   },
   {
    "text": "longer",
    "start": 4.6,
-   "end": 4.92
+   "end": 4.94
   },
   {
    "text": "than",
-   "start": 4.96,
-   "end": 5.06
+   "start": 4.98,
+   "end": 5.08
   },
   {
    "text": "a",
-   "start": 5.1,
-   "end": 5.18
+   "start": 5.12,
+   "end": 5.2
   },
   {
    "text": "person.",
    "start": 5.26,
-   "end": 5.78
+   "end": 5.72
   }
  ],
  "characters": [
@@ -99,81 +99,81 @@
   {
    "text": "f",
    "start": 0.4,
-   "end": 0.48
+   "end": 0.464
   },
   {
    "text": "l",
-   "start": 0.48,
-   "end": 0.56
+   "start": 0.464,
+   "end": 0.528
   },
   {
    "text": "i",
-   "start": 0.56,
-   "end": 0.64
+   "start": 0.528,
+   "end": 0.592
   },
   {
    "text": "e",
-   "start": 0.64,
-   "end": 0.72
+   "start": 0.592,
+   "end": 0.656
   },
   {
    "text": "s",
+   "start": 0.656,
+   "end": 0.72
+  },
+  {
+   "text": " ",
    "start": 0.72,
    "end": 0.8
   },
   {
-   "text": " ",
-   "start": 0.8,
-   "end": 0.92
-  },
-  {
    "text": "h",
-   "start": 0.92,
-   "end": 0.96
+   "start": 0.8,
+   "end": 0.853
   },
   {
    "text": "a",
-   "start": 0.96,
-   "end": 1
+   "start": 0.853,
+   "end": 0.907
   },
   {
    "text": "d",
-   "start": 1,
+   "start": 0.907,
+   "end": 0.96
+  },
+  {
+   "text": " ",
+   "start": 0.96,
    "end": 1.04
   },
   {
-   "text": " ",
-   "start": 1.04,
-   "end": 1.173
-  },
-  {
    "text": "w",
-   "start": 1.173,
-   "end": 1.307
+   "start": 1.04,
+   "end": 1.2
   },
   {
    "text": "i",
-   "start": 1.307,
-   "end": 1.34
+   "start": 1.2,
+   "end": 1.24
   },
   {
    "text": "n",
-   "start": 1.34,
-   "end": 1.373
+   "start": 1.24,
+   "end": 1.28
   },
   {
    "text": "g",
-   "start": 1.373,
-   "end": 1.407
+   "start": 1.28,
+   "end": 1.32
   },
   {
    "text": "s",
-   "start": 1.407,
-   "end": 1.44
+   "start": 1.32,
+   "end": 1.36
   },
   {
    "text": " ",
-   "start": 1.44,
+   "start": 1.36,
    "end": 1.52
   },
   {
@@ -189,51 +189,51 @@
   {
    "text": "v",
    "start": 1.68,
-   "end": 1.74
+   "end": 1.72
   },
   {
    "text": "e",
-   "start": 1.74,
-   "end": 1.8
+   "start": 1.72,
+   "end": 1.76
   },
   {
    "text": "n",
-   "start": 1.8,
-   "end": 1.86
+   "start": 1.76,
+   "end": 1.8
   },
   {
    "text": "t",
-   "start": 1.86,
-   "end": 1.92
+   "start": 1.8,
+   "end": 1.84
   },
   {
    "text": "y",
+   "start": 1.84,
+   "end": 1.92
+  },
+  {
+   "text": " ",
    "start": 1.92,
    "end": 2
   },
   {
-   "text": " ",
-   "start": 2,
-   "end": 2.08
-  },
-  {
    "text": "c",
-   "start": 2.08,
-   "end": 2.12
+   "start": 2,
+   "end": 2.06
   },
   {
    "text": "e",
-   "start": 2.12,
-   "end": 2.16
+   "start": 2.06,
+   "end": 2.12
   },
   {
    "text": "n",
-   "start": 2.16,
-   "end": 2.2
+   "start": 2.12,
+   "end": 2.18
   },
   {
    "text": "t",
-   "start": 2.2,
+   "start": 2.18,
    "end": 2.24
   },
   {
@@ -359,26 +359,26 @@
   {
    "text": " ",
    "start": 4.32,
-   "end": 4.44
+   "end": 4.4
   },
   {
    "text": "w",
-   "start": 4.44,
-   "end": 4.47
+   "start": 4.4,
+   "end": 4.44
   },
   {
    "text": "e",
-   "start": 4.47,
-   "end": 4.5
+   "start": 4.44,
+   "end": 4.48
   },
   {
    "text": "r",
-   "start": 4.5,
-   "end": 4.53
+   "start": 4.48,
+   "end": 4.52
   },
   {
    "text": "e",
-   "start": 4.53,
+   "start": 4.52,
    "end": 4.56
   },
   {
@@ -409,36 +409,36 @@
   {
    "text": "e",
    "start": 4.8,
-   "end": 4.84
-  },
-  {
-   "text": "r",
-   "start": 4.84,
    "end": 4.88
   },
   {
-   "text": " ",
+   "text": "r",
    "start": 4.88,
    "end": 4.96
   },
   {
-   "text": "t",
+   "text": " ",
    "start": 4.96,
-   "end": 4.98
-  },
-  {
-   "text": "h",
-   "start": 4.98,
    "end": 5
   },
   {
-   "text": "a",
+   "text": "t",
    "start": 5,
+   "end": 5.01
+  },
+  {
+   "text": "h",
+   "start": 5.01,
    "end": 5.02
   },
   {
-   "text": "n",
+   "text": "a",
    "start": 5.02,
+   "end": 5.03
+  },
+  {
+   "text": "n",
+   "start": 5.03,
    "end": 5.04
   },
   {
@@ -449,73 +449,73 @@
   {
    "text": "a",
    "start": 5.2,
-   "end": 5.547
+   "end": 5.52
   },
   {
    "text": " ",
-   "start": 5.547,
-   "end": 5.893
+   "start": 5.52,
+   "end": 5.84
   },
   {
    "text": "p",
-   "start": 5.893,
-   "end": 5.951
+   "start": 5.84,
+   "end": 5.893
   },
   {
    "text": "e",
-   "start": 5.951,
-   "end": 6.009
+   "start": 5.893,
+   "end": 5.947
   },
   {
    "text": "r",
-   "start": 6.009,
-   "end": 6.067
+   "start": 5.947,
+   "end": 6
   },
   {
    "text": "s",
-   "start": 6.067,
-   "end": 6.124
+   "start": 6,
+   "end": 6.053
   },
   {
    "text": "o",
-   "start": 6.124,
-   "end": 6.182
+   "start": 6.053,
+   "end": 6.107
   },
   {
    "text": "n",
-   "start": 6.182,
-   "end": 6.24
+   "start": 6.107,
+   "end": 6.16
   },
   {
    "text": ".",
-   "start": 6.24,
-   "end": 6.32
+   "start": 6.16,
+   "end": 6.24
   }
  ],
  "tts_words": [
   {
    "text": "Dragonflies",
    "start": 0,
-   "end": 0.8
+   "end": 0.72
   },
   {
    "text": "had",
-   "start": 0.92,
-   "end": 1.04
+   "start": 0.8,
+   "end": 0.96
   },
   {
    "text": "wings",
-   "start": 1.173,
-   "end": 1.44
+   "start": 1.04,
+   "end": 1.36
   },
   {
    "text": "seventy",
    "start": 1.52,
-   "end": 2
+   "end": 1.92
   },
   {
    "text": "centimetres",
-   "start": 2.08,
+   "start": 2,
    "end": 2.72
   },
   {
@@ -530,28 +530,28 @@
   },
   {
    "text": "were",
-   "start": 4.44,
+   "start": 4.4,
    "end": 4.56
   },
   {
    "text": "longer",
    "start": 4.68,
-   "end": 4.88
+   "end": 4.96
   },
   {
    "text": "than",
-   "start": 4.96,
+   "start": 5,
    "end": 5.04
   },
   {
    "text": "a",
    "start": 5.2,
-   "end": 5.547
+   "end": 5.52
   },
   {
    "text": "person.",
-   "start": 5.893,
-   "end": 6.32
+   "start": 5.84,
+   "end": 6.24
   }
  ],
  "characters_forced": [
@@ -577,147 +577,147 @@
   },
   {
    "text": "o",
-   "start": 0.32,
+   "start": 0.3,
    "end": 0.36
   },
   {
    "text": "n",
    "start": 0.36,
-   "end": 0.48
+   "end": 0.44
   },
   {
    "text": "f",
-   "start": 0.48,
-   "end": 0.52
+   "start": 0.44,
+   "end": 0.5
   },
   {
    "text": "l",
-   "start": 0.52,
-   "end": 0.58
+   "start": 0.5,
+   "end": 0.56
   },
   {
    "text": "i",
-   "start": 0.6,
-   "end": 0.64
+   "start": 0.58,
+   "end": 0.62
   },
   {
    "text": "e",
-   "start": 0.64,
+   "start": 0.62,
+   "end": 0.72
+  },
+  {
+   "text": "s",
+   "start": 0.72,
    "end": 0.76
   },
   {
-   "text": "s",
-   "start": 0.76,
-   "end": 0.8
-  },
-  {
    "text": " ",
-   "start": 0.8,
-   "end": 0.86
+   "start": 0.76,
+   "end": 0.82
   },
   {
    "text": "h",
-   "start": 0.86,
-   "end": 0.9
+   "start": 0.82,
+   "end": 0.86
   },
   {
    "text": "a",
-   "start": 0.9,
-   "end": 0.96
+   "start": 0.86,
+   "end": 0.92
   },
   {
    "text": "d",
-   "start": 0.96,
-   "end": 1.02
+   "start": 0.92,
+   "end": 0.98
   },
   {
    "text": " ",
-   "start": 1.02,
-   "end": 1.1
+   "start": 0.98,
+   "end": 1.04
   },
   {
    "text": "w",
-   "start": 1.1,
-   "end": 1.14
+   "start": 1.04,
+   "end": 1.08
   },
   {
    "text": "i",
-   "start": 1.14,
-   "end": 1.18
+   "start": 1.08,
+   "end": 1.12
   },
   {
    "text": "n",
-   "start": 1.18,
-   "end": 1.26
+   "start": 1.12,
+   "end": 1.22
   },
   {
    "text": "g",
-   "start": 1.26,
-   "end": 1.3
+   "start": 1.22,
+   "end": 1.24
   },
   {
    "text": "s",
-   "start": 1.3,
-   "end": 1.46
+   "start": 1.24,
+   "end": 1.42
   },
   {
    "text": " ",
-   "start": 1.46,
-   "end": 1.58
+   "start": 1.42,
+   "end": 1.54
   },
   {
    "text": "s",
-   "start": 1.58,
-   "end": 1.64
+   "start": 1.54,
+   "end": 1.6
   },
   {
    "text": "e",
-   "start": 1.64,
-   "end": 1.72
+   "start": 1.6,
+   "end": 1.68
   },
   {
    "text": "v",
-   "start": 1.72,
-   "end": 1.74
+   "start": 1.68,
+   "end": 1.7
   },
   {
    "text": "e",
-   "start": 1.74,
-   "end": 1.76
+   "start": 1.7,
+   "end": 1.72
   },
   {
    "text": "n",
-   "start": 1.76,
-   "end": 1.82
+   "start": 1.72,
+   "end": 1.8
   },
   {
    "text": "t",
-   "start": 1.82,
-   "end": 1.92
+   "start": 1.8,
+   "end": 1.88
   },
   {
    "text": "y",
-   "start": 1.92,
-   "end": 1.94
+   "start": 1.88,
+   "end": 1.9
   },
   {
    "text": " ",
-   "start": 1.94,
-   "end": 2.1
+   "start": 1.9,
+   "end": 2.06
   },
   {
    "text": "c",
-   "start": 2.1,
-   "end": 2.14
+   "start": 2.06,
+   "end": 2.12
   },
   {
    "text": "e",
-   "start": 2.14,
-   "end": 2.18
+   "start": 2.12,
+   "end": 2.14
   },
   {
    "text": "n",
-   "start": 2.18,
+   "start": 2.14,
    "end": 2.22
   },
   {
@@ -728,41 +728,41 @@
   {
    "text": "i",
    "start": 2.26,
-   "end": 2.32
+   "end": 2.34
   },
   {
    "text": "m",
-   "start": 2.32,
-   "end": 2.38
+   "start": 2.34,
+   "end": 2.4
   },
   {
    "text": "e",
-   "start": 2.38,
-   "end": 2.44
+   "start": 2.4,
+   "end": 2.46
   },
   {
    "text": "t",
    "start": 2.46,
-   "end": 2.48
+   "end": 2.5
   },
   {
    "text": "r",
-   "start": 2.48,
-   "end": 2.54
+   "start": 2.5,
+   "end": 2.56
   },
   {
    "text": "e",
-   "start": 2.54,
-   "end": 2.56
+   "start": 2.56,
+   "end": 2.62
   },
   {
    "text": "s",
    "start": 2.62,
-   "end": 2.64
+   "end": 2.7
   },
   {
    "text": " ",
-   "start": 2.64,
+   "start": 2.7,
    "end": 2.78
   },
   {
@@ -778,11 +778,11 @@
   {
    "text": "d",
    "start": 3.02,
-   "end": 3.16
+   "end": 3.14
   },
   {
    "text": "e",
-   "start": 3.16,
+   "start": 3.14,
    "end": 3.2
   },
   {
@@ -793,7 +793,7 @@
   {
    "text": " ",
    "start": 3.2,
-   "end": 3.7
+   "end": 3.2
   },
   {
    "text": "M",
@@ -802,7 +802,7 @@
   },
   {
    "text": "i",
-   "start": 3.74,
+   "start": 3.76,
    "end": 3.78
   },
   {
@@ -822,17 +822,17 @@
   },
   {
    "text": "p",
-   "start": 3.96,
-   "end": 4
+   "start": 3.98,
+   "end": 4.059
   },
   {
    "text": "e",
-   "start": 4,
-   "end": 4.14
+   "start": 4.059,
+   "end": 4.16
   },
   {
    "text": "d",
-   "start": 4.18,
+   "start": 4.16,
    "end": 4.24
   },
   {
@@ -848,31 +848,31 @@
   {
    "text": " ",
    "start": 4.34,
-   "end": 4.38
+   "end": 4.4
   },
   {
    "text": "w",
-   "start": 4.38,
-   "end": 4.4
+   "start": 4.4,
+   "end": 4.42
   },
   {
    "text": "e",
    "start": 4.42,
-   "end": 4.44
-  },
-  {
-   "text": "r",
-   "start": 4.44,
    "end": 4.46
   },
   {
-   "text": "e",
+   "text": "r",
    "start": 4.46,
-   "end": 4.52
+   "end": 4.48
+  },
+  {
+   "text": "e",
+   "start": 4.48,
+   "end": 4.54
   },
   {
    "text": " ",
-   "start": 4.52,
+   "start": 4.54,
    "end": 4.6
   },
   {
@@ -893,56 +893,56 @@
   {
    "text": "g",
    "start": 4.78,
-   "end": 4.82
+   "end": 4.84
   },
   {
    "text": "e",
    "start": 4.84,
-   "end": 4.88
+   "end": 4.9
   },
   {
    "text": "r",
-   "start": 4.88,
-   "end": 4.92
+   "start": 4.9,
+   "end": 4.94
   },
   {
    "text": " ",
-   "start": 4.92,
-   "end": 4.96
-  },
-  {
-   "text": "t",
-   "start": 4.96,
+   "start": 4.94,
    "end": 4.98
   },
   {
-   "text": "h",
+   "text": "t",
    "start": 4.98,
+   "end": 5
+  },
+  {
+   "text": "h",
+   "start": 5,
    "end": 5
   },
   {
    "text": "a",
    "start": 5,
-   "end": 5.02
+   "end": 5.04
   },
   {
    "text": "n",
-   "start": 5.02,
-   "end": 5.06
+   "start": 5.04,
+   "end": 5.08
   },
   {
    "text": " ",
-   "start": 5.06,
-   "end": 5.1
+   "start": 5.08,
+   "end": 5.12
   },
   {
    "text": "a",
-   "start": 5.1,
-   "end": 5.18
+   "start": 5.12,
+   "end": 5.2
   },
   {
    "text": " ",
-   "start": 5.18,
+   "start": 5.2,
    "end": 5.26
   },
   {
@@ -958,27 +958,27 @@
   {
    "text": "r",
    "start": 5.38,
-   "end": 5.52
+   "end": 5.5
   },
   {
    "text": "s",
-   "start": 5.52,
-   "end": 5.58
+   "start": 5.5,
+   "end": 5.56
   },
   {
    "text": "o",
-   "start": 5.58,
-   "end": 5.7
+   "start": 5.56,
+   "end": 5.66
   },
   {
    "text": "n",
-   "start": 5.7,
-   "end": 5.78
+   "start": 5.66,
+   "end": 5.72
   },
   {
    "text": ".",
-   "start": 5.78,
-   "end": 5.78
+   "start": 5.72,
+   "end": 5.72
   }
  ]
 }

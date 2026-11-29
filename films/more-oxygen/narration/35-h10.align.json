@@ -1,94 +1,94 @@
 {
  "id": "35-h10",
  "text": "Hour ten.",
- "seconds": 1.25,
+ "seconds": 1.33,
  "source": "forced-alignment",
  "words": [
   {
    "text": "Hour",
-   "start": 0.1,
+   "start": 0.04,
    "end": 0.3
   },
   {
    "text": "ten.",
-   "start": 0.4,
-   "end": 0.74
+   "start": 0.42,
+   "end": 0.8
   }
  ],
  "characters": [
   {
    "text": "H",
    "start": 0,
-   "end": 0.08
+   "end": 0.06
   },
   {
    "text": "o",
-   "start": 0.08,
-   "end": 0.16
+   "start": 0.06,
+   "end": 0.12
   },
   {
    "text": "u",
-   "start": 0.16,
-   "end": 0.24
+   "start": 0.12,
+   "end": 0.18
   },
   {
    "text": "r",
-   "start": 0.24,
-   "end": 0.32
+   "start": 0.18,
+   "end": 0.24
   },
   {
    "text": " ",
-   "start": 0.32,
-   "end": 0.52
+   "start": 0.24,
+   "end": 0.4
   },
   {
    "text": "t",
-   "start": 0.52,
-   "end": 0.587
+   "start": 0.4,
+   "end": 0.533
   },
   {
    "text": "e",
-   "start": 0.587,
-   "end": 0.653
+   "start": 0.533,
+   "end": 0.667
   },
   {
    "text": "n",
-   "start": 0.653,
-   "end": 0.72
+   "start": 0.667,
+   "end": 0.8
   },
   {
    "text": ".",
-   "start": 0.72,
-   "end": 1.2
+   "start": 0.8,
+   "end": 1.28
   }
  ],
  "tts_words": [
   {
    "text": "Hour",
    "start": 0,
-   "end": 0.32
+   "end": 0.24
   },
   {
    "text": "ten.",
-   "start": 0.52,
-   "end": 1.2
+   "start": 0.4,
+   "end": 1.28
   }
  ],
  "characters_forced": [
   {
    "text": "H",
-   "start": 0.1,
-   "end": 0.14
+   "start": 0.04,
+   "end": 0.12
   },
   {
    "text": "o",
-   "start": 0.14,
-   "end": 0.16
+   "start": 0.12,
+   "end": 0.18
   },
   {
    "text": "u",
-   "start": 0.16,
-   "end": 0.24
+   "start": 0.18,
+   "end": 0.26
   },
   {
    "text": "r",
@@ -98,27 +98,27 @@
   {
    "text": " ",
    "start": 0.3,
-   "end": 0.36
+   "end": 0.38
   },
   {
    "text": "t",
-   "start": 0.4,
-   "end": 0.5
+   "start": 0.42,
+   "end": 0.52
   },
   {
    "text": "e",
-   "start": 0.5,
-   "end": 0.56
+   "start": 0.52,
+   "end": 0.58
   },
   {
    "text": "n",
-   "start": 0.56,
-   "end": 0.74
+   "start": 0.58,
+   "end": 0.8
   },
   {
    "text": ".",
-   "start": 0.74,
-   "end": 0.74
+   "start": 0.8,
+   "end": 0.8
   }
  ]
 }
