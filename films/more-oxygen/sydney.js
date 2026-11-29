@@ -323,7 +323,8 @@ OX_SETS.sydney = (app) => {
     stars.material.opacity = (1 - day) * (1 - smoke) * 0.9;
     // the sun's disc: big and red through the smoke near the horizon
     const sdV = new THREE.Vector3(sd[0], sd[1], sd[2]); sunDisc.position.copy(cam.position).addScaledVector(sdV, 30000); sunDisc.lookAt(cam.position);
-    sunDisc.scale.setScalar(30000 * 0.0047 * (1 + 0.3 * low)); sunDisc.material.color.copy(redCol).multiplyScalar((1.1 + 2 * (1 - smoke)) * (1 - 0.6 * low));   // (low through smoke: a deep red disc, not a white one) sunDisc.material.opacity = MathX.smooth(el, -1.2, 0.6) * (1 - 0.55 * smoke * (1 - low));
+    sunDisc.scale.setScalar(30000 * 0.0047 * (1 + 0.3 * low)); sunDisc.material.color.copy(redCol).multiplyScalar((1.1 + 2 * (1 - smoke)) * (1 - 0.6 * low));
+    sunDisc.material.opacity = MathX.smooth(el, -1.2, 0.6) * (1 - 0.55 * smoke * (1 - low));   // (low through smoke: a deep red disc, not a white one)
     sunDisc.visible = el > -1.5;
     // the sea
     const U = sea.U; U.uT.value = t; U.uZen.value.copy(zen); U.uHor.value.copy(hor); U.uSun.value.copy(sdV); U.uSunCol.value.copy(redCol).multiplyScalar(day); U.uLight.value = 0.05 + 0.95 * day;

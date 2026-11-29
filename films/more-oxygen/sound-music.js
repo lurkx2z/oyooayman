@@ -14,12 +14,14 @@
      hours 10–13   the wharf; Black Summer (held, solemn); sunset: wide and sad; the bridge, the Opera House's tiles in
                    bells; out to sea
      hours 14–19   night: the swamp 300 million years ago (low, eerie); space: high and slow; lightning in bells; the
-                   Amazon, Siberia, Canada: three hits
+                   Amazon, Africa, India: three hits
      hours 20–28   a red sunrise; Bondi; plastic burns; the city burning: the heaviest drive so far
      hours 29–38   half the air: the piano alone; the night passes in a ticking pulse and the endless rise
      hours 39–47   Apollo 1 (strings only, no drums); "good news": major, high; Everest
-     hours 48–73   it hurts to breathe (low, close); every continent; ships burning
-     hours 74–79   ash like snow (bells falling); one hundred percent; the torch; the lighter: everything stops; one bell
+     hours 48–73   it hurts to breathe (low, close); every continent (the big drive); the sealed places (a submarine,
+                   the space station: thin and high); ships burning
+     hours 74–79   ash like snow (bells falling); one hundred percent; the torch (the drive runs on to the lighter);
+                   the lighter: everything stops; one bell
                    on the question; cut on the last frame
    ===================================================================== */
 

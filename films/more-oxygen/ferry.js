@@ -209,7 +209,7 @@ function oxFerryFrame(set, t, shot) {
   const F = oxFerryAt(t, shot), G = set.ferry.G;
   G.position.set(F.x, F.y, F.z); G.rotation.set(0, 0, 0); G.rotation.order = 'YXZ'; G.rotation.set(F.pitch, F.yaw, F.roll); G.updateMatrixWorld(true);
   set.ferry.gang.visible = F.h0 < 11.32;
-  const L = set.light(t, sh);
+  const L = set.light(t, mode === 'redSun' ? oxH(t) : sh);   // (the red sun: the true hour, so it has cleared the horizon by 6 AM)
   set.ferry.winM.emissiveIntensity = 0.8 * L.night + 0.1; set.ferry.lampM.emissiveIntensity = (mode === 'moth' ? 0.35 : 3) * L.night; set.ferry.deckLight.intensity = 9 * L.night;
   // ---- the people
   set.people.forEach(({ P, s, i }) => { const y = s[2] ? OX_UPPER : OX_DECK; P.root.position.set(s[1], y, s[3]); P.root.rotation.set(0, s[4], 0); P.apply(oxFerryPose(s, i, t, sh, mode)); P.root.visible = !(sh < 11.3 && (s[6] === 'rail' || s[6] === 'bench') && i % 2) && !((i === 4 || i === 0) && /lighter|open|question/i.test(mode)); });

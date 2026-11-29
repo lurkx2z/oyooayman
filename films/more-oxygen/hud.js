@@ -254,7 +254,7 @@ const OX_DIA = (() => {
       s += tx(1280, 240, 40, 'b', 'THE AIR NOW');
       s += air(u, 1300, 280, 10, 100, 100, 0, 40, 10, 0.1, 1.0);
       s += op(K(u, 1.0, 1.5), tx(1280, 836, 40, 'b', hl('100 %', O2C) + ' OXYGEN'));
-      s += op(K(u, 2.6, 3.2), tx(1820, 876, 26, 's', 'THE SAME AS INSIDE APOLLO 1', 'end'));
+      s += op(K(u, 2.6, 3.2), tx(1820, 876, 26, 's', 'ALMOST THE SAME AS INSIDE APOLLO 1', 'end'));
       return s;
     },
     // a gas flame: in air, in pure oxygen
@@ -271,7 +271,7 @@ const OX_DIA = (() => {
     question: (u) => {
       const k = K(u, 0.15, 0.6), a = K(u, 2.6, 3.2);
       return op(k, `<rect x="0" y="0" width="1920" height="1080" fill="rgba(0,0,0,${f2(0.32 * k + 0.4 * a)})"/>${tx(80, 478, 110, 'b', 'WOULD YOU')}${tx(80, 600, 110, 'b', hl('JUMP?', RED))}`)
-        + op(a, tx(960, 930, 30, 'w', 'THE ONE MADE-UP RULE: OXYGEN RISES 1 % AN HOUR AND NEVER STOPS', 'middle')
+        + op(a, tx(960, 930, 30, 'w', 'THE ONE MADE-UP RULE: OXYGEN RISES 1 % AN HOUR UNTIL THE AIR IS PURE OXYGEN', 'middle')
           + tx(960, 974, 26, 's', 'EVERYTHING ELSE FOLLOWS REAL CHEMISTRY · REAL AIR HAS STAYED NEAR 21 % FOR MILLIONS OF YEARS', 'middle'));
     },
   };
