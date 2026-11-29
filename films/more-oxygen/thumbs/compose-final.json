@@ -1,0 +1,2 @@
+[{"beauty":"frames/H3.jpg","mask":"frames/H3_m.jpg","fb":{"cx":400,"cy":490,"R":285,"seed":3},"opt":{"sky":0.6,"warm":0.5,"con":1.18},"out":"thumbnail-1-fireball.jpg","text":["100%","OXYGEN","NORMAL AIR: 21%"]},
+ {"beauty":"frames/X1.jpg","mask":"frames/X1_m.jpg","fb":{"cx":400,"cy":360,"R":250,"seed":5},"opt":{"sky":0.35,"warm":0.5,"con":1.15,"crop":[150,70,1174,646]},"out":"thumbnail-2-barbecue.jpg","text":["25%","OXYGEN","NORMAL AIR: 21%"]}]

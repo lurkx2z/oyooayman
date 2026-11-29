@@ -254,6 +254,15 @@ Everything is procedural, so there are no models, images or sound files to downl
 > over your café, Los Angeles, Mexico City, the Hoover Dam, Seattle, Tokyo, Dubai and Istanbul go too, and from space
 > the Earth looks like it is cracking open. The energy table, the sources and the review log:
 > [`films/earthquakes-stronger/PLAN.md`](films/earthquakes-stronger/PLAN.md).
+>
+> ***What If You Breathed 1% More Oxygen Every Hour?*** — open `more-oxygen.html` (16:9, narrated, 9:25), the third
+> film in the new recipe. From Saturday morning at a barbecue in a Sydney backyard that backs onto the bush, the air's
+> oxygen goes up one percentage point every hour (21 % to 100 % by Tuesday afternoon) and never stops. A candle, a match,
+> the barbecue's whoomp (25 %), a wool rug, the gum trees, firefighters who can't get close (their suits burn above about
+> 30 %), the last ferry under the Harbour Bridge at sunset, the Opera House's tiles, a night at sea, the Carboniferous,
+> the Earth glowing from space, Apollo 1, Everest, every continent burning, ash like snow; at 100 % someone on deck
+> finds a lighter. It opens on that lighter. The story by hour and the sources: [`films/more-oxygen/PLAN.md`](films/more-oxygen/PLAN.md)
+> and [`EPISODE_REPORT.md`](films/more-oxygen/EPISODE_REPORT.md) (with the click-through diagnosis and title options).
 
 | Time | Beat |
 |---|---|
