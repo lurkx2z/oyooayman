@@ -133,7 +133,7 @@ const OX_DIA = (() => {
       L.forEach(([n, v, col], i) => { const k = K(u, 0.6 + i * 1.2, 1.3 + i * 1.2), h = H * v / m * k, x = 1300 + i * 260;
         s += bar(x, y0 - h, 180, h, col, 1, 16) + op(k, tx(x + 90, y0 - h - 22, 44, 'b', (i ? '1.7' : '1') + '×', 'middle') + tx(x + 90, y0 + 40, 30, 's', n, 'middle')); });
       s += op(K(u, 3.4, 4.0), tx(1525, 816, 34, 'b', hl('+70 %', RED) + ' FOR EVERY 1 %', 'middle'));
-      s += op(K(u, 5.0, 5.6), tx(1820, 330, 28, 'w', `NOW: ${Math.floor(oxO2(oxH(t)))} %`, 'end'));
+      s += op(K(u, 5.0, 5.6), tx(1220, 318, 30, 'w', hl(`NOW: ${Math.floor(oxO2(oxH(t)))} %`)));
       return s;
     },
     // the firefighters' suits: the oxygen index

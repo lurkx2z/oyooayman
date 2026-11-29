@@ -100,7 +100,8 @@ class OxAudio extends AudioEngine {
     return [OX, OXN.clips.map((c) => [c.id, c.hash, c.start, c.seconds, c.gainDb]), window.OX_MIX, Object.values(OXX).map(String).join(''),
       OxFx.toString(), Object.getOwnPropertyNames(OxFx.prototype).map((k) => String(OxFx.prototype[k])).join(''),
       Object.values(OX_SOUND).flat().map((b) => b.name + b.fn).join(''), fns([oxSpeechWindows, oxDuckDb, oxBeat, oxDynDb, oxDynKeys, oxLimit, OxAudio, oxH, oxO2, oxClockParts]),
-      OX_SHOTS.map((s) => [s.id, s.set, s.mode, s.t0, s.t1, s.h]), (window.OX_SOUND_FNS || []).map(String).join(''), window.OX_THEME || null];
+      OX_SHOTS.map((s) => [s.id, s.set, s.mode, s.t0, s.t1, s.h]), (typeof OX_SOUND_FNS !== 'undefined' ? OX_SOUND_FNS : []).map(String).join(''), window.OX_THEME || null,
+      OX_YT, OX_YC, OX_YF.flares];   // (the yard's event times: the score and the effects hit them)
   }
   // AudioEngine's fingerprint, with every number rounded to 7 significant digits: browsers' Math.exp/sin/acosh… can
   // differ in the last bit (Safari, Firefox), and then the baked copy was refused and the whole soundtrack rendered

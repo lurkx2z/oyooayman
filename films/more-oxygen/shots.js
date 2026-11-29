@@ -82,7 +82,7 @@ const OX_SHOTS = [];
     ['L1', 'sydney', 'sunsetWide', 171.8],
     ['L2', 'sydney', 'boardRun', 174.6],
     ['L3', 'sydney', 'ferryLeave', 177.3],
-    ['L4', 'sydney', 'bridgeUnder', 179.6],
+    ['L4', 'sydney', 'bridgeUnder', 179.6, { h: 12.0 }],   // (the ferry 300 m before the bridge: it fills the sky ahead)
     ['L5', 'sydney', 'bridgeWide', 181.8],
     ['L6', 'sydney', 'operaWide', 185.4],
     ['L7', 'sydney', 'operaTiles', 188.6, { dia: 'tiles' }],

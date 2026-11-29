@@ -89,7 +89,8 @@ OX_SETS.globe = (app) => {
     day55: (u) => view(lerpV(L(-20, 120, 3.4), L(-20, 110, 3.3), u / 3)),
     continents: (u) => view(lerpV(L(-5, 60, 3.6), L(10, 10, 3.6), u / 6.2)),
     continents2: (u) => view(lerpV(L(-40, -40, 3.6), L(-62, -70, 3.5), u / 6)),
-    iss: (u) => { const ip = iss.position; return { p: ip.clone().add(new THREE.Vector3(0.012, 0.004, 0.016)), at: ip.clone().multiplyScalar(0.985), fov: 42, near: 0.001 }; },
+    iss: (u) => { const ip = iss.position, r = ip.clone().normalize(), s = new THREE.Vector3().crossVectors(r, new THREE.Vector3(0, 1, 0)).normalize(), f = new THREE.Vector3().crossVectors(s, r);
+      return { p: ip.clone().addScaledVector(r, 0.005).addScaledVector(s, 0.017 - 0.0015 * u).addScaledVector(f, 0.006), at: ip.clone().addScaledVector(r, -0.004), fov: 40, near: 0.0005 }; },
   };
   const set = { scene, camera: cam, X: {} };
   set.frame = (t, shot) => {

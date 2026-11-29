@@ -288,7 +288,7 @@ OX_SETS.sydney = (app) => {
   const land = new THREE.Mesh(landG, landM); land.receiveShadow = true; scene.add(land);
   const sea = oxSea(scene);
   const bridge = oxHarbourBridge(scene), opera = oxOperaHouse(scene), city = oxCity(scene), subs = oxSuburbs(scene), bondi = oxBondi(scene);
-  const ship = oxShip(scene); ship.position.set(12800, 0, 900); ship.rotation.y = 0.5;
+  const ship = oxShip(scene); ship.position.set(12800, 0, 900); ship.rotation.y = -1.0;   // (broadside to the ferry)
   // the wharf (a timber jetty and its shelter on the north shore, west of the bridge)
   const wharf = new THREE.Group(); wharf.position.set(-1900, 0, -900); scene.add(wharf);
   { const tm = oxStd('#7a6248', 0.85), dark = oxStd('#3a3026', 0.9);
@@ -318,7 +318,7 @@ OX_SETS.sydney = (app) => {
     const hor = new THREE.Color('#cfe0ee').lerp(new THREE.Color('#d6955a'), smoke).lerp(new THREE.Color('#ff7a3a'), low * 0.6).multiplyScalar(0.1 + 0.9 * day).add(new THREE.Color('#3a1808').multiplyScalar(burning * (1 - day)));
     sky.material.uniforms.a.value.copy(zen); sky.material.uniforms.b.value.copy(hor); sky.material.uniforms.c.value.copy(hor).multiplyScalar(0.5);
     sky.material.uniforms.sd.value.set(sd[0], sd[1], sd[2]); sky.material.uniforms.sc.value.copy(sunCol).multiplyScalar(day * (1 - 0.5 * smoke));
-    scene.fog.color.copy(hor); scene.fog.density = 0.00006 + 0.00026 * smoke * smoke + (1 - day) * 0.00004;
+    scene.fog.color.copy(hor); scene.fog.density = 0.00006 + 0.00012 * smoke * smoke + (1 - day) * 0.00004;
     stars.material.opacity = (1 - day) * (1 - smoke) * 0.9;
     // the sun's disc: big and red through the smoke near the horizon
     const sdV = new THREE.Vector3(sd[0], sd[1], sd[2]); sunDisc.position.copy(cam.position).addScaledVector(sdV, 30000); sunDisc.lookAt(cam.position);
@@ -372,7 +372,7 @@ OX_SETS.sydney = (app) => {
     p.warmth = 0.03 + 0.2 * smoke; p.saturation = 1.12 - 0.12 * smoke; p.exposure = 1.0 + 0.25 * (1 - day); p.bloom = 0.35 + 0.35 * (1 - day); p.bloomThreshold = 0.88 - 0.2 * (1 - day);
     p.vignette = 0.38 + 0.08 * (1 - day);
     if (sh > 72) { p.saturation -= 0.25; p.warmth -= 0.05; }   // (the ash: grey days)
-    if (shot.mode === 'openFlash' || shot.mode === 'openLighter') { const u = t - shot.t0; p.flash = Math.max(p.flash, shot.mode === 'openFlash' ? 0.6 * MathX.smooth(u, 0.15, 1.2) : 0); p.flashColor.setRGB(1, 0.7, 0.35); }
+    if (shot.mode === 'openFlash') { const u = t - shot.t0; p.flash = Math.max(p.flash, 0.3 * Math.exp(-u / 0.35)); p.flashColor.setRGB(1, 0.7, 0.35); }
   };
   return set;
 };

@@ -425,7 +425,7 @@ OX_SETS.yard = (app) => {
     S.hemi.intensity = 1.0 * (1 - 0.45 * smoke); S.hemi.color.set('#dbe9f8').lerp(new THREE.Color('#b88a60'), smoke);
     sky.material.uniforms.a.value.set('#3a7fd6').lerp(new THREE.Color('#6a4a32'), smoke); sky.material.uniforms.b.value.set('#cfe3f2').lerp(new THREE.Color('#d0884a'), smoke);
     sky.material.uniforms.sd.value.set(sd[0], sd[1], sd[2]); sky.material.uniforms.sc.value.set('#fff0d0').lerp(new THREE.Color('#ff7a2a'), smoke);
-    scene.fog.color.set('#c8dbea').lerp(new THREE.Color('#9a6a48'), smoke); scene.fog.density = 0.0009 + 0.006 * smoke * smoke;
+    scene.fog.color.set('#c8dbea').lerp(new THREE.Color('#9a6a48'), smoke); scene.fog.density = (mode === 'aerialSyd' ? 0.00035 : 0.0009) + 0.006 * smoke * smoke;
     groundMat.userData.uT.value = t; lawnMat.userData.uT.value = t;
     // the friend's car leaves (hour eight → nine): into the left lane, along the street, west (before the cast: the cameras follow it)
     { const k = MathX.smooth(t, 139.0, 152.0); const x = 4 - 210 * Math.pow(k, 1.6); cars.friend.group.position.set(x, 0.05, 26.0 + 4.4 * MathX.smooth(t, 139, 141.5)); cars.friend.group.rotation.y = Math.PI; for (const w of cars.friend.wheels) w.rotation.z = -x / 0.31; }
@@ -459,6 +459,7 @@ OX_SETS.yard = (app) => {
     const fw = Math.exp(-Math.max(0, t - OX_YT.whoomp) / 0.25) * (t > OX_YT.whoomp ? 1 : 0); p.flash = Math.max(p.flash, 0.35 * fw); p.flashColor.setRGB(1, 0.6, 0.25);
     const ft = Math.exp(-Math.max(0, t - OX_YT.torch) / 0.4) * (t > OX_YT.torch ? 1 : 0); p.flash = Math.max(p.flash, 0.22 * ft);
     p.bloom = 0.34 + 0.25 * smoke; p.bloomThreshold = 0.9 - 0.1 * smoke;
+    if (shot.mode === 'aerialSyd') { p.saturation += 0.25; p.exposure += 0.04; }
   };
   return set;
 };

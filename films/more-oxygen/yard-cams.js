@@ -204,10 +204,16 @@ function oxYardFire(t, h, heat, o) {
       if (out > 0) LS.push([b[0], 0.4, b[2], 14 * out * MathX.smooth(ur, 0.5, 2.5)]);
       if (out < 1 && t < 98) for (let i = 0; i < 4; i++) { const a2 = ((t * 0.4 + i / 4) % 1); soft.add(b[0] + a2 * 0.3, 0.1 + a2 * 1.4, b[2] - a2 * 0.2, 0.12 + a2 * 0.5, 0.25 * (1 - a2), 0.55, 0.55, 0.56); } }
   }
+  // ---- hour three: two power lines touch in the wind; a shower of sparks falls onto the nature strip (and dies out)
+  { const u = t - 55.1, P0 = [20, 9.45, 23.15];
+    if (u > 0 && u < 2.4) { if (u < 0.22) adds.add(P0[0], P0[1], P0[2], 0.3 + 0.8 * (1 - u / 0.22), 1, 0.85, 0.9, 1);
+      for (let i = 0; i < 34; i++) { const a = u - oxR(i, 34) * 0.15; if (a < 0) continue; const y = P0[1] + oxR(i, 33) * 2.2 * a - 4.9 * a * a; if (y < 0.03) continue;
+        adds.add(P0[0] + (oxR(i, 31) - 0.5) * 3 * a, y, P0[2] + (oxR(i, 32) - 0.5) * 3 * a, 0.06, Math.max(0, 1 - a / 1.7), 1, 0.7, 0.3); } } }
   // ---- the spark: off the grease fire, over the Hills Hoist, into the leaves by the back fence
   { const s0 = 92.4, s1 = Y.sparkLand, u = (t - s0) / (s1 - s0), a = [gx, 1.8, gz], b = [7.6, 0.05, -20.4];
     if (u > 0 && u < 1) { const x = MathX.lerp(a[0], b[0], u) + 0.6 * Math.sin(u * 7), z = MathX.lerp(a[2], b[2], u), y = MathX.lerp(a[1], b[1], u) + 3.2 * Math.sin(Math.PI * u);
-      adds.add(x, y, z, 0.05, 1, 1, 0.6, 0.15); adds.add(x, y, z, 0.18, 0.35, 1, 0.4, 0.1); X.spark = [x, y, z]; }
+      adds.add(x, y, z, 0.11, 1, 1, 0.65, 0.2); adds.add(x, y, z, 0.5, 0.45, 1, 0.4, 0.1); X.spark = [x, y, z];
+      for (let k = 1; k <= 10; k++) { const v = u - k * 0.012; if (v <= 0) break; adds.add(MathX.lerp(a[0], b[0], v) + 0.6 * Math.sin(v * 7), MathX.lerp(a[1], b[1], v) + 3.2 * Math.sin(Math.PI * v), MathX.lerp(a[2], b[2], v), 0.05 * (1 - k / 11), 0.7 * (1 - k / 11), 1, 0.5, 0.1); } }
     else if (u >= 1 && u < 1.3) X.spark = b; }
   // ---- the leaves along the back fence; the fence catches above them
   { const L = OX_YF.leaf;
@@ -223,8 +229,8 @@ function oxYardFire(t, h, heat, o) {
   { const tr = hero, u = t - Y.climb, top = tr.top, base = [tr.x, tr.y, tr.z];
     if (u > 0) {
       const front = MathX.smooth(t, Y.climb, Y.torch - 0.2), out = 1 - MathX.smooth(t, Y.torch + 14, Y.torch + 30);
-      for (let k = 0; k < 14; k++) { const v = k / 14; if (v > front) break; const p = oxV(base, top, v), w = tr.r * 3.2;
-        F.add(p[0] + (oxR(k, 12) - 0.5) * 0.3, p[1], p[2] + (oxR(k, 13) - 0.5) * 0.3, w, (1.4 + 1.2 * heat) * (1 - 0.4 * (front - v)), 0.85 * out, heat, k * 1.7, 1.3); }
+      for (let k = 0; k < 14; k++) { const v = k / 14; if (v > front) break; const p = oxV(base, top, v), w = Math.max(0.9, tr.r * 4.5);
+        F.add(p[0] + (oxR(k, 12) - 0.5) * 0.3, p[1], p[2] + (oxR(k, 13) - 0.5) * 0.3, w, (2.2 + 1.5 * heat) * (1 - 0.4 * (front - v)), 1.15 * out, heat, k * 1.7, 1.3); }
       const tc = t - Y.torch;
       if (tc > 0) { const k = MathX.smooth(tc, 0, 0.6) * out;
         for (const c of tr.clumps) for (let j = 0; j < 3; j++) F.add(c.p[0] + (oxR(j, c.ry * 10) - 0.5) * c.s, c.p[1] - c.s * 0.6, c.p[2] + (oxR(j + 5, c.ry * 10) - 0.5) * c.s, c.s * 1.6, c.s * (2.6 + 1.6 * heat) * (0.8 + 0.3 * noise1(t + j, c.ry)), 1.05 * k, heat, c.ry * 9 + j, 1.0);
@@ -304,11 +310,11 @@ const OX_YARD_CAM = {
   // hour two: the match
   tick2: (u, t, X) => ({ p: [2.9, 1.5, -13.2], at: [X.frHead[0] * 0.7 + 0.1, X.frHead[1] - 0.25, X.frHead[2] * 0.7 - 3.1], fov: 42, shadowR: 12 }),
   match: (u, t, X) => { const m = X.matchTip; return { p: [m[0] - 0.42, m[1] + 0.1, m[2] + 0.32], at: [m[0] + 0.02, m[1] - 0.02, m[2]], fov: 34, shadowR: 3 }; },
-  matchFlare: (u, t, X) => { const m = X.matchTip; return { p: [m[0] - 0.26 + 0.04 * MathX.smooth(u, 0, 2.5), m[1] + 0.05, m[2] + 0.16], at: [m[0], m[1] + 0.02, m[2]], fov: 28, shadowR: 2 }; },
+  matchFlare: (u, t, X) => { const m = X.matchTip, h = X.frHead, c = oxFace(h, X.frYaw, 1.3 - 0.1 * MathX.smooth(u, 0, 2.5), 0.18, -0.04, 0, 40); c.at = [m[0] * 0.6 + h[0] * 0.4, m[1] * 0.6 + h[1] * 0.4, m[2] * 0.6 + h[2] * 0.4]; c.shadowR = 4; return c; },
   matchReact: (u, t, X) => oxFace(X.frHead, X.frYaw, 0.85, 0.12, 0.0, 0, 32),
   // hour three: the bush over the fence; the experiment
   tick3: (u) => ({ p: oxPush([-2.6, 1.95, -19.4], [-2.8, 1.98, -19.7], u, 2.3), at: [-3.5, 2.05, -22.0], fov: 30, shadowR: 4 }),
-  sparkBush: (u) => ({ p: oxPush([3.8, 0.55, -18.4], [5.6, 0.6, -18.6], u, 3.2), at: oxPush([6.4, 0.12, -21.4], [8.0, 0.12, -21.4], u, 3.2), fov: 40, shadowR: 6 }),
+  sparkBush: (u) => ({ p: oxPush([16.2, 1.2, 27.6], [16.6, 1.2, 27.2], u, 3.2), at: [22.0, 7.4, 23.9], fov: 44, shadowR: 14 }),   // (the power pole on the street: a spark in the wind)
   sparkLeaves: (u) => ({ p: oxPush([1.6, 2.7, -20.9], [2.4, 3.1, -21.3], u, 5.5), at: [9, -9, -62], fov: 46, shadowR: 60 }),
   // hour four: lunch, the whoomp, the eyebrows, the fat
   tick4: (u) => ({ p: oxPush([3.0, 1.45, -3.5], [3.2, 1.42, -3.8], u, 3.9), at: [5.3, 1.1, -6.1], fov: 38, shadowR: 6 }),
@@ -323,9 +329,9 @@ const OX_YARD_CAM = {
   woolStamp: (u) => ({ p: [-3.9, 0.95, -16.7], at: [-5.6, 0.55, -14.6], fov: 42, shadowR: 6 }),
   // hour six: the grease fire, the spark, the leaves, the gum, the bush
   tick6: (u) => ({ p: oxPush([3.7, 1.2, -9.1], [3.9, 1.15, -8.9], u, 4.4), at: [5.3, 1.1, -6.2], fov: 40, shadowR: 6 }),
-  sparkArc: (u, t, X) => { const s = X.spark || [7.6, 0.05, -20.4]; return { p: [2.6, 1.6, -10.6], at: [s[0] * 0.8 + 1, s[1] * 0.8 + 0.3, s[2] * 0.8 - 2.5], fov: 44, shadowR: 14 }; },
+  sparkArc: (u, t, X) => { const s = X.spark || [7.6, 0.05, -20.4]; return { p: oxPush([4.5, 1.85, -3.9], [4.6, 1.9, -4.3], u, 1.8), at: [s[0] * 0.6 + 7.0 * 0.4, s[1] * 0.6 + 1.2 * 0.4, s[2] * 0.6 - 15 * 0.4], fov: 46, shadowR: 16 }; },
   leafFire: (u) => ({ p: oxPush([5.2, 0.36, -17.8], [5.6, 0.4, -18.2], u, 3.2), at: [7.9, 0.3, -21.2], fov: 38, shadowR: 6 }),
-  gumClimb: (u) => ({ p: [6.5, 1.3, -14.4], at: oxPush([9.4, 3.0, -19.6], [9.4, 12.0, -19.6], u, 2.6), fov: 48, shadowR: 14 }),
+  gumClimb: (u, t) => ({ p: [10.8, 1.2, -14.0], at: [9.4, 2.2 + 15 * MathX.smooth(t, OX_YT.climb, OX_YT.torch - 0.2), -19.6], fov: 50, shadowR: 14 }),   // (the camera climbs with the flames)
   gumTorch: (u) => ({ p: oxPush([0.6, 1.7, -8.6], [0.2, 1.75, -8.0], u, 3.3), at: [8.6, 10.5, -19.6], fov: 50, shadowR: 24 }),
   bushWide: (u) => ({ p: oxPush([3.6, 4.0, -15.0], [4.6, 15.0, -18.5], u, 3.2), at: oxPush([8, 0, -60], [12, -12, -110], u, 3.2), fov: 52, shadowR: 90 }),
   guestsRun: (u) => ({ p: oxPush([-10.9, 1.55, 12.0], [-10.9, 1.55, 12.6], u, 2.4), at: [-11.0, 1.2, -5.0], fov: 44, shadowR: 14 }),
@@ -337,9 +343,9 @@ const OX_YARD_CAM = {
   hoseBack: (u) => ({ p: [2.0, 1.5, -2.2], at: [2.6, 1.3, -12.5], fov: 44, shadowR: 12 }),
   // hour eight: the street is told to leave
   street: (u) => ({ p: [-36, 1.5, 26.4], at: oxPush([-28, 1.2, 30.0], [-24, 1.2, 30.6], u, 2.2), fov: 40, shadowR: 16 }),
-  police: (u) => ({ p: oxPush([-8.5, 1.6, 33.4], [-7.5, 1.6, 33.2], u, 5.2), at: [-12, 1.5, 24], fov: 48, shadowR: 20 }),
+  police: (u) => ({ p: oxPush([-16.5, 1.6, 35.2], [-17.5, 1.6, 35.0], u, 5.2), at: [-26, 1.3, 29.5], fov: 46, shadowR: 20 }),
   youPhone: (u, t, X) => oxFace(X.youHead, X.yaw, 0.95, -0.2, 0.02, 0.32, 34),
-  harbourHint: (u) => ({ p: [9, 1.65, 31.0], at: oxPush([5000, 160, 6150], [5050, 150, 6100], u, 2.4), fov: 7.5, shadowR: 30 }),
+  harbourHint: (u) => ({ p: [9, 14, 31.0], at: oxPush([5000, 160, 6150], [5050, 150, 6100], u, 2.4), fov: 7.5, shadowR: 30 }),
   drive1: (u, t, X) => ({ p: [11.5, 1.35, 22.6], at: [X.car[0] - 2, 1.0, X.car[2]], fov: 42, shadowR: 16 }),
   // hour nine: even green grass burns
   lawnFire: (u) => ({ p: oxPush([-21, 1.25, 24.6], [-20, 1.25, 24.4], u, 3.9), at: [-11, 0.5, 16.5], fov: 46, shadowR: 16 }),
